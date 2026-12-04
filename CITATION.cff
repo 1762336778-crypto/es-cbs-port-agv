@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper below."
 title: "ES-CBS: Cooperative Energy-Safety Optimization for Port Heavy-Duty AGV Path Planning"
-abstract: "Reference implementation of ES-CBS, the four baseline planners, the independent post-hoc checker, and the run logs that regenerate every table and figure of the paper."
+abstract: "Reference implementation of ES-CBS, the four baseline planners, the independent post-hoc checker, and the recorded run logs that regenerate every table and figure of the paper."
 authors:
   - family-names: "Zhao"
     given-names: "Zhuoshu"
@@ -11,14 +11,11 @@ authors:
     affiliation: "Jiangsu Shipping College"
 type: software
 license: MIT
-repository-code: "https://github.com/<OWNER>/<REPO>"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.XXXXXXX"
-    description: "Archived release on Zenodo"
+repository-code: "https://github.com/1762336778-crypto/es-cbs-port-agv"
 keywords:
   - multi-agent path finding
   - conflict-based search
   - port AGV
   - energy-aware planning
   - rollover safety
+  - reproducibility
