@@ -1,0 +1,9 @@
+tiers: A | B | C | D
+E7 size: [50 3 4]
+mu =
+sd =
+fig13 ok
+fp_paths_s01 SEEDS: [7 11 19 23 31 37 41 43]
+METHODS: cbs, icbs, pbs, escbs
+ECBS 绉嶅瓙: 19
+ERR RGB 三元组无效。指定由 0 到 1 之间的值组成的三元素向量。

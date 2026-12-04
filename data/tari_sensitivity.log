@@ -1,0 +1,16 @@
+# TARI parameter sensitivity - run_tari_sensitivity.m / modules\th_astar.m
+# map seed=7 | grade-4 patches: mu 0.40-0.62, H 0.44-0.66, slope 8-12 deg, n=6
+# S=2 | S1->D6 | w_h=1.50 | max_expand=200000 | matlab=24.1.0.2537033 (R2024a)
+# arms: off = safety false (penalty kept) | on = safety true | off0 = safety false + w_tari 0
+# started 2026-11-16 08:52:24
+
+[LIB] v_max=3 | primitives=224 rejected=0 | R6_primitives=64
+[RUN] scan=v_max value=3 S=2 arm=off | ok=1 | eta_max=0.251282 | eta_audit=0.251282 | n_exceed=0 | T=305.548 s | E_phys=12936.506 kJ | degraded=0 | expanded=73022 | t=97.712 s
+[RUN] scan=v_max value=3 S=2 arm=on | ok=1 | eta_max=0.251282 | eta_audit=0.251282 | n_exceed=0 | T=305.548 s | E_phys=12936.506 kJ | degraded=142 | expanded=73022 | t=61.869 s
+[RUN] scan=v_max value=3 S=2 arm=off0 | ok=1 | eta_max=0.251282 | eta_audit=0.251282 | n_exceed=0 | T=305.548 s | E_phys=12936.506 kJ | degraded=0 | expanded=73022 | t=50.915 s
+[LIB] v_max=4 | primitives=224 rejected=0 | R6_primitives=64
+[RUN] scan=v_max value=4 S=2 arm=off | ok=1 | eta_max=0.380154 | eta_audit=0.380154 | n_exceed=0 | T=253.334 s | E_phys=12914.305 kJ | degraded=0 | expanded=72972 | t=113.710 s
+[RUN] scan=v_max value=4 S=2 arm=on | ok=1 | eta_max=0.380154 | eta_audit=0.380154 | n_exceed=0 | T=253.334 s | E_phys=12914.305 kJ | degraded=157 | expanded=72972 | t=77.117 s
+[RUN] scan=v_max value=4 S=2 arm=off0 | ok=1 | eta_max=0.380154 | eta_audit=0.380154 | n_exceed=0 | T=253.334 s | E_phys=12914.305 kJ | degraded=0 | expanded=72972 | t=107.073 s
+[LIB] v_max=5 | primitives=224 rejected=0 | R6_primitives=64
+[RUN] scan=v_max value=5 S=2 arm=off | ok=1 | eta_max=0.577604 | eta_audit=0.577604 | n_exceed=0 | T=176.337 s | E_phys=12878.727 kJ | degraded=0 | expanded=72541 | t=63.151 s

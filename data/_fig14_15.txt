@@ -1,0 +1,4 @@
+seed=7 lev=25 S=2
+arm off0: ok=1 N=7468 peak=1.2946
+arm on: ok=1 N=6456 peak=0.7787
+DONE

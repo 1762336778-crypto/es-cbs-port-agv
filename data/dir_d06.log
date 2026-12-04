@@ -1,0 +1,28 @@
+=== dir tag=d06  seed idx 26..30 (共 5 个)  [d_cross=9.0 m, th_conflict_dir] ===
+=== 预算：max_time=120 s, max_nodes=2000；种子 = [131 137 139 149 151] ===
+seed=131  low   N=4   cbs    ok=1 E=     6.475 T=  267.00 mk=   97.00 nd=    4 nc=   3 yl=  0 to=0 t=   1.96 np=4
+seed=131  low   N=4   icbs   ok=1 E=     6.475 T=  267.00 mk=   97.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.64 np=4
+seed=131  low   N=4   pbs    ok=1 E=     6.475 T=  267.00 mk=   97.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.25 np=4
+seed=131  low   N=4   escbs  ok=1 E=     6.475 T=  267.00 mk=   97.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.34 np=4
+seed=131  mid   N=8   cbs    ok=1 E=    17.734 T=  652.00 mk=  132.00 nd=   14 nc=  13 yl=  0 to=0 t=   2.12 np=8
+seed=131  mid   N=8   icbs   ok=1 E=    17.734 T=  652.00 mk=  132.00 nd=   14 nc=  13 yl=  0 to=0 t=   2.11 np=8
+seed=131  mid   N=8   pbs    ok=1 E=    17.752 T=  652.00 mk=  132.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.52 np=8
+seed=131  mid   N=8   escbs  ok=1 E=    17.734 T=  652.00 mk=  132.00 nd=    6 nc=   5 yl=  4 to=0 t=   0.95 np=8
+seed=131  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.52 np=0
+seed=131  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.50 np=0
+seed=131  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.33 np=0
+seed=131  low   N=12  escbs  ok=1 E=    40.319 T= 1986.30 mk=  476.80 nd=    4 nc=   3 yl=  3 to=0 t=   0.97 np=12
+   [seed 131 done, elapsed 12 s]
+seed=137  low   N=4   cbs    ok=1 E=     6.278 T=  270.00 mk=   97.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.31 np=4
+seed=137  low   N=4   icbs   ok=1 E=     6.278 T=  270.00 mk=   97.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.30 np=4
+seed=137  low   N=4   pbs    ok=1 E=     6.278 T=  270.00 mk=   97.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.14 np=4
+seed=137  low   N=4   escbs  ok=1 E=     6.278 T=  270.00 mk=   97.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.24 np=4
+seed=137  mid   N=8   cbs    ok=1 E=    17.652 T=  655.00 mk=  132.00 nd=    8 nc=   7 yl=  0 to=0 t=   1.00 np=8
+seed=137  mid   N=8   icbs   ok=1 E=    17.652 T=  655.00 mk=  132.00 nd=    8 nc=   7 yl=  0 to=0 t=   0.93 np=8
+seed=137  mid   N=8   pbs    ok=1 E=    17.652 T=  655.00 mk=  132.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.38 np=8
+seed=137  mid   N=8   escbs  ok=1 E=    17.652 T=  655.00 mk=  132.00 nd=    5 nc=   4 yl=  4 to=0 t=   0.69 np=8
+seed=137  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.48 np=0
+seed=137  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.52 np=0
+seed=137  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.29 np=0
+seed=137  low   N=12  escbs  ok=1 E=    39.765 T= 1986.30 mk=  476.80 nd=    4 nc=   3 yl=  3 to=0 t=   0.82 np=12
+   [seed 137 done, elapsed 19 s]

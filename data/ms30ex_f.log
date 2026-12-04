@@ -1,0 +1,53 @@
+=== tag=f  seeds idx 18..21 (共 4 个)  [exact low level] ===
+seed=89   low   N=4   cbs    0           Inf      714      0      0     1  120.68
+seed=89   low   N=4   icbs   0           Inf      754      0      0     1  120.13
+seed=89   low   N=4   pbs    1         6.240        1      0      0     0    0.50
+seed=89   low   N=4   escbs  1         6.240        3      2      2     0    0.64
+seed=89   mid   N=8   cbs    0           Inf      610      0      0     1  120.76
+seed=89   mid   N=8   icbs   0           Inf      864      0      0     1  120.76
+seed=89   mid   N=8   pbs    1        17.302        2      1      0     0    1.76
+seed=89   mid   N=8   escbs  1        17.731        5      4      4     0    1.56
+seed=89   low   N=12  cbs    0           Inf        4      0      0     0    1.64
+seed=89   low   N=12  icbs   0           Inf        4      0      0     0    1.62
+   [elapsed 491 s]
+seed=89   low   N=12  pbs    0           Inf        1      0      0     0    0.75
+seed=89   low   N=12  escbs  1        39.673        8      7      5     0    3.03
+seed=97   low   N=4   cbs    0           Inf      662      0      0     1  120.38
+seed=97   low   N=4   icbs   0           Inf      639      0      0     1  120.43
+seed=97   low   N=4   pbs    1         6.139        1      0      0     0    0.34
+seed=97   low   N=4   escbs  1         6.139        3      2      2     0    0.58
+seed=97   mid   N=8   cbs    0           Inf      512      0      0     1  120.81
+seed=97   mid   N=8   icbs   0           Inf      578      0      0     1  120.80
+seed=97   mid   N=8   pbs    1        17.079        2      1      0     0    1.99
+seed=97   mid   N=8   escbs  1        17.168        6      5      5     0    1.90
+   [elapsed 982 s]
+seed=97   low   N=12  cbs    0           Inf        2      0      0     0    1.28
+seed=97   low   N=12  icbs   0           Inf        2      0      0     0    1.27
+seed=97   low   N=12  pbs    0           Inf        1      0      0     0    0.80
+seed=97   low   N=12  escbs  1        38.737        6      5      4     0    2.72
+seed=101  low   N=4   cbs    1         6.606        4      3      0     0    0.78
+seed=101  low   N=4   icbs   1         6.606        4      3      0     0    0.81
+seed=101  low   N=4   pbs    1         6.606        1      0      0     0    0.39
+seed=101  low   N=4   escbs  1         6.606        3      2      2     0    0.65
+seed=101  mid   N=8   cbs    1        18.008        8      7      0     0    2.34
+seed=101  mid   N=8   icbs   1        18.008        8      7      0     0    2.32
+   [elapsed 995 s]
+seed=101  mid   N=8   pbs    1        18.010        1      0      0     0    0.99
+seed=101  mid   N=8   escbs  1        18.008        5      4      4     0    1.71
+seed=101  low   N=12  cbs    0           Inf        4      0      0     0    1.84
+seed=101  low   N=12  icbs   0           Inf        4      0      0     0    1.83
+seed=101  low   N=12  pbs    0           Inf        1      0      0     0    0.80
+seed=101  low   N=12  escbs  1        40.792        9      8      5     0    3.37
+seed=103  low   N=4   cbs    0           Inf      691      0      0     1  120.39
+seed=103  low   N=4   icbs   0           Inf      723      0      0     1  120.31
+seed=103  low   N=4   pbs    1         6.242        1      0      0     0    0.35
+seed=103  low   N=4   escbs  1         6.242        3      2      2     0    0.59
+   [elapsed 1248 s]
+seed=103  mid   N=8   cbs    0           Inf      562      0      0     1  120.76
+seed=103  mid   N=8   icbs   0           Inf      655      0      0     1  120.72
+seed=103  mid   N=8   pbs    1        17.765        2      1      0     0    1.52
+seed=103  mid   N=8   escbs  1        17.757        5      4      4     0    1.65
+seed=103  low   N=12  cbs    0           Inf        6      0      0     0    2.22
+seed=103  low   N=12  icbs   0           Inf        6      0      0     0    1.96
+seed=103  low   N=12  pbs    0           Inf        1      0      0     0    0.28
+seed=103  low   N=12  escbs  1        40.654        7      6      4     0    1.18

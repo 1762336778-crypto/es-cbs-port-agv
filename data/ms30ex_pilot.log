@@ -1,0 +1,14 @@
+=== tag=pilot  seeds idx 1..1 (共 1 个)  [exact low level] ===
+seed=7    low   N=4   cbs    0           Inf      643      0      0     1  120.61
+seed=7    low   N=4   icbs   0           Inf      671      0      0     1  120.50
+seed=7    low   N=4   pbs    1         6.127        1      0      0     0    0.42
+seed=7    low   N=4   escbs  1         6.127        3      2      2     0    0.65
+seed=7    mid   N=8   cbs    0           Inf      532      0      0     1  120.92
+seed=7    mid   N=8   icbs   0           Inf      580      0      0     1  120.83
+seed=7    mid   N=8   pbs    1        17.262        3      2      0     0    3.49
+seed=7    mid   N=8   escbs  0           Inf      711      0      3     1  120.91
+seed=7    low   N=12  cbs    0           Inf        4      0      0     0    0.89
+seed=7    low   N=12  icbs   0           Inf        4      0      0     0    0.85
+   [elapsed 610 s]
+seed=7    low   N=12  pbs    0           Inf        1      0      0     0    0.46
+seed=7    low   N=12  escbs  1        39.399        8      7      5     0    1.83

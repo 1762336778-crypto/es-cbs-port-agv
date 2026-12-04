@@ -1,0 +1,8 @@
+# AHP-gap probe : is the AHP deficit caused by the search's max(es,0) clipping?
+# cost tier D, S=2, stations S1->D6 ; dJ = J(SF route) - J(AHP route) under the SAME AHP cost
+# conflict = J says AHP route is better but E_phys says SF route is better (=> search/physics mismatch)
+
+K=1   grade=1 | dJ(JS-JA)= -104.51 kJ | dE(EA-ES)=  +99.74 kJ | J_A<J_S 30/30 | E_A<E_S  8/30 | conflict 22/30
+K=1   grade=4 | dJ(JS-JA)=  -89.77 kJ | dE(EA-ES)=  +91.55 kJ | J_A<J_S 30/30 | E_A<E_S  9/30 | conflict 21/30
+K=5   grade=1 | dJ(JS-JA)=  -11.42 kJ | dE(EA-ES)=  +26.90 kJ | J_A<J_S 30/30 | E_A<E_S 11/30 | conflict 19/30
+K=5   grade=4 | dJ(JS-JA)=  -10.68 kJ | dE(EA-ES)=  +12.81 kJ | J_A<J_S 30/30 | E_A<E_S 13/30 | conflict 17/30

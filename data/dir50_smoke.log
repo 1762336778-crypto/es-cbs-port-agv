@@ -1,0 +1,21 @@
+=== dir50 tag=smoke  seed idx 27..50 (共 24 个)  [d_cross=9.0 m, th_conflict_dir] ===
+=== 预算：max_time=120 s, max_nodes=2000；种子 = [137 139 149 151 157 163 167 173 179 181 191 193 197 199 211 223 227 229 233 239 241 251 257 263] ===
+[resume] 另从 4 个其它 dir50_*.mat 继承了已完成键
+seed=137  low   N=4   cbs    ok=1 E=     6.278 T=  270.00 mk=   97.00 nd=    4 nc=   3 yl=  0 to=0 t=   1.09 np=4
+seed=137  low   N=4   icbs   ok=1 E=     6.278 T=  270.00 mk=   97.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.72 np=4
+seed=137  low   N=4   pbs    ok=1 E=     6.278 T=  270.00 mk=   97.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.34 np=4
+seed=137  low   N=4   escbs  ok=1 E=     6.278 T=  270.00 mk=   97.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.53 np=4
+seed=137  mid   N=8   cbs    ok=1 E=    17.652 T=  655.00 mk=  132.00 nd=    8 nc=   7 yl=  0 to=0 t=   1.74 np=8
+seed=137  mid   N=8   icbs   ok=1 E=    17.652 T=  655.00 mk=  132.00 nd=    8 nc=   7 yl=  0 to=0 t=   1.69 np=8
+seed=137  mid   N=8   pbs    ok=1 E=    17.652 T=  655.00 mk=  132.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.73 np=8
+seed=137  mid   N=8   escbs  ok=1 E=    17.652 T=  655.00 mk=  132.00 nd=    5 nc=   4 yl=  4 to=0 t=   1.24 np=8
+seed=137  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.90 np=0
+seed=137  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.94 np=0
+seed=137  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.58 np=0
+seed=137  low   N=12  escbs  ok=1 E=    39.765 T= 1986.30 mk=  476.80 nd=    4 nc=   3 yl=  3 to=0 t=   1.59 np=12
+   [seed 137 done, elapsed 13 s]
+seed=139  low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  800 nc= 799 yl=  0 to=1 t= 120.23 np=0
+seed=139  low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  766 nc= 765 yl=  0 to=1 t= 120.40 np=0
+seed=139  low   N=4   pbs    ok=1 E=     6.785 T=  265.00 mk=   97.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.28 np=4
+seed=139  low   N=4   escbs  ok=1 E=     6.785 T=  265.00 mk=   97.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.48 np=4
+seed=139  mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  676 nc= 675 yl=  0 to=1 t= 120.59 np=0

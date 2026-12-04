@@ -1,0 +1,11 @@
+# 统一换行符：文本文件入库用 LF
+* text=auto eol=lf
+*.m      text eol=lf
+*.py     text eol=lf
+*.md     text eol=lf
+*.cff    text eol=lf
+*.csv    text eol=lf
+# 二进制
+*.mat    binary
+*.pdf    binary
+*.png    binary

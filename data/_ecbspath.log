@@ -1,0 +1,4 @@
+low N=4 : ok=1 E=6126.892 mk=96.0 t=1.12 nP=4
+mid N=8 : ok=1 E=17273.000 mk=132.0 t=3.26 nP=8
+low N=12 : ok=0 E=Inf mk=Inf t=61.87 nP=0
+DONE

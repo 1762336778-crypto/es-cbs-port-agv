@@ -1,0 +1,57 @@
+=== tag=d  seeds idx 10..13 (共 4 个)  [exact low level] ===
+seed=53   low   N=4   cbs    1         6.516        4      3      0     0    1.33
+seed=53   low   N=4   icbs   1         6.516        4      3      0     0    0.80
+seed=53   low   N=4   pbs    1         6.516        1      0      0     0    0.46
+seed=53   low   N=4   escbs  1         6.516        3      2      2     0    0.73
+seed=53   mid   N=8   cbs    1        17.463        8      7      0     0    2.25
+seed=53   mid   N=8   icbs   1        17.463        8      7      0     0    2.35
+seed=53   mid   N=8   pbs    1        17.848        1      0      0     0    0.99
+seed=53   mid   N=8   escbs  1        17.463        5      4      4     0    1.67
+seed=53   low   N=12  cbs    0           Inf        2      0      0     0    1.25
+seed=53   low   N=12  icbs   0           Inf        2      0      0     0    1.24
+   [elapsed 14 s]
+seed=53   low   N=12  pbs    0           Inf        1      0      0     0    0.83
+seed=53   low   N=12  escbs  1        40.625        6      5      4     0    2.78
+   [seed 53 done, saved, elapsed 17 s]
+seed=59   low   N=4   cbs    0           Inf      761      0      0     1  120.26
+seed=59   low   N=4   icbs   0           Inf      851      0      0     1  120.22
+seed=59   low   N=4   pbs    1         6.607        1      0      0     0    0.36
+seed=59   low   N=4   escbs  1         6.607        3      2      2     0    0.63
+seed=59   mid   N=8   cbs    0           Inf      564      0      0     1  120.72
+seed=59   mid   N=8   icbs   0           Inf      647      0      0     1  120.65
+seed=59   mid   N=8   pbs    1        18.106        2      1      0     0    0.75
+seed=59   mid   N=8   escbs  1        17.627        5      4      4     0    0.68
+   [elapsed 502 s]
+seed=59   low   N=12  cbs    0           Inf        2      0      0     0    1.20
+seed=59   low   N=12  icbs   0           Inf        2      0      0     0    1.23
+seed=59   low   N=12  pbs    0           Inf        1      0      0     0    0.75
+seed=59   low   N=12  escbs  1        40.580        6      5      4     0    2.17
+   [seed 59 done, saved, elapsed 507 s]
+seed=61   low   N=4   cbs    0           Inf      731      0      0     1  120.29
+seed=61   low   N=4   icbs   0           Inf      870      0      0     1  120.29
+seed=61   low   N=4   pbs    1         6.371        1      0      0     0    0.13
+seed=61   low   N=4   escbs  1         6.371        3      2      2     0    0.22
+seed=61   mid   N=8   cbs    0           Inf      761      0      0     1  120.25
+seed=61   mid   N=8   icbs   0           Inf      832      0      0     1  120.37
+   [elapsed 989 s]
+seed=61   mid   N=8   pbs    1        17.550        2      1      0     0    2.01
+seed=61   mid   N=8   escbs  1        17.127        5      4      4     0    1.61
+seed=61   low   N=12  cbs    0           Inf        2      0      0     0    1.27
+seed=61   low   N=12  icbs   0           Inf        2      0      0     0    1.25
+seed=61   low   N=12  pbs    0           Inf        1      0      0     0    0.81
+seed=61   low   N=12  escbs  1        40.309        6      5      4     0    2.68
+   [seed 61 done, saved, elapsed 998 s]
+seed=67   low   N=4   cbs    0           Inf      646      0      0     1  120.42
+seed=67   low   N=4   icbs   0           Inf      623      0      0     1  120.39
+seed=67   low   N=4   pbs    1         6.472        1      0      0     0    0.38
+seed=67   low   N=4   escbs  1         6.472        3      2      2     0    0.61
+   [elapsed 1240 s]
+seed=67   mid   N=8   cbs    0           Inf      606      0      0     1  120.70
+seed=67   mid   N=8   icbs   0           Inf      726      0      0     1  120.95
+seed=67   mid   N=8   pbs    1        17.966        2      1      0     0    2.28
+seed=67   mid   N=8   escbs  1        17.530        5      4      4     0    1.79
+seed=67   low   N=12  cbs    0           Inf        2      0      0     0    1.44
+seed=67   low   N=12  icbs   0           Inf        2      0      0     0    1.37
+seed=67   low   N=12  pbs    0           Inf        1      0      0     0    0.89
+seed=67   low   N=12  escbs  1        40.787        6      5      4     0    3.01
+   [seed 67 done, saved, elapsed 1493 s]

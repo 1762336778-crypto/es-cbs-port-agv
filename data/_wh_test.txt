@@ -1,0 +1,5 @@
+w_h=1.5 tier=A : L=632.2 m  E=15584.17 kJ  t=0.9 s
+w_h=1.5 tier=D : L=541.2 m  E=13054.10 kJ  t=124.9 s
+w_h=1.0 tier=A : L=532.5 m  E=13767.13 kJ  t=84.4 s
+w_h=1.0 tier=D : L=543.1 m  E=12968.39 kJ  t=46.8 s
+DONE

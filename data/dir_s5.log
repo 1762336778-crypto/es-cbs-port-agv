@@ -1,0 +1,28 @@
+=== dir tag=s5  seed idx 29..30 (共 2 个)  [d_cross=9.0 m, th_conflict_dir] ===
+=== 预算：max_time=120 s, max_nodes=2000；种子 = [149 151] ===
+seed=149  low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  580 nc= 579 yl=  0 to=1 t= 120.53 np=0
+seed=149  low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  600 nc= 599 yl=  0 to=1 t= 120.46 np=0
+seed=149  low   N=4   pbs    ok=1 E=     5.848 T=  263.00 mk=   96.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.39 np=4
+seed=149  low   N=4   escbs  ok=1 E=     5.848 T=  263.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.66 np=4
+seed=149  mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  480 nc= 479 yl=  0 to=1 t= 120.70 np=0
+seed=149  mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  522 nc= 521 yl=  0 to=1 t= 120.79 np=0
+seed=149  mid   N=8   pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  110 nc= 109 yl=  0 to=1 t= 120.21 np=0
+seed=149  mid   N=8   escbs  ok=1 E=    16.743 T=  648.00 mk=  132.00 nd=    8 nc=   7 yl=  4 to=0 t=   2.79 np=8
+seed=149  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   1.43 np=0
+seed=149  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   1.33 np=0
+seed=149  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.86 np=0
+seed=149  low   N=12  escbs  ok=1 E=    38.788 T= 1980.30 mk=  476.80 nd=    4 nc=   3 yl=  3 to=0 t=   2.42 np=12
+   [seed 149 done, elapsed 613 s]
+seed=151  low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  593 nc= 592 yl=  0 to=1 t= 120.35 np=0
+seed=151  low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  601 nc= 600 yl=  0 to=1 t= 120.43 np=0
+seed=151  low   N=4   pbs    ok=1 E=     6.145 T=  262.00 mk=   96.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.40 np=4
+seed=151  low   N=4   escbs  ok=1 E=     6.145 T=  262.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.66 np=4
+seed=151  mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  487 nc= 486 yl=  0 to=1 t= 120.94 np=0
+seed=151  mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  528 nc= 527 yl=  0 to=1 t= 120.95 np=0
+seed=151  mid   N=8   pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  109 nc= 108 yl=  0 to=1 t= 120.29 np=0
+seed=151  mid   N=8   escbs  ok=1 E=    17.889 T=  647.00 mk=  132.00 nd=    8 nc=   7 yl=  4 to=0 t=   2.76 np=8
+seed=151  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=   16 nc=  15 yl=  0 to=0 t=   5.42 np=0
+seed=151  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=   16 nc=  15 yl=  0 to=0 t=   5.67 np=0
+seed=151  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.86 np=0
+seed=151  low   N=12  escbs  ok=1 E=    39.751 T= 1980.30 mk=  476.80 nd=   12 nc=  11 yl=  5 to=0 t=   5.16 np=12
+   [seed 151 done, elapsed 1238 s]

@@ -1,0 +1,204 @@
+=== ablation-final tag=a0full  seed idx 1..50 (共 50 个) ===
+=== planner=th_cbs_st_dir  d_cross=9.0  low=th_astar_grid_exact  max_time=120 s  max_nodes=2000 ===
+=== 种子 = [7 11 19 23 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97 101 103 107 109 113 127 131 137 139 149 151 157 163 167 173 179 181 191 193 197 199 211 223 227 229 233 239 241 251 257 263] ===
+seed   cell  N   arm      ok    E_phys/MJ    E_obj/MJ    T_sum makespan  nodes   yld   to     t/s
+seed=7      low   4   A0_nofocal 1         6.127       6.127   263.00    96.00      3     0    0    0.57
+seed=7      mid   8   A0_nofocal 1        17.273      17.273   648.00   132.00     10     0    0    1.12
+seed=7      low   12  A0_nofocal 0           Inf         Inf      Inf      Inf    248     0    0   26.75
+   [seed 7 done, elapsed 29 s]
+seed=11     low   4   A0_nofocal 1         5.652       5.652   262.00    96.00      3     0    0    0.18
+seed=11     mid   8   A0_nofocal 1        16.892      16.892   647.00   132.00      8     0    0    0.85
+seed=11     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      8     0    0    1.08
+   [seed 11 done, elapsed 31 s]
+seed=19     low   4   A0_nofocal 1         6.188       6.188   270.00    98.00      3     0    0    0.21
+seed=19     mid   8   A0_nofocal 1        18.070      18.070   655.00   132.00      8     0    0    0.89
+seed=19     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.44
+   [seed 19 done, elapsed 33 s]
+seed=23     low   4   A0_nofocal 1         6.321       6.321   266.00    96.00      3     0    0    0.21
+seed=23     mid   8   A0_nofocal 1        17.363      17.363   651.00   132.00      5     0    0    0.58
+seed=23     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.45
+   [seed 23 done, elapsed 34 s]
+seed=31     low   4   A0_nofocal 1         5.949       5.949   264.00    96.00      3     0    0    0.20
+seed=31     mid   8   A0_nofocal 1        17.023      17.023   649.00   132.00      8     0    0    0.89
+seed=31     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.45
+   [seed 31 done, elapsed 36 s]
+seed=37     low   4   A0_nofocal 1         6.406       6.406   266.00    98.00      3     0    0    0.21
+seed=37     mid   8   A0_nofocal 1        17.763      17.763   651.00   132.00      6     0    0    0.67
+seed=37     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.46
+   [seed 37 done, elapsed 37 s]
+seed=41     low   4   A0_nofocal 1         6.279       6.279   265.00    96.00      3     0    0    0.20
+seed=41     mid   8   A0_nofocal 1        18.024      18.024   650.00   132.00      5     0    0    0.57
+seed=41     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      8     0    0    1.11
+   [seed 41 done, elapsed 39 s]
+seed=43     low   4   A0_nofocal 1         6.156       6.156   262.00    96.00      3     0    0    0.20
+seed=43     mid   8   A0_nofocal 1        17.333      17.333   647.00   132.00      5     0    0    0.56
+seed=43     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.46
+   [seed 43 done, elapsed 40 s]
+seed=47     low   4   A0_nofocal 1         6.333       6.333   262.00    96.00      3     0    0    0.21
+seed=47     mid   8   A0_nofocal 1        17.607      17.607   647.00   132.00      9     0    0    0.96
+seed=47     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf     54     0    0    6.03
+   [seed 47 done, elapsed 47 s]
+seed=53     low   4   A0_nofocal 1         6.516       6.516   268.00    98.00      3     0    0    0.21
+seed=53     mid   8   A0_nofocal 1        18.375      18.375   654.00   133.00      5     0    0    0.58
+seed=53     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.44
+   [seed 53 done, elapsed 49 s]
+seed=59     low   4   A0_nofocal 1         6.607       6.607   264.00    96.00      3     0    0    0.21
+seed=59     mid   8   A0_nofocal 1        18.106      18.106   649.00   132.00      5     0    0    0.57
+seed=59     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.44
+   [seed 59 done, elapsed 50 s]
+seed=61     low   4   A0_nofocal 1         6.371       6.371   264.00    96.00      3     0    0    0.20
+seed=61     mid   8   A0_nofocal 1        17.550      17.550   649.00   132.00      6     0    0    0.66
+seed=61     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      8     0    0    1.08
+   [seed 61 done, elapsed 52 s]
+seed=67     low   4   A0_nofocal 1         6.472       6.472   262.00    96.00      3     0    0    0.21
+seed=67     mid   8   A0_nofocal 1        17.964      17.964   647.00   132.00      8     0    0    0.86
+seed=67     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.45
+   [seed 67 done, elapsed 54 s]
+seed=71     low   4   A0_nofocal 1         6.456       6.456   268.00    96.00      3     0    0    0.20
+seed=71     mid   8   A0_nofocal 1        18.046      18.046   653.00   132.00      8     0    0    0.86
+seed=71     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf     12     0    0    1.52
+   [seed 71 done, elapsed 56 s]
+seed=73     low   4   A0_nofocal 1         6.452       6.452   264.00    96.00      3     0    0    0.20
+seed=73     mid   8   A0_nofocal 1        17.892      17.892   649.00   132.00     12     0    0    1.21
+seed=73     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.44
+   [seed 73 done, elapsed 58 s]
+seed=79     low   4   A0_nofocal 1         6.576       6.576   263.00    96.00      3     0    0    0.21
+seed=79     mid   8   A0_nofocal 1        18.011      18.011   648.00   132.00      5     0    0    0.56
+seed=79     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf     30     0    0    3.45
+   [seed 79 done, elapsed 63 s]
+seed=83     low   4   A0_nofocal 1         6.424       6.424   262.00    96.00      3     0    0    0.21
+seed=83     mid   8   A0_nofocal 1        17.912      17.912   647.00   132.00      5     0    0    0.57
+seed=83     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      6     0    0    0.90
+   [seed 83 done, elapsed 64 s]
+seed=89     low   4   A0_nofocal 1         6.240       6.240   264.00    96.00      3     0    0    0.19
+seed=89     mid   8   A0_nofocal 1        17.777      17.777   650.00   133.00      9     0    0    0.95
+seed=89     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      4     0    0    0.66
+   [seed 89 done, elapsed 66 s]
+seed=97     low   4   A0_nofocal 1         6.139       6.139   266.00    96.00      3     0    0    0.21
+seed=97     mid   8   A0_nofocal 1        17.084      17.084   651.00   132.00      9     0    0    0.95
+seed=97     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.45
+   [seed 97 done, elapsed 68 s]
+seed=101    low   4   A0_nofocal 1         6.606       6.606   265.00    96.00      3     0    0    0.21
+seed=101    mid   8   A0_nofocal 1        18.040      18.040   650.00   132.00      9     0    0    0.97
+seed=101    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf     16     0    0    1.95
+   [seed 101 done, elapsed 71 s]
+seed=103    low   4   A0_nofocal 1         6.242       6.242   267.00    96.00      3     0    0    0.20
+seed=103    mid   8   A0_nofocal 1        18.293      18.293   652.00   132.00      6     0    0    0.68
+seed=103    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf     10     0    0    1.31
+   [seed 103 done, elapsed 73 s]
+seed=107    low   4   A0_nofocal 1         6.296       6.296   262.00    96.00      3     0    0    0.20
+seed=107    mid   8   A0_nofocal 1        17.694      17.694   647.00   132.00      5     0    0    0.57
+seed=107    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf     10     0    0    1.30
+   [seed 107 done, elapsed 76 s]
+seed=109    low   4   A0_nofocal 1         6.058       6.058   267.00    96.00      3     0    0    0.21
+seed=109    mid   8   A0_nofocal 1        16.922      16.922   652.00   132.00      5     0    0    0.57
+seed=109    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      4     0    0    0.67
+   [seed 109 done, elapsed 77 s]
+seed=113    low   4   A0_nofocal 1         6.542       6.542   263.00    96.00      3     0    0    0.20
+seed=113    mid   8   A0_nofocal 1        18.318      18.318   648.00   132.00      9     0    0    0.95
+seed=113    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.44
+   [seed 113 done, elapsed 79 s]
+seed=127    low   4   A0_nofocal 1         6.106       6.106   264.00    97.00      3     0    0    0.20
+seed=127    mid   8   A0_nofocal 1        17.252      17.252   649.00   132.00      5     0    0    0.57
+seed=127    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.45
+   [seed 127 done, elapsed 80 s]
+seed=131    low   4   A0_nofocal 1         6.475       6.475   267.00    97.00      3     0    0    0.21
+seed=131    mid   8   A0_nofocal 1        17.734      17.734   652.00   132.00      6     0    0    0.66
+seed=131    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.45
+   [seed 131 done, elapsed 81 s]
+seed=137    low   4   A0_nofocal 1         6.278       6.278   270.00    97.00      3     0    0    0.20
+seed=137    mid   8   A0_nofocal 1        17.652      17.652   655.00   132.00      5     0    0    0.56
+seed=137    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.45
+   [seed 137 done, elapsed 83 s]
+seed=139    low   4   A0_nofocal 1         6.785       6.785   265.00    97.00      3     0    0    0.21
+seed=139    mid   8   A0_nofocal 1        17.929      17.929   650.00   132.00     10     0    0    1.05
+seed=139    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.44
+   [seed 139 done, elapsed 84 s]
+seed=149    low   4   A0_nofocal 1         5.848       5.848   263.00    96.00      3     0    0    0.19
+seed=149    mid   8   A0_nofocal 1        16.743      16.743   648.00   132.00      8     0    0    0.85
+seed=149    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.44
+   [seed 149 done, elapsed 86 s]
+seed=151    low   4   A0_nofocal 1         6.145       6.145   262.00    96.00      3     0    0    0.20
+seed=151    mid   8   A0_nofocal 1        17.889      17.889   647.00   132.00      8     0    0    0.86
+seed=151    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf     16     0    0    1.95
+   [seed 151 done, elapsed 89 s]
+seed=157    low   4   A0_nofocal 1         6.356       6.356   264.00    98.00      3     0    0    0.20
+seed=157    mid   8   A0_nofocal 1        17.568      17.568   649.00   132.00      5     0    0    0.56
+seed=157    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.44
+   [seed 157 done, elapsed 90 s]
+seed=163    low   4   A0_nofocal 1         6.718       6.718   268.00    96.00      3     0    0    0.21
+seed=163    mid   8   A0_nofocal 1        18.321      18.321   653.00   132.00      8     0    0    0.86
+seed=163    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf     20     0    0    2.33
+   [seed 163 done, elapsed 94 s]
+seed=167    low   4   A0_nofocal 1         6.291       6.291   263.00    96.00      3     0    0    0.19
+seed=167    mid   8   A0_nofocal 1        18.176      18.176   648.00   132.00      5     0    0    0.54
+seed=167    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf    150     0    0   16.18
+   [seed 167 done, elapsed 111 s]
+seed=173    low   4   A0_nofocal 1         6.259       6.259   264.00    96.00      3     0    0    0.20
+seed=173    mid   8   A0_nofocal 1        17.477      17.477   649.00   132.00      5     0    0    0.56
+seed=173    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.45
+   [seed 173 done, elapsed 112 s]
+seed=179    low   4   A0_nofocal 1         6.359       6.359   267.00    98.00      3     0    0    0.20
+seed=179    mid   8   A0_nofocal 1        18.130      18.130   650.00   132.00      7     0    0    0.75
+seed=179    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf     14     0    0    1.72
+   [seed 179 done, elapsed 115 s]
+seed=181    low   4   A0_nofocal 1         6.495       6.495   268.00    97.00      3     0    0    0.21
+seed=181    mid   8   A0_nofocal 1        18.122      18.122   653.00   132.00      6     0    0    0.67
+seed=181    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf     30     0    0    3.46
+   [seed 181 done, elapsed 119 s]
+seed=191    low   4   A0_nofocal 1         6.237       6.237   266.00    96.00      3     0    0    0.20
+seed=191    mid   8   A0_nofocal 1        17.810      17.810   651.00   132.00      6     0    0    0.69
+seed=191    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.45
+   [seed 191 done, elapsed 121 s]
+seed=193    low   4   A0_nofocal 1         6.275       6.275   266.00    96.00      3     0    0    0.20
+seed=193    mid   8   A0_nofocal 1        17.803      17.803   651.00   132.00      6     0    0    0.66
+seed=193    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.44
+   [seed 193 done, elapsed 122 s]
+seed=197    low   4   A0_nofocal 1         6.711       6.711   266.00    96.00      3     0    0    0.22
+seed=197    mid   8   A0_nofocal 1        18.125      18.125   651.00   132.00      5     0    0    0.58
+seed=197    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf     22     0    0    2.57
+   [seed 197 done, elapsed 126 s]
+seed=199    low   4   A0_nofocal 1         6.581       6.581   269.00    96.00      3     0    0    0.21
+seed=199    mid   8   A0_nofocal 1        17.671      17.671   654.00   132.00      5     0    0    0.56
+seed=199    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.44
+   [seed 199 done, elapsed 127 s]
+seed=211    low   4   A0_nofocal 1         6.333       6.333   265.00    97.00      3     0    0    0.20
+seed=211    mid   8   A0_nofocal 1        17.628      17.628   650.00   132.00      6     0    0    0.65
+seed=211    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf     28     0    0    3.25
+   [seed 211 done, elapsed 131 s]
+seed=223    low   4   A0_nofocal 1         6.638       6.638   266.00    96.00      3     0    0    0.20
+seed=223    mid   8   A0_nofocal 1        18.080      18.080   652.00   133.00      7     0    0    0.75
+seed=223    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.45
+   [seed 223 done, elapsed 133 s]
+seed=227    low   4   A0_nofocal 1         6.707       6.707   268.00    97.00      3     0    0    0.21
+seed=227    mid   8   A0_nofocal 1        18.692      18.692   654.00   132.00      8     0    0    0.87
+seed=227    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.45
+   [seed 227 done, elapsed 134 s]
+seed=229    low   4   A0_nofocal 1         6.358       6.358   262.00    96.00      3     0    0    0.21
+seed=229    mid   8   A0_nofocal 1        18.246      18.246   647.00   132.00      6     0    0    0.65
+seed=229    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.45
+   [seed 229 done, elapsed 136 s]
+seed=233    low   4   A0_nofocal 1         6.288       6.288   262.00    96.00      3     0    0    0.20
+seed=233    mid   8   A0_nofocal 1        17.944      17.944   647.00   132.00      7     0    0    0.75
+seed=233    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.45
+   [seed 233 done, elapsed 137 s]
+seed=239    low   4   A0_nofocal 1         5.908       5.908   262.00    96.00      3     0    0    0.19
+seed=239    mid   8   A0_nofocal 1        16.944      16.944   647.00   132.00      5     0    0    0.54
+seed=239    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf     36     0    0    4.02
+   [seed 239 done, elapsed 142 s]
+seed=241    low   4   A0_nofocal 1         6.252       6.252   263.00    97.00      3     0    0    0.20
+seed=241    mid   8   A0_nofocal 1        18.214      18.214   647.00   132.00      9     0    0    0.94
+seed=241    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf     24     0    0    2.78
+   [seed 241 done, elapsed 146 s]
+seed=251    low   4   A0_nofocal 1         6.083       6.083   262.00    96.00      3     0    0    0.19
+seed=251    mid   8   A0_nofocal 1        17.172      17.172   647.00   132.00     10     0    0    0.99
+seed=251    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf    324     0    0   35.09
+   [seed 251 done, elapsed 182 s]
+seed=257    low   4   A0_nofocal 1         6.350       6.350   262.00    96.00      3     0    0    0.21
+seed=257    mid   8   A0_nofocal 1        18.467      18.467   647.00   132.00      8     0    0    0.86
+seed=257    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf    186     0    0   20.30
+   [seed 257 done, elapsed 204 s]
+seed=263    low   4   A0_nofocal 1         5.972       5.972   262.00    96.00      3     0    0    0.19
+seed=263    mid   8   A0_nofocal 1        16.809      16.809   647.00   132.00      7     0    0    0.74
+seed=263    low   12  A0_nofocal 0           Inf         Inf      Inf      Inf     12     0    0    1.51
+   [seed 263 done, elapsed 206 s]

@@ -1,0 +1,4 @@
+th_astar       trial1: ok=1 L=NaN E=13070.69 kJ  t=45.39 s
+th_astar       trial2: ok=1 L=NaN E=13070.69 kJ  t=45.17 s
+grid_exact    ok=1 L=639.0 E=14445.98 kJ  t=0.12 s
+DONE

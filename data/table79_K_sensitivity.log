@@ -1,0 +1,36 @@
+# K sensitivity — run_K_sensitivity.m / th_astar_grid_cmp.m
+# matlab=24.1.0.2537033 (R2024a) | map th_port_map 132x120 d=3.0 m | seeds=30 | Ks=[1 2 5 10 20]
+# only cfg.terrain.K is overridden; th_config.m unchanged (K main = 5.0)
+# started 2026-11-16 04:31:09
+
+
+===== TABLE VII : D vs A saving (%) by K =====
+[K7] K=1 | S=0 6.80±2.57 | S=1 4.73±2.15 | S=2 3.43±1.85 | D-C(S=2) -0.26±0.91 | C-vs-A(S=2) 3.70±2.08 | patchHit(D,S=2)=2/30 | E_A(S=2)=19464.2 E_C(S=2)=18737.0 E_D(S=2)=18790.4 kJ
+[K7] K=2 | S=0 7.97±2.98 | S=1 5.61±2.59 | S=2 3.83±2.18 | D-C(S=2) -0.33±0.77 | C-vs-A(S=2) 4.16±2.22 | patchHit(D,S=2)=1/30 | E_A(S=2)=17161.7 E_C(S=2)=16440.1 E_D(S=2)=16496.2 kJ
+[K7] K=5 | S=0 8.77±3.20 | S=1 6.32±2.68 | S=2 4.46±2.33 | D-C(S=2) -0.04±0.61 | C-vs-A(S=2) 4.50±2.35 | patchHit(D,S=2)=0/30 | E_A(S=2)=15780.1 E_C(S=2)=15062.0 E_D(S=2)=15068.0 kJ
+[K7] K=10 | S=0 9.22±3.25 | S=1 6.67±2.78 | S=2 4.74±2.39 | D-C(S=2) 0.11±0.57 | C-vs-A(S=2) 4.63±2.41 | patchHit(D,S=2)=1/30 | E_A(S=2)=15319.6 E_C(S=2)=14602.6 E_D(S=2)=14585.9 kJ
+[K7] K=20 | S=0 9.45±3.30 | S=1 6.84±2.90 | S=2 4.88±2.47 | D-C(S=2) 0.18±0.46 | C-vs-A(S=2) 4.69±2.44 | patchHit(D,S=2)=2/30 | E_A(S=2)=15089.4 E_C(S=2)=14372.9 E_D(S=2)=14344.9 kJ
+
+===== TABLE IX : AHP vs No-Terrain (%) and AHP - SF (kJ) by K =====
+[K9] K=1 grade=1 | AHP vs NT -0.284±0.948 % | SF vs NT 0.243±0.794 % | AHP-SF 99.74±190.18 kJ (t=2.87, AHP better 8/30) | patchHit NT/SF/AHP=6/2/2 | E_AHP=18790.4 kJ
+[K9] K=1 grade=2 | AHP vs NT -0.336±0.916 % | SF vs NT 0.199±0.690 % | AHP-SF 100.84±160.74 kJ (t=3.44, AHP better 7/30) | patchHit NT/SF/AHP=1/0/1 | E_AHP=18790.5 kJ
+[K9] K=1 grade=3 | AHP vs NT -0.262±0.830 % | SF vs NT 0.252±0.795 % | AHP-SF 97.25±153.40 kJ (t=3.47, AHP better 8/30) | patchHit NT/SF/AHP=0/0/0 | E_AHP=18796.9 kJ
+[K9] K=1 grade=4 | AHP vs NT -0.298±0.871 % | SF vs NT 0.185±0.797 % | AHP-SF 91.55±152.41 kJ (t=3.29, AHP better 9/30) | patchHit NT/SF/AHP=0/0/0 | E_AHP=18802.7 kJ
+[K9] K=2 grade=1 | AHP vs NT -0.347±0.804 % | SF vs NT 0.007±0.674 % | AHP-SF 57.69±130.47 kJ (t=2.42, AHP better 10/30) | patchHit NT/SF/AHP=6/2/1 | E_AHP=16496.2 kJ
+[K9] K=2 grade=2 | AHP vs NT -0.423±0.806 % | SF vs NT 0.065±0.501 % | AHP-SF 79.79±138.36 kJ (t=3.16, AHP better 8/30) | patchHit NT/SF/AHP=1/0/1 | E_AHP=16502.8 kJ
+[K9] K=2 grade=3 | AHP vs NT -0.259±0.644 % | SF vs NT 0.169±0.635 % | AHP-SF 70.10±119.30 kJ (t=3.22, AHP better 7/30) | patchHit NT/SF/AHP=0/0/0 | E_AHP=16498.2 kJ
+[K9] K=2 grade=4 | AHP vs NT -0.247±0.668 % | SF vs NT 0.145±0.620 % | AHP-SF 63.84±110.37 kJ (t=3.17, AHP better 7/30) | patchHit NT/SF/AHP=0/0/0 | E_AHP=16497.0 kJ
+[K9] K=5 grade=1 | AHP vs NT -0.040±0.644 % | SF vs NT 0.137±0.518 % | AHP-SF 26.90±93.97 kJ (t=1.57, AHP better 11/30) | patchHit NT/SF/AHP=6/1/0 | E_AHP=15068.0 kJ
+[K9] K=5 grade=2 | AHP vs NT 0.009±0.561 % | SF vs NT 0.097±0.440 % | AHP-SF 13.30±97.18 kJ (t=0.75, AHP better 14/30) | patchHit NT/SF/AHP=1/0/0 | E_AHP=15056.6 kJ
+[K9] K=5 grade=3 | AHP vs NT 0.100±0.618 % | SF vs NT 0.229±0.452 % | AHP-SF 19.55±90.78 kJ (t=1.18, AHP better 14/30) | patchHit NT/SF/AHP=0/0/0 | E_AHP=15066.5 kJ
+[K9] K=5 grade=4 | AHP vs NT 0.137±0.585 % | SF vs NT 0.221±0.405 % | AHP-SF 12.81±92.82 kJ (t=0.76, AHP better 13/30) | patchHit NT/SF/AHP=0/0/0 | E_AHP=15063.0 kJ
+[K9] K=10 grade=1 | AHP vs NT 0.114±0.606 % | SF vs NT 0.152±0.521 % | AHP-SF 5.70±96.56 kJ (t=0.32, AHP better 14/30) | patchHit NT/SF/AHP=6/1/1 | E_AHP=14585.9 kJ
+[K9] K=10 grade=2 | AHP vs NT 0.020±0.678 % | SF vs NT 0.115±0.468 % | AHP-SF 13.83±94.60 kJ (t=0.80, AHP better 15/30) | patchHit NT/SF/AHP=1/0/0 | E_AHP=14596.3 kJ
+[K9] K=10 grade=3 | AHP vs NT 0.212±0.682 % | SF vs NT 0.229±0.417 % | AHP-SF 2.42±90.14 kJ (t=0.15, AHP better 16/30) | patchHit NT/SF/AHP=0/0/0 | E_AHP=14592.2 kJ
+[K9] K=10 grade=4 | AHP vs NT 0.236±0.630 % | SF vs NT 0.211±0.371 % | AHP-SF -3.74±90.73 kJ (t=-0.23, AHP better 18/30) | patchHit NT/SF/AHP=0/0/0 | E_AHP=14591.1 kJ
+[K9] K=20 grade=1 | AHP vs NT 0.194±0.480 % | SF vs NT 0.173±0.525 % | AHP-SF -3.10±66.89 kJ (t=-0.25, AHP better 17/30) | patchHit NT/SF/AHP=6/3/2 | E_AHP=14344.9 kJ
+[K9] K=20 grade=2 | AHP vs NT 0.131±0.564 % | SF vs NT 0.130±0.481 % | AHP-SF -0.27±67.97 kJ (t=-0.02, AHP better 17/30) | patchHit NT/SF/AHP=1/0/0 | E_AHP=14351.0 kJ
+[K9] K=20 grade=3 | AHP vs NT 0.166±0.645 % | SF vs NT 0.207±0.482 % | AHP-SF 5.64±72.85 kJ (t=0.42, AHP better 12/30) | patchHit NT/SF/AHP=0/0/0 | E_AHP=14370.1 kJ
+[K9] K=20 grade=4 | AHP vs NT 0.196±0.595 % | SF vs NT 0.190±0.460 % | AHP-SF -1.03±69.00 kJ (t=-0.08, AHP better 14/30) | patchHit NT/SF/AHP=0/0/0 | E_AHP=14368.5 kJ
+
+# finished 2026-11-16 04:38:39 (449.4 s)

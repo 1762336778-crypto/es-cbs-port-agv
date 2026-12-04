@@ -1,0 +1,62 @@
+=== tari_Q worker 3/3 | 10 seeds × 6 arms | started ===
+seed=19   arm=off  ok=1 eta=0.7853 etaAud=0.7756 T=  142.8 E=   13.134 MJ L=  554.7 m deg=     0 exp= 72778 nv(Q)=0 nv(0.80)=0 t=  90.0 s
+seed=37   arm=off  ok=1 eta=0.8205 etaAud=0.7831 T=  157.2 E=   13.250 MJ L=  540.7 m deg=     0 exp= 72531 nv(Q)=0 nv(0.80)=0 t=  87.1 s
+seed=47   arm=off  ok=1 eta=0.7384 etaAud=0.7806 T=  145.5 E=   13.038 MJ L=  537.0 m deg=     0 exp= 72218 nv(Q)=0 nv(0.80)=0 t=  86.5 s
+seed=61   arm=off  ok=1 eta=0.7633 etaAud=0.7554 T=  147.1 E=   13.437 MJ L=  546.2 m deg=     0 exp= 73381 nv(Q)=0 nv(0.80)=0 t=  79.9 s
+seed=73   arm=off  ok=1 eta=0.7910 etaAud=0.7910 T=  180.0 E=   13.130 MJ L=  542.6 m deg=     0 exp= 72530 nv(Q)=0 nv(0.80)=0 t=  88.1 s
+seed=89   arm=off  ok=1 eta=0.7985 etaAud=0.7731 T=  143.9 E=   13.117 MJ L=  553.0 m deg=     0 exp= 72988 nv(Q)=0 nv(0.80)=0 t=  86.8 s
+seed=103  arm=off  ok=1 eta=0.7719 etaAud=0.7719 T=  158.6 E=   13.421 MJ L=  548.2 m deg=     0 exp= 73382 nv(Q)=0 nv(0.80)=0 t=  89.5 s
+=== tari_Q worker 3/3 | 10 seeds × 12 arms | started ===
+seed=19   arm=Q060 ok=1 eta=0.3852 etaAud=0.3852 T=  158.8 E=   13.172 MJ L=  551.0 m deg=241962 exp= 72819 nv(Q)=0 nv(0.80)=0 t=  91.9 s
+seed=19   arm=Q070 ok=1 eta=0.4183 etaAud=0.4183 T=  143.7 E=   13.225 MJ L=  548.6 m deg=232484 exp= 73029 nv(Q)=0 nv(0.80)=0 t=  90.4 s
+seed=19   arm=Q080 ok=1 eta=0.7853 etaAud=0.7756 T=  142.8 E=   13.134 MJ L=  554.7 m deg= 14738 exp= 72777 nv(Q)=0 nv(0.80)=0 t=  93.0 s
+seed=19   arm=Q090 ok=1 eta=0.7853 etaAud=0.7756 T=  142.8 E=   13.134 MJ L=  554.7 m deg=  9464 exp= 72778 nv(Q)=0 nv(0.80)=0 t=  89.8 s
+seed=19   arm=Q100 ok=1 eta=0.7853 etaAud=0.7756 T=  142.8 E=   13.134 MJ L=  554.7 m deg=  8324 exp= 72778 nv(Q)=0 nv(0.80)=0 t=  89.4 s
+seed=37   arm=Q060 ok=1 eta=0.4030 etaAud=0.3991 T=  158.7 E=   13.466 MJ L=  552.3 m deg=242710 exp= 73261 nv(Q)=0 nv(0.80)=0 t=  88.8 s
+seed=37   arm=Q070 ok=1 eta=0.4030 etaAud=0.3991 T=  158.7 E=   13.466 MJ L=  552.3 m deg=228728 exp= 73238 nv(Q)=0 nv(0.80)=0 t=  85.5 s
+seed=37   arm=Q080 ok=1 eta=0.7822 etaAud=0.7831 T=  169.7 E=   13.335 MJ L=  541.3 m deg= 12772 exp= 72837 nv(Q)=0 nv(0.80)=0 t=  87.4 s
+seed=37   arm=Q090 ok=1 eta=0.8205 etaAud=0.7831 T=  157.2 E=   13.250 MJ L=  540.7 m deg=  6056 exp= 72530 nv(Q)=0 nv(0.80)=0 t=  92.1 s
+seed=37   arm=Q100 ok=1 eta=0.8205 etaAud=0.7831 T=  157.2 E=   13.250 MJ L=  540.7 m deg=  5310 exp= 72530 nv(Q)=0 nv(0.80)=0 t=  93.2 s
+seed=47   arm=Q060 ok=1 eta=0.4187 etaAud=0.4157 T=  137.3 E=   13.019 MJ L=  538.0 m deg=238368 exp= 72116 nv(Q)=0 nv(0.80)=0 t=  87.4 s
+seed=47   arm=Q070 ok=1 eta=0.4187 etaAud=0.4157 T=  137.3 E=   13.019 MJ L=  538.0 m deg=235666 exp= 72116 nv(Q)=0 nv(0.80)=0 t=  87.9 s
+seed=47   arm=Q080 ok=1 eta=0.7384 etaAud=0.7806 T=  145.5 E=   13.038 MJ L=  537.0 m deg=  6066 exp= 72218 nv(Q)=0 nv(0.80)=0 t=  90.6 s
+seed=47   arm=Q090 ok=1 eta=0.7384 etaAud=0.7806 T=  145.5 E=   13.038 MJ L=  537.0 m deg=  3596 exp= 72218 nv(Q)=0 nv(0.80)=0 t=  90.5 s
+seed=47   arm=Q100 ok=1 eta=0.7384 etaAud=0.7806 T=  145.5 E=   13.038 MJ L=  537.0 m deg=  1430 exp= 72218 nv(Q)=0 nv(0.80)=0 t=  87.4 s
+seed=61   arm=Q060 ok=1 eta=0.4153 etaAud=0.4153 T=  152.5 E=   13.615 MJ L=  546.5 m deg=243352 exp= 73882 nv(Q)=0 nv(0.80)=0 t=  86.5 s
+seed=61   arm=Q070 ok=1 eta=0.4153 etaAud=0.4153 T=  152.5 E=   13.615 MJ L=  546.5 m deg=223490 exp= 73882 nv(Q)=0 nv(0.80)=0 t=  87.2 s
+seed=61   arm=Q080 ok=1 eta=0.7633 etaAud=0.7554 T=  147.1 E=   13.437 MJ L=  546.2 m deg= 31068 exp= 73377 nv(Q)=0 nv(0.80)=0 t=  91.1 s
+seed=61   arm=Q090 ok=1 eta=0.7633 etaAud=0.7554 T=  147.1 E=   13.437 MJ L=  546.2 m deg=  7930 exp= 73381 nv(Q)=0 nv(0.80)=0 t=  92.4 s
+seed=61   arm=Q100 ok=1 eta=0.7633 etaAud=0.7554 T=  147.1 E=   13.437 MJ L=  546.2 m deg=  7248 exp= 73381 nv(Q)=0 nv(0.80)=0 t=  89.0 s
+seed=73   arm=Q060 ok=1 eta=0.4301 etaAud=0.4301 T=  167.7 E=   13.190 MJ L=  541.2 m deg=242134 exp= 72684 nv(Q)=0 nv(0.80)=0 t=  87.3 s
+seed=73   arm=Q070 ok=1 eta=0.4301 etaAud=0.4301 T=  174.2 E=   13.246 MJ L=  543.7 m deg=227356 exp= 72950 nv(Q)=0 nv(0.80)=0 t=  87.3 s
+seed=73   arm=Q080 ok=1 eta=0.7910 etaAud=0.7910 T=  180.0 E=   13.130 MJ L=  542.6 m deg= 15066 exp= 72530 nv(Q)=0 nv(0.80)=0 t=  89.1 s
+seed=73   arm=Q090 ok=1 eta=0.7910 etaAud=0.7910 T=  180.0 E=   13.130 MJ L=  542.6 m deg=  7774 exp= 72530 nv(Q)=0 nv(0.80)=0 t=  90.6 s
+seed=73   arm=Q100 ok=1 eta=0.7910 etaAud=0.7910 T=  180.0 E=   13.130 MJ L=  542.6 m deg=  6544 exp= 72530 nv(Q)=0 nv(0.80)=0 t=  92.0 s
+seed=89   arm=Q060 ok=1 eta=0.4397 etaAud=0.4397 T=  170.9 E=   13.069 MJ L=  543.0 m deg=242176 exp= 73000 nv(Q)=0 nv(0.80)=0 t=  90.7 s
+seed=89   arm=Q070 ok=1 eta=0.6918 etaAud=0.7375 T=  168.4 E=   13.055 MJ L=  542.9 m deg=224898 exp= 72978 nv(Q)=2 nv(0.80)=0 t=  90.3 s
+seed=89   arm=Q080 ok=1 eta=0.7985 etaAud=0.7622 T=  149.1 E=   13.082 MJ L=  551.1 m deg= 25692 exp= 72879 nv(Q)=0 nv(0.80)=0 t=  91.3 s
+seed=89   arm=Q090 ok=1 eta=0.7985 etaAud=0.7731 T=  143.9 E=   13.117 MJ L=  553.0 m deg=  9372 exp= 72988 nv(Q)=0 nv(0.80)=0 t=  90.2 s
+seed=89   arm=Q100 ok=1 eta=0.7985 etaAud=0.7731 T=  143.9 E=   13.117 MJ L=  553.0 m deg=  8084 exp= 72988 nv(Q)=0 nv(0.80)=0 t=  91.9 s
+seed=103  arm=Q060 ok=1 eta=0.4403 etaAud=0.4044 T=  178.8 E=   13.581 MJ L=  547.6 m deg=245080 exp= 73821 nv(Q)=0 nv(0.80)=0 t=  89.7 s
+seed=103  arm=Q070 ok=1 eta=0.6921 etaAud=0.7053 T=  177.6 E=   13.550 MJ L=  544.0 m deg=233776 exp= 73631 nv(Q)=1 nv(0.80)=0 t=  88.2 s
+seed=103  arm=Q080 ok=1 eta=0.7719 etaAud=0.7719 T=  158.6 E=   13.428 MJ L=  548.2 m deg= 19166 exp= 73366 nv(Q)=0 nv(0.80)=0 t=  90.2 s
+seed=103  arm=Q090 ok=1 eta=0.7719 etaAud=0.7719 T=  158.6 E=   13.421 MJ L=  548.2 m deg= 10728 exp= 73382 nv(Q)=0 nv(0.80)=0 t=  91.1 s
+seed=103  arm=Q100 ok=1 eta=0.7719 etaAud=0.7719 T=  158.6 E=   13.421 MJ L=  548.2 m deg=  9858 exp= 73382 nv(Q)=0 nv(0.80)=0 t=  90.8 s
+seed=113  arm=off  ok=1 eta=0.8299 etaAud=0.7982 T=  131.0 E=   13.927 MJ L=  544.7 m deg=     0 exp= 73605 nv(Q)=0 nv(0.80)=0 t=  90.8 s
+seed=113  arm=Q060 ok=1 eta=0.4497 etaAud=0.4497 T=  147.7 E=   14.231 MJ L=  548.0 m deg=245150 exp= 74280 nv(Q)=0 nv(0.80)=0 t=  90.8 s
+seed=113  arm=Q070 ok=1 eta=0.4497 etaAud=0.4497 T=  147.7 E=   14.231 MJ L=  548.0 m deg=228260 exp= 74292 nv(Q)=0 nv(0.80)=0 t=  88.2 s
+seed=113  arm=Q080 ok=1 eta=0.7920 etaAud=0.7920 T=  146.7 E=   14.032 MJ L=  543.8 m deg= 26432 exp= 73811 nv(Q)=0 nv(0.80)=0 t=  90.2 s
+seed=113  arm=Q090 ok=1 eta=0.8299 etaAud=0.7982 T=  131.0 E=   13.927 MJ L=  544.7 m deg= 10582 exp= 73605 nv(Q)=0 nv(0.80)=0 t=  88.2 s
+seed=113  arm=Q100 ok=1 eta=0.8299 etaAud=0.7982 T=  131.0 E=   13.927 MJ L=  544.7 m deg=  9530 exp= 73605 nv(Q)=0 nv(0.80)=0 t=  88.4 s
+seed=137  arm=off  ok=1 eta=0.8530 etaAud=0.8530 T=  147.2 E=   13.103 MJ L=  548.9 m deg=     0 exp= 72983 nv(Q)=1 nv(0.80)=1 t=  88.6 s
+seed=137  arm=Q060 ok=1 eta=0.4854 etaAud=0.4854 T=  160.7 E=   13.137 MJ L=  547.0 m deg=242012 exp= 73033 nv(Q)=0 nv(0.80)=0 t=  84.7 s
+seed=137  arm=Q070 ok=1 eta=0.4854 etaAud=0.4854 T=  160.7 E=   13.137 MJ L=  547.0 m deg=229866 exp= 72903 nv(Q)=0 nv(0.80)=0 t=  82.9 s
+seed=137  arm=Q080 ok=1 eta=0.7923 etaAud=0.7923 T=  159.2 E=   13.020 MJ L=  546.3 m deg= 19430 exp= 72560 nv(Q)=0 nv(0.80)=0 t=  84.0 s
+seed=137  arm=Q090 ok=1 eta=0.8530 etaAud=0.8530 T=  147.2 E=   13.103 MJ L=  548.9 m deg= 12466 exp= 72981 nv(Q)=0 nv(0.80)=1 t=  79.8 s
+seed=137  arm=Q100 ok=1 eta=0.8530 etaAud=0.8530 T=  147.2 E=   13.103 MJ L=  548.9 m deg= 12106 exp= 72981 nv(Q)=0 nv(0.80)=1 t=  74.1 s
+seed=151  arm=off  ok=1 eta=0.7881 etaAud=0.7840 T=  158.5 E=   13.159 MJ L=  546.8 m deg=     0 exp= 73013 nv(Q)=0 nv(0.80)=0 t=  74.0 s
+seed=151  arm=Q060 ok=1 eta=0.4159 etaAud=0.4159 T=  148.4 E=   13.146 MJ L=  542.3 m deg=240974 exp= 72968 nv(Q)=0 nv(0.80)=0 t=  71.9 s
+seed=151  arm=Q070 ok=1 eta=0.4159 etaAud=0.4159 T=  148.4 E=   13.146 MJ L=  542.3 m deg=237384 exp= 72972 nv(Q)=0 nv(0.80)=0 t=  72.6 s
+seed=151  arm=Q080 ok=1 eta=0.7881 etaAud=0.7840 T=  158.5 E=   13.159 MJ L=  546.8 m deg= 10784 exp= 73013 nv(Q)=0 nv(0.80)=0 t=  72.5 s
+seed=151  arm=Q090 ok=1 eta=0.7881 etaAud=0.7840 T=  158.5 E=   13.159 MJ L=  546.8 m deg=  9172 exp= 73013 nv(Q)=0 nv(0.80)=0 t=  71.9 s
+seed=151  arm=Q100 ok=1 eta=0.7881 etaAud=0.7840 T=  158.5 E=   13.159 MJ L=  546.8 m deg=  8526 exp= 73013 nv(Q)=0 nv(0.80)=0 t=  72.8 s

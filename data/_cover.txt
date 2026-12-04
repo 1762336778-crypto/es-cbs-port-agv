@@ -1,0 +1,13 @@
+low4 cbs: 50/50
+low4 icbs: 50/50
+low4 pbs: 50/50
+low4 escbs: 50/50
+mid8 cbs: 50/50
+mid8 icbs: 50/50
+mid8 pbs: 50/50
+mid8 escbs: 50/50
+low12 cbs: 50/50
+low12 icbs: 50/50
+low12 pbs: 50/50
+low12 escbs: 50/50
+DONE

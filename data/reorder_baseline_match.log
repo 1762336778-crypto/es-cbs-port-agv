@@ -1,0 +1,2 @@
+BASELINE_MATCH same=90 diff=0 missing=0 (n=90, ref=90)
+OK: 本轮 R=1 基线 = 主表 ES-CBS 记录，逐位相同（E_phys / nodes / n_yield）

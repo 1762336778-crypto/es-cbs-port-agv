@@ -1,0 +1,170 @@
+﻿worker 1/3 : 110 jobs of 330 | bandR=0 | seeds=30 levels=[8 12 16 20 25]
+  [  1/330] seed=7     8 deg off  already done -> skip
+  [  4/330] seed=7    12 on   eta=0.7753 (ref 0.9899) nexc=0 L=549.2 E=13102.3 kJ T=120.8 deg=12698 in/band=94/198 t=67.7s
+  [  7/330] seed=7    20 off  eta=0.8043 (ref 1.1718) nexc=24 L=549.2 E=13102.3 kJ T=120.8 deg=0 in/band=94/198 t=66.1s
+  [ 10/330] seed=7    25 deg on   already done -> skip
+  [ 13/330] seed=11   NOMINAL ok  L=543.3 m  E=12541.9 kJ  eta=0.7856  cells=200  t=70.3 s
+  [ 13/330] seed=11    8 on   eta=0.7535 (ref 0.9028) nexc=0 L=543.5 E=12592.7 kJ T=142.9 deg=10484 in/band=93/200 t=65.9s
+  [ 16/330] seed=11   16 off  eta=0.7535 (ref 1.0783) nexc=0 L=543.5 E=12592.7 kJ T=142.9 deg=0 in/band=93/200 t=65.4s
+  [ 19/330] seed=11   20 on   eta=0.7535 (ref 1.1709) nexc=0 L=543.5 E=12592.7 kJ T=142.9 deg=15586 in/band=93/200 t=64.2s
+  [ 22/330] seed=11   25 off0 eta=1.2938 (ref 1.2938) nexc=104 L=543.3 E=12541.9 kJ T=136.1 deg=0 in/band=200/200 t=64.0s | identical=1
+  [ 25/330] seed=19   12 off  eta=0.9895 (ref 0.9903) nexc=1 L=549.8 E=13161.6 kJ T=150.5 deg=0 in/band=116/195 t=66.1s
+  [ 28/330] seed=19   16 on   eta=1.0786 (ref 1.0795) nexc=1 L=549.8 E=13161.6 kJ T=150.5 deg=12742 in/band=116/195 t=66.0s
+  [ 31/330] seed=19   25 off  eta=1.2942 (ref 1.2953) nexc=1 L=548.5 E=13127.0 kJ T=166.7 deg=0 in/band=108/195 t=66.7s
+  [ 34/330] seed=23   NOMINAL ok  L=540.9 m  E=12656.6 kJ  eta=0.7578  cells=183  t=64.8 s
+  [ 34/330] seed=23    8 off  eta=0.9028 (ref 0.9032) nexc=1 L=542.2 E=12775.7 kJ T=132.7 deg=0 in/band=118/183 t=65.2s
+  [ 37/330] seed=23   12 on   eta=0.9892 (ref 0.9897) nexc=1 L=542.2 E=12775.7 kJ T=132.7 deg=8144 in/band=118/183 t=64.8s
+  [ 40/330] seed=23   20 off  eta=1.1709 (ref 1.1716) nexc=31 L=542.2 E=12775.7 kJ T=132.7 deg=0 in/band=118/183 t=65.1s
+  [ 43/330] seed=23   25 on   eta=0.7359 (ref 1.2944) nexc=0 L=544.5 E=12731.4 kJ T=148.4 deg=13462 in/band=47/183 t=127.9s
+  [ 46/330] seed=31   NOMINAL ok  L=541.0 m  E=12798.1 kJ  eta=0.7850  cells=183  t=137.2 s
+  [ 46/330] seed=31    8 on   eta=0.7486 (ref 0.9032) nexc=0 L=552.5 E=13000.0 kJ T=145.1 deg=11732 in/band=69/183 t=140.2s
+  [ 49/330] seed=31   16 off  eta=0.7486 (ref 1.0788) nexc=0 L=552.5 E=13000.0 kJ T=145.1 deg=0 in/band=69/183 t=141.1s
+  [ 52/330] seed=31   20 on   eta=0.6203 (ref 1.1715) nexc=0 L=548.7 E=12981.1 kJ T=159.5 deg=16566 in/band=71/183 t=138.1s
+  [ 55/330] seed=31   25 off0 eta=1.2944 (ref 1.2944) nexc=73 L=541.0 E=12798.1 kJ T=141.4 deg=0 in/band=183/183 t=141.8s | identical=1
+  [ 58/330] seed=37   NOMINAL ok  L=544.5 m  E=13246.5 kJ  eta=0.7846  cells=168  t=139.3 s
+  [ 58/330] seed=37   12 off  eta=0.7656 (ref 0.9901) nexc=0 L=544.0 E=13326.4 kJ T=141.9 deg=0 in/band=115/168 t=137.7s
+  [ 61/330] seed=37   16 on   eta=0.7656 (ref 1.0792) nexc=0 L=544.0 E=13326.4 kJ T=141.9 deg=12042 in/band=115/168 t=138.4s
+  [ 64/330] seed=37   25 off  eta=0.7530 (ref 1.2949) nexc=0 L=545.2 E=13321.4 kJ T=124.9 deg=0 in/band=97/168 t=144.3s
+  [ 67/330] seed=41   NOMINAL ok  L=553.5 m  E=13401.0 kJ  eta=0.8012  cells=200  t=144.2 s
+  [ 67/330] seed=41    8 off  eta=0.7597 (ref 0.9034) nexc=0 L=543.3 E=13327.7 kJ T=162.7 deg=0 in/band=90/198 t=140.9s
+  [ 70/330] seed=41   12 on   eta=0.7597 (ref 0.9899) nexc=0 L=543.3 E=13327.7 kJ T=162.7 deg=21256 in/band=90/198 t=140.8s
+  [ 73/330] seed=41   20 off  eta=0.8052 (ref 1.1718) nexc=24 L=543.3 E=13327.7 kJ T=162.7 deg=0 in/band=90/198 t=141.1s
+matlab.exe : ERROR: MATLAB error Exit Status: 0xffffffff
+所在位置 行:2 字符: 1
++ & $mat -sd $root -batch "run_tari_band(1,3)" 2>&1 | Out-File -FilePat ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ERROR: MATLAB e...tus: 0xffffffff:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+worker 1/3 : 110 jobs of 330 | bandR=0 | seeds=30 levels=[8 12 16 20 25]
+  [  1/330] seed=7     8 deg off  already done -> skip
+  [  4/330] seed=7    12 deg on   already done -> skip
+  [  7/330] seed=7    20 deg off  already done -> skip
+  [ 10/330] seed=7    25 deg on   already done -> skip
+  [ 13/330] seed=11    8 deg on   already done -> skip
+  [ 16/330] seed=11   16 deg off  already done -> skip
+  [ 19/330] seed=11   20 deg on   already done -> skip
+  [ 22/330] seed=11   25 deg off0 already done -> skip
+  [ 25/330] seed=19   12 deg off  already done -> skip
+  [ 28/330] seed=19   16 deg on   already done -> skip
+  [ 31/330] seed=19   25 deg off  already done -> skip
+  [ 34/330] seed=23    8 deg off  already done -> skip
+  [ 37/330] seed=23   12 deg on   already done -> skip
+  [ 40/330] seed=23   20 deg off  already done -> skip
+  [ 43/330] seed=23   25 deg on   already done -> skip
+  [ 46/330] seed=31    8 deg on   already done -> skip
+  [ 49/330] seed=31   16 deg off  already done -> skip
+  [ 52/330] seed=31   20 deg on   already done -> skip
+  [ 55/330] seed=31   25 deg off0 already done -> skip
+  [ 58/330] seed=37   12 deg off  already done -> skip
+  [ 61/330] seed=37   16 deg on   already done -> skip
+  [ 64/330] seed=37   25 deg off  already done -> skip
+  [ 67/330] seed=41    8 deg off  already done -> skip
+  [ 70/330] seed=41   12 deg on   already done -> skip
+  [ 73/330] seed=41   20 deg off  already done -> skip
+  [ 76/330] seed=41   25 on   eta=0.7755 (ref 1.2947) nexc=0 L=551.5 E=13426.6 kJ T=136.8 deg=26408 in/band=132/198 t=129.5s
+  [ 79/330] seed=43    8 on   eta=0.7413 (ref 0.9030) nexc=0 L=542.0 E=12866.3 kJ T=141.4 deg=8054 in/band=176/190 t=126.7s
+  [ 82/330] seed=43   16 off  eta=0.7413 (ref 1.0785) nexc=0 L=542.0 E=12866.3 kJ T=141.4 deg=0 in/band=176/190 t=122.7s
+  [ 85/330] seed=43   20 on   eta=0.7600 (ref 1.1712) nexc=0 L=547.8 E=12884.3 kJ T=116.6 deg=12694 in/band=95/190 t=125.5s
+  [ 88/330] seed=43   25 off0 eta=1.2940 (ref 1.2940) nexc=82 L=547.9 E=12876.8 kJ T=141.1 deg=0 in/band=190/190 t=125.5s | identical=1
+  [ 91/330] seed=47   12 off  eta=0.7787 (ref 0.9901) nexc=0 L=538.4 E=12995.1 kJ T=153.0 deg=0 in/band=104/191 t=124.1s
+  [ 94/330] seed=47   16 on   eta=0.7787 (ref 1.0792) nexc=0 L=538.4 E=12995.1 kJ T=153.0 deg=8670 in/band=104/191 t=120.2s
+  [ 97/330] seed=47   25 off  eta=0.7514 (ref 1.2949) nexc=0 L=543.2 E=13029.8 kJ T=151.6 deg=0 in/band=140/191 t=124.9s
+  [100/330] seed=53   NOMINAL ok  L=543.6 m  E=13078.5 kJ  eta=0.8164  cells=197  t=128.3 s
+  [100/330] seed=53    8 off  eta=0.7782 (ref 0.9039) nexc=0 L=544.1 E=13154.2 kJ T=165.6 deg=0 in/band=74/197 t=126.4s
+  [103/330] seed=53   12 on   eta=0.7782 (ref 0.9904) nexc=0 L=546.7 E=13234.0 kJ T=172.5 deg=18002 in/band=79/197 t=123.5s
+  [106/330] seed=53   20 off  eta=0.8045 (ref 1.1724) nexc=33 L=546.7 E=13234.0 kJ T=172.5 deg=0 in/band=79/197 t=124.6s
+  [109/330] seed=53   25 on   eta=0.7766 (ref 1.2954) nexc=0 L=548.6 E=13260.9 kJ T=169.5 deg=23386 in/band=21/197 t=127.7s
+  [112/330] seed=59   NOMINAL ok  L=556.8 m  E=13399.6 kJ  eta=0.7888  cells=212  t=125.1 s
+  [112/330] seed=59    8 on   eta=0.7547 (ref 0.9034) nexc=0 L=559.9 E=13401.4 kJ T=150.1 deg=15526 in/band=100/211 t=122.6s
+  [115/330] seed=59   16 off  eta=0.7547 (ref 1.0790) nexc=0 L=559.9 E=13401.4 kJ T=150.1 deg=0 in/band=100/211 t=125.6s
+  [118/330] seed=59   20 on   eta=0.7679 (ref 1.1717) nexc=0 L=554.3 E=13422.6 kJ T=183.6 deg=21366 in/band=87/211 t=125.1s
+  [121/330] seed=59   25 off0 eta=1.2946 (ref 1.2946) nexc=131 L=556.8 E=13399.6 kJ T=159.9 deg=0 in/band=211/211 t=124.6s | identical=1
+  [124/330] seed=61   NOMINAL ok  L=546.2 m  E=13437.5 kJ  eta=0.7554  cells=188  t=124.8 s
+  [124/330] seed=61   12 off  eta=0.6228 (ref 0.9908) nexc=0 L=551.4 E=13577.9 kJ T=149.7 deg=0 in/band=145/188 t=127.6s
+  [127/330] seed=61   16 on   eta=0.7119 (ref 1.0800) nexc=0 L=551.4 E=13577.9 kJ T=149.7 deg=31480 in/band=145/188 t=127.7s
+  [130/330] seed=61   25 off  eta=0.7892 (ref 1.2959) nexc=0 L=544.6 E=13392.9 kJ T=147.8 deg=0 in/band=70/188 t=125.9s
+  [133/330] seed=67   NOMINAL ok  L=541.0 m  E=13186.3 kJ  eta=0.7766  cells=172  t=97.5 s
+  [133/330] seed=67    8 off  eta=0.5364 (ref 0.9030) nexc=0 L=543.4 E=13279.6 kJ T=131.9 deg=0 in/band=166/172 t=43.7s
+  [136/330] seed=67   12 on   eta=0.6230 (ref 0.9894) nexc=0 L=543.4 E=13279.6 kJ T=131.9 deg=12650 in/band=166/172 t=43.8s
+  [139/330] seed=67   20 off  eta=0.8049 (ref 1.1712) nexc=24 L=543.4 E=13279.6 kJ T=131.9 deg=0 in/band=166/172 t=44.2s
+  [142/330] seed=67   25 on   eta=0.7572 (ref 1.2940) nexc=0 L=538.8 E=13217.4 kJ T=142.2 deg=17378 in/band=118/172 t=43.5s
+  [145/330] seed=71   NOMINAL ok  L=544.1 m  E=12927.4 kJ  eta=0.7702  cells=179  t=43.2 s
+  [145/330] seed=71    8 on   eta=0.7661 (ref 0.9029) nexc=0 L=539.4 E=12795.8 kJ T=152.8 deg=7874 in/band=80/178 t=43.1s
+  [148/330] seed=71   16 off  eta=0.7661 (ref 1.0784) nexc=0 L=539.4 E=12795.8 kJ T=152.8 deg=0 in/band=80/178 t=43.5s
+  [151/330] seed=71   20 on   eta=0.7661 (ref 1.1711) nexc=0 L=540.8 E=12901.8 kJ T=145.3 deg=12466 in/band=81/178 t=43.3s
+  [154/330] seed=71   25 off0 eta=1.2940 (ref 1.2940) nexc=59 L=544.1 E=12927.4 kJ T=124.7 deg=0 in/band=178/178 t=43.4s | identical=1
+  [157/330] seed=73   NOMINAL ok  L=548.3 m  E=13081.5 kJ  eta=0.7910  cells=204  t=43.5 s
+  [157/330] seed=73   12 off  eta=0.7641 (ref 0.9894) nexc=0 L=542.4 E=13074.8 kJ T=186.7 deg=0 in/band=65/202 t=44.0s
+  [160/330] seed=73   16 on   eta=0.7641 (ref 1.0784) nexc=0 L=542.4 E=13074.8 kJ T=186.7 deg=13906 in/band=65/202 t=44.6s
+  [163/330] seed=73   25 off  eta=0.7756 (ref 1.2940) nexc=0 L=541.5 E=13104.2 kJ T=166.4 deg=0 in/band=52/202 t=44.8s
+  [166/330] seed=79   NOMINAL ok  L=540.1 m  E=12888.3 kJ  eta=0.7644  cells=207  t=43.9 s
+  [166/330] seed=79    8 off  eta=0.7722 (ref 0.9035) nexc=0 L=539.4 E=12745.0 kJ T=141.8 deg=0 in/band=71/207 t=44.2s
+  [169/330] seed=79   12 on   eta=0.7340 (ref 0.9900) nexc=0 L=536.5 E=12784.2 kJ T=164.4 deg=9292 in/band=128/207 t=44.1s
+  [172/330] seed=79   20 off  eta=0.8041 (ref 1.1718) nexc=27 L=536.5 E=12784.2 kJ T=164.4 deg=0 in/band=128/207 t=44.3s
+  [175/330] seed=79   25 on   eta=0.7722 (ref 1.2948) nexc=0 L=540.6 E=12812.8 kJ T=170.8 deg=14362 in/band=83/207 t=44.3s
+  [178/330] seed=83   NOMINAL ok  L=539.4 m  E=12958.0 kJ  eta=0.7755  cells=185  t=44.2 s
+  [178/330] seed=83    8 on   eta=0.9028 (ref 0.9041) nexc=3 L=542.5 E=13075.4 kJ T=147.2 deg=8310 in/band=115/185 t=43.5s
+  [181/330] seed=83   16 off  eta=1.0783 (ref 1.0798) nexc=3 L=542.5 E=13075.4 kJ T=147.2 deg=0 in/band=115/185 t=44.0s
+  [184/330] seed=83   20 on   eta=1.1710 (ref 1.1727) nexc=3 L=537.5 E=12934.3 kJ T=164.5 deg=13594 in/band=127/185 t=43.3s
+  [187/330] seed=83   25 off0 eta=1.2957 (ref 1.2957) nexc=90 L=539.4 E=12958.0 kJ T=140.0 deg=0 in/band=185/185 t=43.8s | identical=1
+  [190/330] seed=89   12 off  eta=0.7368 (ref 0.9897) nexc=0 L=543.3 E=13114.7 kJ T=167.6 deg=0 in/band=168/196 t=44.1s
+  [193/330] seed=89   16 on   eta=0.7368 (ref 1.0788) nexc=0 L=543.3 E=13114.7 kJ T=167.6 deg=23534 in/band=168/196 t=45.6s
+  [196/330] seed=89   25 off  eta=0.7436 (ref 1.2944) nexc=0 L=544.4 E=13200.2 kJ T=191.2 deg=0 in/band=175/196 t=45.1s
+  [199/330] seed=97   NOMINAL ok  L=541.2 m  E=12396.8 kJ  eta=0.7610  cells=197  t=42.9 s
+  [199/330] seed=97    8 off  eta=0.7094 (ref 0.9033) nexc=0 L=539.8 E=12290.8 kJ T=143.3 deg=0 in/band=126/194 t=43.2s
+  [202/330] seed=97   12 on   eta=0.7094 (ref 0.9898) nexc=0 L=539.8 E=12290.8 kJ T=143.3 deg=8392 in/band=126/194 t=43.0s
+  [205/330] seed=97   20 off  eta=0.8042 (ref 1.1717) nexc=24 L=539.8 E=12290.8 kJ T=143.3 deg=0 in/band=126/194 t=43.3s
+  [208/330] seed=97   25 on   eta=0.7432 (ref 1.2946) nexc=0 L=545.0 E=12371.8 kJ T=163.5 deg=13500 in/band=136/194 t=43.2s
+  [211/330] seed=101  NOMINAL ok  L=548.2 m  E=13538.9 kJ  eta=0.7806  cells=197  t=43.6 s
+  [211/330] seed=101   8 on   eta=0.7461 (ref 0.9031) nexc=0 L=549.2 E=13616.9 kJ T=147.8 deg=10206 in/band=130/197 t=44.0s
+  [214/330] seed=101  16 off  eta=0.7461 (ref 1.0787) nexc=0 L=549.2 E=13616.9 kJ T=147.8 deg=0 in/band=130/197 t=44.4s
+  [217/330] seed=101  20 on   eta=0.7658 (ref 1.1714) nexc=0 L=539.4 E=13508.2 kJ T=184.1 deg=16202 in/band=69/197 t=43.9s
+  [220/330] seed=101  25 off0 eta=1.2943 (ref 1.2943) nexc=120 L=548.2 E=13538.9 kJ T=147.4 deg=0 in/band=197/197 t=44.2s | identical=1
+  [223/330] seed=103  NOMINAL ok  L=541.1 m  E=13389.9 kJ  eta=0.7824  cells=201  t=44.1 s
+  [223/330] seed=103  12 off  eta=0.7972 (ref 0.9911) nexc=0 L=550.3 E=13482.6 kJ T=162.3 deg=0 in/band=66/200 t=43.9s
+  [226/330] seed=103  16 on   eta=0.7972 (ref 1.0803) nexc=0 L=550.3 E=13482.6 kJ T=162.3 deg=14772 in/band=66/200 t=44.2s
+  [229/330] seed=103  25 off  eta=0.7581 (ref 1.2962) nexc=0 L=551.0 E=13413.0 kJ T=159.8 deg=0 in/band=75/200 t=44.4s
+  [232/330] seed=107  NOMINAL ok  L=543.4 m  E=13169.9 kJ  eta=0.7531  cells=194  t=43.8 s
+  [232/330] seed=107   8 off  eta=0.5366 (ref 0.9039) nexc=0 L=536.3 E=13230.2 kJ T=160.7 deg=0 in/band=160/193 t=43.7s
+  [235/330] seed=107  12 on   eta=0.6232 (ref 0.9905) nexc=0 L=541.3 E=13213.4 kJ T=150.2 deg=8748 in/band=150/193 t=43.8s
+  [238/330] seed=107  20 off  eta=0.8052 (ref 1.1724) nexc=61 L=541.3 E=13213.4 kJ T=150.2 deg=0 in/band=150/193 t=44.2s
+  [241/330] seed=107  25 on   eta=0.7606 (ref 1.2954) nexc=0 L=544.5 E=13251.6 kJ T=150.9 deg=13876 in/band=74/193 t=43.7s
+  [244/330] seed=109  NOMINAL ok  L=541.3 m  E=12674.8 kJ  eta=0.7379  cells=173  t=43.3 s
+  [244/330] seed=109   8 on   eta=0.5357 (ref 0.9030) nexc=0 L=544.9 E=12753.0 kJ T=130.1 deg=6724 in/band=135/171 t=43.5s
+  [247/330] seed=109  16 off  eta=0.7112 (ref 1.0785) nexc=0 L=544.9 E=12753.0 kJ T=130.1 deg=0 in/band=135/171 t=44.0s
+  [250/330] seed=109  20 on   eta=0.6205 (ref 1.1712) nexc=0 L=543.1 E=12741.9 kJ T=140.9 deg=10892 in/band=168/171 t=44.1s
+  [253/330] seed=109  25 off0 eta=1.2941 (ref 1.2941) nexc=26 L=541.3 E=12674.8 kJ T=140.7 deg=0 in/band=171/171 t=43.7s | identical=1
+  [256/330] seed=113  NOMINAL ok  L=546.5 m  E=14082.0 kJ  eta=0.7896  cells=198  t=44.6 s
+  [256/330] seed=113  12 off  eta=0.8016 (ref 0.9902) nexc=3 L=543.4 E=14069.6 kJ T=149.6 deg=0 in/band=106/198 t=44.8s
+  [259/330] seed=113  16 on   eta=0.7880 (ref 1.0794) nexc=0 L=544.8 E=14097.1 kJ T=144.7 deg=22356 in/band=91/198 t=44.4s
+  [262/330] seed=113  25 off  eta=0.7920 (ref 1.2951) nexc=0 L=558.7 E=14089.3 kJ T=128.4 deg=0 in/band=19/198 t=44.9s
+  [265/330] seed=127  NOMINAL ok  L=540.0 m  E=13226.7 kJ  eta=0.7860  cells=174  t=45.0 s
+  [265/330] seed=127   8 off  eta=0.7793 (ref 0.9032) nexc=0 L=544.3 E=13226.8 kJ T=164.5 deg=0 in/band=96/172 t=45.2s
+  [268/330] seed=127  12 on   eta=0.7793 (ref 0.9896) nexc=0 L=544.3 E=13226.8 kJ T=164.5 deg=9482 in/band=96/172 t=44.9s
+  [271/330] seed=127  20 off  eta=0.8044 (ref 1.1714) nexc=25 L=544.3 E=13226.8 kJ T=164.5 deg=0 in/band=96/172 t=45.0s
+  [274/330] seed=127  25 on   eta=0.7437 (ref 1.2943) nexc=0 L=542.0 E=13162.0 kJ T=164.7 deg=14804 in/band=102/172 t=44.3s
+  [277/330] seed=131  NOMINAL ok  L=541.7 m  E=12981.1 kJ  eta=0.7690  cells=207  t=44.2 s
+  [277/330] seed=131   8 on   eta=0.9040 (ref 0.9041) nexc=2 L=549.0 E=13051.0 kJ T=155.6 deg=10030 in/band=104/207 t=43.8s
+  [280/330] seed=131  16 off  eta=1.0797 (ref 1.0799) nexc=2 L=549.0 E=13051.0 kJ T=155.6 deg=0 in/band=104/207 t=44.2s
+  [283/330] seed=131  20 on   eta=1.1725 (ref 1.1727) nexc=2 L=546.7 E=12990.6 kJ T=164.8 deg=15488 in/band=105/207 t=44.2s
+  [286/330] seed=131  25 off0 eta=1.2957 (ref 1.2957) nexc=133 L=541.7 E=12981.1 kJ T=191.3 deg=0 in/band=207/207 t=44.0s | identical=1
+  [289/330] seed=137  NOMINAL ok  L=550.9 m  E=12927.5 kJ  eta=0.7865  cells=205  t=44.4 s
+  [289/330] seed=137  12 off  eta=0.6232 (ref 0.9897) nexc=0 L=550.4 E=12931.4 kJ T=145.9 deg=0 in/band=192/203 t=44.0s
+  [292/330] seed=137  16 on   eta=0.7124 (ref 1.0788) nexc=0 L=550.4 E=12931.4 kJ T=145.9 deg=14928 in/band=192/203 t=44.0s
+  [295/330] seed=137  25 off  eta=0.7437 (ref 1.2944) nexc=0 L=544.4 E=13209.5 kJ T=186.0 deg=0 in/band=177/203 t=45.2s
+  [298/330] seed=139  NOMINAL ok  L=546.3 m  E=13238.5 kJ  eta=0.7614  cells=209  t=44.5 s
+  [298/330] seed=139   8 off  eta=0.9030 (ref 0.9035) nexc=3 L=559.3 E=13378.7 kJ T=163.3 deg=0 in/band=124/208 t=44.3s
+  [301/330] seed=139  12 on   eta=0.9895 (ref 0.9900) nexc=3 L=559.3 E=13378.7 kJ T=163.3 deg=14662 in/band=124/208 t=44.1s
+  [304/330] seed=139  20 off  eta=1.1712 (ref 1.1718) nexc=51 L=559.3 E=13378.7 kJ T=163.3 deg=0 in/band=124/208 t=44.6s
+  [307/330] seed=139  25 on   eta=1.2940 (ref 1.2948) nexc=1 L=541.8 E=13292.9 kJ T=168.0 deg=19668 in/band=151/208 t=44.1s
+  [310/330] seed=149  NOMINAL ok  L=546.8 m  E=12885.6 kJ  eta=0.7815  cells=180  t=43.8 s
+  [310/330] seed=149   8 on   eta=0.7403 (ref 0.9033) nexc=0 L=539.3 E=12827.7 kJ T=125.6 deg=11288 in/band=82/178 t=43.4s
+  [313/330] seed=149  16 off  eta=0.7403 (ref 1.0789) nexc=0 L=539.3 E=12827.7 kJ T=125.6 deg=0 in/band=82/178 t=43.8s
+  [316/330] seed=149  20 on   eta=0.7403 (ref 1.1716) nexc=0 L=539.2 E=12832.6 kJ T=127.2 deg=15822 in/band=82/178 t=44.2s
+  [319/330] seed=149  25 off0 eta=1.2945 (ref 1.2945) nexc=73 L=546.8 E=12885.6 kJ T=113.2 deg=0 in/band=178/178 t=44.1s | identical=1
+  [322/330] seed=151  NOMINAL ok  L=546.8 m  E=13159.2 kJ  eta=0.7840  cells=203  t=44.5 s
+  [322/330] seed=151  12 off  eta=0.9899 (ref 0.9902) nexc=1 L=544.6 E=13104.6 kJ T=141.1 deg=0 in/band=75/201 t=44.1s
+  [325/330] seed=151  16 on   eta=1.0790 (ref 1.0793) nexc=1 L=544.6 E=13104.6 kJ T=141.1 deg=9048 in/band=75/201 t=44.1s
+  [328/330] seed=151  25 off  eta=0.7521 (ref 1.2950) nexc=0 L=552.1 E=13249.0 kJ T=144.5 deg=0 in/band=140/201 t=44.6s
+part 1/3 done -> D:\Ѹ������\С���� ����\10_����_С���İ�\runs\_tari_band\part_01.txt

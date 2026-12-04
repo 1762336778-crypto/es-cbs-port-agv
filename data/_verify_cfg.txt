@@ -1,0 +1,7 @@
+当前配置: map 132x120, d=396.00 m, cell=3
+terrain.K=5.000  patch.n=6  patch.radius=[2 4]  patch.slope=[8 12]
+cbs: d_cross=9.00 d_safe=3.00 d_follow=9.00
+
+seed=  7 low N= 4 escbs | 重跑 E=6126891.589911 mk=96.0 nd=3 | 存档 E=6126891.589911 mk=96.0 nd=3 | 一致 ✓
+seed=  7 mid N= 8 escbs | 重跑 E=17276922.331795 mk=132.0 nd=11 | 存档 E=17276922.331795 mk=132.0 nd=11 | 一致 ✓
+seed= 19 low N= 4 escbs | 重跑 E=6187560.677969 mk=98.0 nd=3 | 存档 E=6187560.677969 mk=98.0 nd=3 | 一致 ✓

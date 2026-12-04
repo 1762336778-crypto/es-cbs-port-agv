@@ -1,0 +1,134 @@
+=== ablation-final tag=b  seed idx 11..20 (共 10 个) ===
+=== planner=th_cbs_st_dir  d_cross=9.0  low=th_astar_grid_exact  max_time=120 s  max_nodes=2000 ===
+=== 种子 = [59 61 67 71 73 79 83 89 97 101] ===
+seed   cell  N   arm      ok    E_phys/MJ    E_obj/MJ    T_sum makespan  nodes   yld   to     t/s
+seed=59     low   4   A_cbs    0           Inf         Inf      Inf      Inf   1234     0    1  120.70
+seed=59     low   4   B_bias   1         6.607       6.607   264.00    96.00      3     0    0    0.28
+seed=59     low   4   C_yield  1         6.607       6.607   264.00    96.00      3     2    0    0.29
+seed=59     low   4   D_full   1         6.607       6.607   264.00    96.00      3     2    0    0.26
+seed=59     mid   8   A_cbs    0           Inf         Inf      Inf      Inf   1082     0    1  120.32
+seed=59     mid   8   B_bias   1        18.106      18.106   649.00   132.00      5     0    0    0.69
+seed=59     mid   8   C_yield  1        18.106      18.106   649.00   132.00      5     4    0    0.97
+seed=59     mid   8   D_full   1        18.106      18.106   649.00   132.00      5     4    0    0.79
+seed=59     low   12  A_cbs    0           Inf         Inf      Inf      Inf      2     0    0    0.52
+seed=59     low   12  B_bias   0           Inf         Inf      Inf      Inf      2     0    0    0.48
+seed=59     low   12  C_yield  1        40.580      40.580  1980.30   476.80      4     3    0    0.90
+seed=59     low   12  D_full   1        40.580      40.580  1980.30   476.80      4     3    0    0.90
+   [seed 59 done, elapsed 248 s]
+seed=61     low   4   A_cbs    0           Inf         Inf      Inf      Inf   1277     0    1  120.24
+seed=61     low   4   B_bias   1         6.371       6.371   264.00    96.00      3     0    0    0.24
+seed=61     low   4   C_yield  1         6.371       6.371   264.00    96.00      3     2    0    0.24
+seed=61     low   4   D_full   1         6.371       6.371   264.00    96.00      3     2    0    0.23
+seed=61     mid   8   A_cbs    0           Inf         Inf      Inf      Inf   1111     0    1  120.31
+seed=61     mid   8   B_bias   1        17.550      17.550   649.00   132.00      6     0    0    0.77
+seed=61     mid   8   C_yield  1        17.550      17.550   649.00   132.00      6     4    0    0.81
+seed=61     mid   8   D_full   1        17.550      17.550   649.00   132.00      6     4    0    0.80
+seed=61     low   12  A_cbs    0           Inf         Inf      Inf      Inf      8     0    0    1.27
+seed=61     low   12  B_bias   0           Inf         Inf      Inf      Inf      8     0    0    1.22
+seed=61     low   12  C_yield  1        40.311      40.311  1980.30   476.80     10     3    0    1.60
+seed=61     low   12  D_full   1        40.311      40.311  1980.30   476.80     10     3    0    1.57
+   [seed 61 done, elapsed 498 s]
+seed=67     low   4   A_cbs    0           Inf         Inf      Inf      Inf   1274     0    1  120.18
+seed=67     low   4   B_bias   1         6.472       6.472   262.00    96.00      3     0    0    0.24
+seed=67     low   4   C_yield  1         6.472       6.472   262.00    96.00      3     2    0    0.23
+seed=67     low   4   D_full   1         6.472       6.472   262.00    96.00      3     2    0    0.24
+seed=67     mid   8   A_cbs    0           Inf         Inf      Inf      Inf   1087     0    1  120.39
+seed=67     mid   8   B_bias   1        17.964      17.964   647.00   132.00      8     0    0    0.97
+seed=67     mid   8   C_yield  1        17.964      17.964   647.00   132.00      8     4    0    1.01
+seed=67     mid   8   D_full   1        17.964      17.964   647.00   132.00      8     4    0    0.99
+seed=67     low   12  A_cbs    0           Inf         Inf      Inf      Inf      2     0    0    0.47
+seed=67     low   12  B_bias   0           Inf         Inf      Inf      Inf      2     0    0    0.53
+seed=67     low   12  C_yield  1        40.787      40.787  1980.30   476.80      4     3    0    0.88
+seed=67     low   12  D_full   1        40.787      40.787  1980.30   476.80      4     3    0    0.87
+   [seed 67 done, elapsed 745 s]
+seed=71     low   4   A_cbs    1         6.456       6.456   268.00    96.00      4     0    0    0.30
+seed=71     low   4   B_bias   1         6.456       6.456   268.00    96.00      3     0    0    0.23
+seed=71     low   4   C_yield  1         6.456       6.456   268.00    96.00      3     2    0    0.23
+seed=71     low   4   D_full   1         6.456       6.456   268.00    96.00      3     2    0    0.25
+seed=71     mid   8   A_cbs    1        18.046      18.046   653.00   132.00     16     0    0    1.84
+seed=71     mid   8   B_bias   1        18.046      18.046   653.00   132.00      8     0    0    0.95
+seed=71     mid   8   C_yield  1        18.046      18.046   653.00   132.00      8     4    0    1.02
+seed=71     mid   8   D_full   1        18.046      18.046   653.00   132.00      8     4    0    1.04
+seed=71     low   12  A_cbs    0           Inf         Inf      Inf      Inf     12     0    0    1.66
+seed=71     low   12  B_bias   0           Inf         Inf      Inf      Inf     12     0    0    1.72
+seed=71     low   12  C_yield  1        40.636      40.636  1984.30   476.80     14     3    0    2.06
+seed=71     low   12  D_full   1        40.636      40.636  1984.30   476.80     14     3    0    2.16
+   [seed 71 done, elapsed 759 s]
+seed=73     low   4   A_cbs    1         6.452       6.452   264.00    96.00      4     0    0    0.29
+seed=73     low   4   B_bias   1         6.452       6.452   264.00    96.00      3     0    0    0.22
+seed=73     low   4   C_yield  1         6.452       6.452   264.00    96.00      3     2    0    0.22
+seed=73     low   4   D_full   1         6.452       6.452   264.00    96.00      3     2    0    0.22
+seed=73     mid   8   A_cbs    0           Inf         Inf      Inf      Inf   1153     0    1  120.26
+seed=73     mid   8   B_bias   1        17.892      17.892   649.00   132.00     12     0    0    1.40
+seed=73     mid   8   C_yield  1        17.892      17.892   649.00   132.00     12     5    0    1.46
+seed=73     mid   8   D_full   1        17.892      17.892   649.00   132.00     12     5    0    1.39
+seed=73     low   12  A_cbs    0           Inf         Inf      Inf      Inf      2     0    0    0.50
+seed=73     low   12  B_bias   0           Inf         Inf      Inf      Inf      2     0    0    0.51
+seed=73     low   12  C_yield  1        40.766      40.766  1984.30   476.80      4     3    0    0.88
+seed=73     low   12  D_full   1        40.766      40.766  1984.30   476.80      4     3    0    0.85
+   [seed 73 done, elapsed 887 s]
+seed=79     low   4   A_cbs    0           Inf         Inf      Inf      Inf   1242     0    1  120.15
+seed=79     low   4   B_bias   1         6.576       6.576   263.00    96.00      3     0    0    0.23
+seed=79     low   4   C_yield  1         6.576       6.576   263.00    96.00      3     2    0    0.25
+seed=79     low   4   D_full   1         6.576       6.576   263.00    96.00      3     2    0    0.24
+seed=79     mid   8   A_cbs    0           Inf         Inf      Inf      Inf   1067     0    1  120.29
+seed=79     mid   8   B_bias   1        18.011      18.011   648.00   132.00      5     0    0    0.63
+seed=79     mid   8   C_yield  1        18.011      18.011   648.00   132.00      5     4    0    0.67
+seed=79     mid   8   D_full   1        18.011      18.011   648.00   132.00      5     4    0    0.66
+seed=79     low   12  A_cbs    0           Inf         Inf      Inf      Inf     30     0    0    3.86
+seed=79     low   12  B_bias   0           Inf         Inf      Inf      Inf     30     0    0    3.92
+seed=79     low   12  C_yield  1        40.433      40.433  1980.30   476.80     29     4    0    3.97
+seed=79     low   12  D_full   1        40.433      40.433  1980.30   476.80     29     4    0    3.93
+   [seed 79 done, elapsed 1146 s]
+seed=83     low   4   A_cbs    0           Inf         Inf      Inf      Inf   1253     0    1  120.20
+seed=83     low   4   B_bias   1         6.424       6.424   262.00    96.00      3     0    0    0.23
+seed=83     low   4   C_yield  1         6.424       6.424   262.00    96.00      3     2    0    0.24
+seed=83     low   4   D_full   1         6.424       6.424   262.00    96.00      3     2    0    0.23
+seed=83     mid   8   A_cbs    0           Inf         Inf      Inf      Inf   1068     0    1  120.35
+seed=83     mid   8   B_bias   1        17.912      17.912   647.00   132.00      5     0    0    0.66
+seed=83     mid   8   C_yield  1        17.912      17.912   647.00   132.00      5     4    0    0.70
+seed=83     mid   8   D_full   1        17.912      17.912   647.00   132.00      5     4    0    0.72
+seed=83     low   12  A_cbs    0           Inf         Inf      Inf      Inf      6     0    0    0.99
+seed=83     low   12  B_bias   0           Inf         Inf      Inf      Inf      6     0    0    0.99
+seed=83     low   12  C_yield  1        40.769      40.769  1989.30   476.80      5     3    0    1.08
+seed=83     low   12  D_full   1        40.769      40.769  1989.30   476.80      5     3    0    1.06
+   [seed 83 done, elapsed 1394 s]
+seed=89     low   4   A_cbs    0           Inf         Inf      Inf      Inf   1343     0    1  120.13
+seed=89     low   4   B_bias   1         6.240       6.240   264.00    96.00      3     0    0    0.21
+seed=89     low   4   C_yield  1         6.240       6.240   264.00    96.00      3     2    0    0.22
+seed=89     low   4   D_full   1         6.240       6.240   264.00    96.00      3     2    0    0.21
+seed=89     mid   8   A_cbs    0           Inf         Inf      Inf      Inf   1134     0    1  120.27
+seed=89     mid   8   B_bias   1        17.777      17.777   650.00   133.00      9     0    0    1.09
+seed=89     mid   8   C_yield  1        17.777      17.777   650.00   133.00     11     5    0    1.37
+seed=89     mid   8   D_full   1        17.777      17.777   650.00   133.00     11     5    0    1.29
+seed=89     low   12  A_cbs    0           Inf         Inf      Inf      Inf      4     0    0    0.74
+seed=89     low   12  B_bias   0           Inf         Inf      Inf      Inf      4     0    0    0.74
+seed=89     low   12  C_yield  1        39.673      39.673  1980.30   476.80      6     4    0    1.13
+seed=89     low   12  D_full   1        39.673      39.673  1980.30   476.80      6     4    0    1.13
+   [seed 89 done, elapsed 1643 s]
+seed=97     low   4   A_cbs    0           Inf         Inf      Inf      Inf   1218     0    1  120.20
+seed=97     low   4   B_bias   1         6.139       6.139   266.00    96.00      3     0    0    0.25
+seed=97     low   4   C_yield  1         6.139       6.139   266.00    96.00      3     2    0    0.24
+seed=97     low   4   D_full   1         6.139       6.139   266.00    96.00      3     2    0    0.23
+seed=97     mid   8   A_cbs    0           Inf         Inf      Inf      Inf   1044     0    1  120.37
+seed=97     mid   8   B_bias   1        17.084      17.084   651.00   132.00      9     0    0    1.07
+seed=97     mid   8   C_yield  1        16.820      16.820   690.60   132.00      9     5    0    1.13
+seed=97     mid   8   D_full   1        16.820      16.820   690.60   132.00      9     5    0    1.11
+seed=97     low   12  A_cbs    0           Inf         Inf      Inf      Inf      2     0    0    0.51
+seed=97     low   12  B_bias   0           Inf         Inf      Inf      Inf      2     0    0    0.50
+seed=97     low   12  C_yield  1        38.737      38.737  1980.30   476.80      4     3    0    0.88
+seed=97     low   12  D_full   1        38.737      38.737  1980.30   476.80      4     3    0    0.90
+   [seed 97 done, elapsed 1891 s]
+seed=101    low   4   A_cbs    1         6.606       6.606   265.00    96.00      4     0    0    0.31
+seed=101    low   4   B_bias   1         6.606       6.606   265.00    96.00      3     0    0    0.24
+seed=101    low   4   C_yield  1         6.606       6.606   265.00    96.00      3     2    0    0.25
+seed=101    low   4   D_full   1         6.606       6.606   265.00    96.00      3     2    0    0.23
+seed=101    mid   8   A_cbs    1        18.040      18.040   650.00   132.00     47     0    0    5.15
+seed=101    mid   8   B_bias   1        18.040      18.040   650.00   132.00      9     0    0    1.10
+seed=101    mid   8   C_yield  1        18.040      18.040   650.00   132.00      9     5    0    1.12
+seed=101    mid   8   D_full   1        18.040      18.040   650.00   132.00      9     5    0    1.08
+seed=101    low   12  A_cbs    0           Inf         Inf      Inf      Inf     16     0    0    2.14
+seed=101    low   12  B_bias   0           Inf         Inf      Inf      Inf     16     0    0    2.15
+seed=101    low   12  C_yield  1        40.804      40.804  1988.20   476.80      6     4    0    1.23
+seed=101    low   12  D_full   1        40.804      40.804  1988.20   476.80      6     4    0    1.20
+   [seed 101 done, elapsed 1908 s]

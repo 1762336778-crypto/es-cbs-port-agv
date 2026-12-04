@@ -1,0 +1,15 @@
+=== dir tag=t02  seed idx 28..28 (共 1 个)  [d_cross=9.0 m, th_conflict_dir] ===
+=== 预算：max_time=120 s, max_nodes=2000；种子 = 139 ===
+seed=139  low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  679 nc= 678 yl=  0 to=1 t= 120.39 np=0
+seed=139  low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  691 nc= 690 yl=  0 to=1 t= 120.28 np=0
+seed=139  low   N=4   pbs    ok=1 E=     6.785 T=  265.00 mk=   97.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.40 np=4
+seed=139  low   N=4   escbs  ok=1 E=     6.785 T=  265.00 mk=   97.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.61 np=4
+seed=139  mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  543 nc= 542 yl=  0 to=1 t= 120.81 np=0
+seed=139  mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  592 nc= 591 yl=  0 to=1 t= 120.60 np=0
+seed=139  mid   N=8   pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  135 nc= 134 yl=  0 to=1 t= 120.78 np=0
+seed=139  mid   N=8   escbs  ok=1 E=    17.929 T=  650.00 mk=  132.00 nd=   10 nc=   9 yl=  4 to=0 t=   2.79 np=8
+seed=139  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   1.07 np=0
+seed=139  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   1.10 np=0
+seed=139  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.72 np=0
+seed=139  low   N=12  escbs  ok=1 E=    40.333 T= 1980.30 mk=  476.80 nd=    4 nc=   3 yl=  3 to=0 t=   1.93 np=12
+   [seed 139 done, elapsed 613 s]

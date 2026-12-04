@@ -1,0 +1,76 @@
+=== main_result
+  level  class=char  size=[1 4]
+  Ns  class=double  size=[1 5]
+  cfg  class=struct  size=[1 1]
+      fields: map, band, yard, zones, prim, agv, safety, terrain, patch, task, fleet, payload, dpcr, cbs, solver, escbs
+  REC  class=struct  size=[1 38]
+      fields: level, N, mode, success, E_obj, E_phys, makespan, T_total, nodes, n_branch, n_conf, n_yield, time, timeout
+=== tari
+  T  class=struct  size=[1 72]
+      fields: level, N, mode, success, eta_max, n_tari, margin_min, n_attach, E_phys, makespan
+=== mainpath_recheck_main
+  SEEDS  class=double  size=[1 30]
+  CELLS  class=cell  size=[3 2]
+      cell{1} = low
+  METHODS  class=cell  size=[1 1]
+      cell{1} = escbs
+  OUT  class=struct  size=[1 90]
+      fields: seed, level, N, mode, r_ok, ref_ok, dE, dNodes, dConf, dYield, same, ref_found
+=== case6
+  SEED  class=double  size=[1 1]
+  S6  class=double  size=[1 6]
+  SOC6  class=double  size=[1 6]
+  P  class=struct  size=[1 1]
+      fields: tag, level, gap, tide, r, CAR, FP, prio, usedT, retried, CHK
+  C  class=struct  size=[1 1]
+      fields: tag, level, gap, tide, r, CAR, FP, prio, usedT, retried, CHK
+  SW  class=struct  size=[1 5]
+      fields: level, spread, gap, ok, nodes, nc, ny, nWait, nDetour, E, mk, time, nOv, minSep, waitCar, waitSec, waitPrio
+  META  class=struct  size=[1 1]
+      fields: planner, conflict_fn, low, d_cross, d_safe, d_follow, dt, max_nodes, w_T, beta0, seed, S6, SOC6, band, Q, max_yield, max_wait_tot, v_max
+=== cov50
+  SEEDS  class=double  size=[1 50]
+  FS  class=double  size=[1 5]
+  MODES  class=cell  size=[1 2]
+      cell{1} = A
+  E  class=cell  size=[1 2]
+      cell{1} size=[50 5 3]
+  L  class=cell  size=[1 2]
+      cell{1} size=[50 5 3]
+  HIT  class=cell  size=[1 2]
+      cell{1} size=[50 5 3]
+  NDEG  class=cell  size=[1 2]
+      cell{1} size=[50 5]
+  OVER  class=cell  size=[1 2]
+      cell{1} size=[50 1]
+=== pso_cmp_main
+  RGRID  class=double  size=[1 11]
+  OUT  class=struct  size=[1 1]
+      fields: cfg_d_cross, Rgrid, seed, calib_broken, eq_diff_E, eq_diff_Ep, eq_diff_ok, eq_diff_node, TAB, SC, PSO, CUR, Nproxy_argmin, fproxy_min, avg_slope, surrogate_selfcheck
+  TAB  class=struct  size=[1 33]
+      fields: scenario, R, success, E_total, E_phys, T_sum, makespan, nodes, n_yield, time, f, flat, restart_E, time_tot
+  SC  class=struct  size=[1 3]
+      fields: name, N, ok, f, time, time_tot, nodes, E, unique_solutions, R_star, f_star, E_star, t_min, t_max, tt_min, tt_max
+  PSO  class=struct  size=[1 12]
+      fields: param, scenario, N_pso, N_meas, dev, f_pso, f_meas, f_at_pso, E_dev_pct, R_eval, slope_src
+  CUR  class=double  size=[50 2]
+=== reorder_stats
+  PS  class=struct  size=[1 540]
+      fields: seed, level, N, R, success, E_total, E_phys, T_total, makespan, nodes, n_conf, n_yield, timeout, time, time_restart, wall, n_reorder, n_ordchg, n_solchg, n_distinct_E, log_E, log_ok, log_nodes, log_ord, log_dsol, log_origt, log_dprio, prio0, prioLast, prio_src
+  META0  class=struct  size=[1 1]
+      fields: d_cross, d_safe, d_follow, max_time, max_nodes, beta0, w_T, conflict_fn, planner, solver, reorder, normPrio, R_grid
+  RGB  class=double  size=[1 6]
+  CONDS  class=cell  size=[3 1]
+      cell{1} = low4
+  A  class=struct  size=[1 18]
+      fields: cond, R, n, ok, nE, Emu, Esd, MKmu, MKsd, Tsum, wallmu, wallsum, re, ord, sol, resp, nEu, to
+  B  class=struct  size=[1 15]
+      fields: cond, R, npair, dE, dEpct, nimp, neq, nwor, pE, dMk, pMK, dTs, onlyR, only1, dEvec
+=== ms30_a
+  SEEDS  class=double  size=[1 8]
+  CELLS  class=cell  size=[3 2]
+      cell{1} = low
+  METHODS  class=cell  size=[1 4]
+      cell{1} = cbs
+  MS  class=struct  size=[1 96]
+      fields: seed, level, N, mode, success, E_phys, makespan, T_total, nodes, n_branch, n_conf, n_yield, time, timeout

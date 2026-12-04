@@ -1,0 +1,101 @@
+=== fp_paths50 tag=pe  idx 31..50 (20 种子)  methods=pbs escbs  ===
+seed=157  low   N=4   pbs    ok=1 E=     6.356 nd=    1 to=0 t=   0.46 np=4
+seed=157  low   N=4   escbs  ok=1 E=     6.356 nd=    3 to=0 t=   0.45 np=4
+seed=157  mid   N=8   pbs    ok=1 E=    17.568 nd=    2 to=0 t=   0.75 np=8
+seed=157  mid   N=8   escbs  ok=1 E=    17.568 nd=    5 to=0 t=   0.68 np=8
+   [seed 157 done, elapsed 3 s]
+seed=163  low   N=4   pbs    ok=1 E=     6.718 nd=    1 to=0 t=   0.14 np=4
+seed=163  low   N=4   escbs  ok=1 E=     6.718 nd=    3 to=0 t=   0.25 np=4
+seed=163  mid   N=8   pbs    ok=0 E=       Inf nd=  361 to=1 t= 120.27 np=0
+seed=163  mid   N=8   escbs  ok=1 E=    18.321 nd=    9 to=0 t=   1.07 np=8
+   [seed 163 done, elapsed 125 s]
+seed=167  low   N=4   pbs    ok=1 E=     6.291 nd=    1 to=0 t=   0.12 np=4
+seed=167  low   N=4   escbs  ok=1 E=     6.291 nd=    3 to=0 t=   0.21 np=4
+seed=167  mid   N=8   pbs    ok=0 E=       Inf nd=  373 to=1 t= 120.09 np=0
+seed=167  mid   N=8   escbs  ok=1 E=    18.176 nd=    5 to=0 t=   0.60 np=8
+   [seed 167 done, elapsed 246 s]
+seed=173  low   N=4   pbs    ok=1 E=     6.259 nd=    1 to=0 t=   0.12 np=4
+seed=173  low   N=4   escbs  ok=1 E=     6.259 nd=    3 to=0 t=   0.21 np=4
+seed=173  mid   N=8   pbs    ok=1 E=    17.477 nd=    2 to=0 t=   0.66 np=8
+seed=173  mid   N=8   escbs  ok=1 E=    17.477 nd=    5 to=0 t=   0.61 np=8
+   [seed 173 done, elapsed 247 s]
+seed=179  low   N=4   pbs    ok=1 E=     6.359 nd=    1 to=0 t=   0.11 np=4
+seed=179  low   N=4   escbs  ok=1 E=     6.359 nd=    3 to=0 t=   0.21 np=4
+seed=179  mid   N=8   pbs    ok=1 E=    17.691 nd=    2 to=0 t=   0.65 np=8
+seed=179  mid   N=8   escbs  ok=1 E=    18.130 nd=    7 to=0 t=   0.80 np=8
+   [seed 179 done, elapsed 249 s]
+seed=181  low   N=4   pbs    ok=1 E=     6.495 nd=    1 to=0 t=   0.12 np=4
+seed=181  low   N=4   escbs  ok=1 E=     6.495 nd=    3 to=0 t=   0.22 np=4
+seed=181  mid   N=8   pbs    ok=0 E=       Inf nd=  369 to=1 t= 120.11 np=0
+seed=181  mid   N=8   escbs  ok=1 E=    18.121 nd=    6 to=0 t=   0.70 np=8
+   [seed 181 done, elapsed 371 s]
+seed=191  low   N=4   pbs    ok=1 E=     6.237 nd=    1 to=0 t=   0.11 np=4
+seed=191  low   N=4   escbs  ok=1 E=     6.237 nd=    3 to=0 t=   0.21 np=4
+seed=191  mid   N=8   pbs    ok=0 E=       Inf nd=  374 to=1 t= 120.09 np=0
+seed=191  mid   N=8   escbs  ok=1 E=    17.810 nd=    7 to=0 t=   0.79 np=8
+   [seed 191 done, elapsed 492 s]
+seed=193  low   N=4   pbs    ok=1 E=     6.275 nd=    1 to=0 t=   0.11 np=4
+seed=193  low   N=4   escbs  ok=1 E=     6.275 nd=    3 to=0 t=   0.20 np=4
+seed=193  mid   N=8   pbs    ok=0 E=       Inf nd=  367 to=1 t= 120.05 np=0
+seed=193  mid   N=8   escbs  ok=1 E=    17.803 nd=    7 to=0 t=   0.79 np=8
+   [seed 193 done, elapsed 613 s]
+seed=197  low   N=4   pbs    ok=1 E=     6.711 nd=    1 to=0 t=   0.12 np=4
+seed=197  low   N=4   escbs  ok=1 E=     6.711 nd=    3 to=0 t=   0.22 np=4
+seed=197  mid   N=8   pbs    ok=1 E=    18.125 nd=    2 to=0 t=   0.68 np=8
+seed=197  mid   N=8   escbs  ok=1 E=    18.125 nd=    5 to=0 t=   0.61 np=8
+   [seed 197 done, elapsed 615 s]
+seed=199  low   N=4   pbs    ok=1 E=     6.581 nd=    1 to=0 t=   0.12 np=4
+seed=199  low   N=4   escbs  ok=1 E=     6.581 nd=    3 to=0 t=   0.21 np=4
+seed=199  mid   N=8   pbs    ok=1 E=    17.671 nd=    2 to=0 t=   0.64 np=8
+seed=199  mid   N=8   escbs  ok=1 E=    17.671 nd=    5 to=0 t=   0.60 np=8
+   [seed 199 done, elapsed 616 s]
+seed=211  low   N=4   pbs    ok=1 E=     6.333 nd=    1 to=0 t=   0.11 np=4
+seed=211  low   N=4   escbs  ok=1 E=     6.333 nd=    3 to=0 t=   0.21 np=4
+seed=211  mid   N=8   pbs    ok=0 E=       Inf nd=  381 to=1 t= 120.04 np=0
+seed=211  mid   N=8   escbs  ok=1 E=    17.628 nd=    6 to=0 t=   0.95 np=8
+   [seed 211 done, elapsed 738 s]
+seed=223  low   N=4   pbs    ok=1 E=     6.638 nd=    1 to=0 t=   0.12 np=4
+seed=223  low   N=4   escbs  ok=1 E=     6.638 nd=    3 to=0 t=   0.21 np=4
+seed=223  mid   N=8   pbs    ok=0 E=       Inf nd=  368 to=1 t= 120.29 np=0
+seed=223  mid   N=8   escbs  ok=1 E=    18.081 nd=    7 to=0 t=   0.79 np=8
+   [seed 223 done, elapsed 859 s]
+seed=227  low   N=4   pbs    ok=1 E=     6.707 nd=    1 to=0 t=   0.12 np=4
+seed=227  low   N=4   escbs  ok=1 E=     6.707 nd=    3 to=0 t=   0.22 np=4
+seed=227  mid   N=8   pbs    ok=1 E=    18.708 nd=    3 to=0 t=   0.99 np=8
+seed=227  mid   N=8   escbs  ok=1 E=    18.692 nd=    8 to=0 t=   0.92 np=8
+   [seed 227 done, elapsed 862 s]
+seed=229  low   N=4   pbs    ok=1 E=     6.358 nd=    1 to=0 t=   0.11 np=4
+seed=229  low   N=4   escbs  ok=1 E=     6.358 nd=    3 to=0 t=   0.20 np=4
+seed=229  mid   N=8   pbs    ok=1 E=    17.719 nd=    3 to=0 t=   0.97 np=8
+seed=229  mid   N=8   escbs  ok=1 E=    18.246 nd=    6 to=0 t=   0.69 np=8
+   [seed 229 done, elapsed 864 s]
+seed=233  low   N=4   pbs    ok=1 E=     6.288 nd=    1 to=0 t=   0.13 np=4
+seed=233  low   N=4   escbs  ok=1 E=     6.288 nd=    3 to=0 t=   0.22 np=4
+seed=233  mid   N=8   pbs    ok=0 E=       Inf nd=  362 to=1 t= 120.17 np=0
+seed=233  mid   N=8   escbs  ok=1 E=    17.944 nd=    7 to=0 t=   0.79 np=8
+   [seed 233 done, elapsed 985 s]
+seed=239  low   N=4   pbs    ok=1 E=     5.908 nd=    1 to=0 t=   0.10 np=4
+seed=239  low   N=4   escbs  ok=1 E=     5.908 nd=    3 to=0 t=   0.19 np=4
+seed=239  mid   N=8   pbs    ok=1 E=    16.944 nd=    2 to=0 t=   0.62 np=8
+seed=239  mid   N=8   escbs  ok=1 E=    16.944 nd=    5 to=0 t=   0.58 np=8
+   [seed 239 done, elapsed 987 s]
+seed=241  low   N=4   pbs    ok=1 E=     6.252 nd=    1 to=0 t=   0.11 np=4
+seed=241  low   N=4   escbs  ok=1 E=     6.252 nd=    3 to=0 t=   0.20 np=4
+seed=241  mid   N=8   pbs    ok=0 E=       Inf nd=  376 to=1 t= 120.23 np=0
+seed=241  mid   N=8   escbs  ok=1 E=    18.214 nd=   11 to=0 t=   1.20 np=8
+   [seed 241 done, elapsed 1109 s]
+seed=251  low   N=4   pbs    ok=1 E=     6.083 nd=    1 to=0 t=   0.11 np=4
+seed=251  low   N=4   escbs  ok=1 E=     6.083 nd=    3 to=0 t=   0.20 np=4
+seed=251  mid   N=8   pbs    ok=1 E=    17.172 nd=    2 to=0 t=   0.61 np=8
+seed=251  mid   N=8   escbs  ok=1 E=    17.172 nd=   10 to=0 t=   1.08 np=8
+   [seed 251 done, elapsed 1111 s]
+seed=257  low   N=4   pbs    ok=1 E=     6.350 nd=    1 to=0 t=   0.12 np=4
+seed=257  low   N=4   escbs  ok=1 E=     6.350 nd=    3 to=0 t=   0.21 np=4
+seed=257  mid   N=8   pbs    ok=0 E=       Inf nd=  366 to=1 t= 120.31 np=0
+seed=257  mid   N=8   escbs  ok=1 E=    18.467 nd=    9 to=0 t=   1.05 np=8
+   [seed 257 done, elapsed 1233 s]
+seed=263  low   N=4   pbs    ok=1 E=     5.972 nd=    1 to=0 t=   0.11 np=4
+seed=263  low   N=4   escbs  ok=1 E=     5.972 nd=    3 to=0 t=   0.20 np=4
+seed=263  mid   N=8   pbs    ok=1 E=    18.489 nd=    3 to=0 t=   0.95 np=8
+seed=263  mid   N=8   escbs  ok=1 E=    16.798 nd=    6 to=0 t=   0.69 np=8
+   [seed 263 done, elapsed 1235 s]

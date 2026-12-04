@@ -1,0 +1,15 @@
+=== tag=smoke  seeds idx 30..30 (共 1 个)  [exact low level] ===
+seed=151  low   N=4   cbs    0           Inf      643      0      0     1  120.86
+seed=151  low   N=4   icbs   0           Inf      596      0      0     1  120.44
+seed=151  low   N=4   pbs    1         6.145        1      0      0     0    0.46
+seed=151  low   N=4   escbs  1         6.145        3      2      2     0    0.82
+seed=151  mid   N=8   cbs    0           Inf      501      0      0     1  120.88
+seed=151  mid   N=8   icbs   0           Inf      475      0      0     1  120.94
+seed=151  mid   N=8   pbs    1        17.383        2      1      0     0    2.62
+seed=151  mid   N=8   escbs  1        16.992        5      4      4     0    2.35
+seed=151  low   N=12  cbs    0           Inf        4      0      0     0    2.40
+seed=151  low   N=12  icbs   0           Inf        4      0      0     0    2.38
+   [elapsed 495 s]
+seed=151  low   N=12  pbs    0           Inf        1      0      0     0    1.11
+seed=151  low   N=12  escbs  1        39.745        8      7      5     0    3.71
+   [seed 151 done, saved, elapsed 500 s]

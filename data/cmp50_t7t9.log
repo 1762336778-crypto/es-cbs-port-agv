@@ -1,0 +1,1221 @@
+# table7/9 50-seed rerun — run_cmp_tables50.m -> modules/th_astar_grid_cmp.m
+# map      : th_port_map(cfg, seed) 132x120 cells, d=3.0 m ; 50 seeds (first 30 == the 30-seed set)
+# seeds    : [7 11 19 23 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97 101 103 107 109 113 127 131 137 139 149 151 157 163 167 173 179 181 191 193 197 199 211 223 227 229 233 239 241 251 257 263]
+# E_phys   : th_path_energy.m on the FULL AHP map (identical eval for every arm)
+# started  : 2026-11-18 00:55:12
+
+[CHECK] D-tier vs th_astar_grid.m (seed 7): path_identical=1, E_identical=1, E=14955.899893/14955.899893 kJ, steps=213/213
+
+===== runs =====
+[T7] seed=7 grade=1 S=0 tier=A | L=639.0 m | E_phys=2902.537 kJ | expanded=9588 | t_call=0.092 s
+[T7] seed=7 grade=1 S=0 tier=B | L=639.0 m | E_phys=2902.537 kJ | expanded=9588 | t_call=0.074 s
+[T7] seed=7 grade=1 S=0 tier=C | L=639.0 m | E_phys=2704.783 kJ | expanded=9613 | t_call=0.116 s
+[T7] seed=7 grade=1 S=0 tier=D | L=639.0 m | E_phys=2698.479 kJ | expanded=9613 | t_call=0.120 s
+[T7] seed=7 grade=1 S=1 tier=A | L=639.0 m | E_phys=8391.114 kJ | expanded=9588 | t_call=0.072 s
+[T7] seed=7 grade=1 S=1 tier=B | L=639.0 m | E_phys=8391.114 kJ | expanded=9588 | t_call=0.063 s
+[T7] seed=7 grade=1 S=1 tier=C | L=639.0 m | E_phys=7975.575 kJ | expanded=9609 | t_call=0.093 s
+[T7] seed=7 grade=1 S=1 tier=D | L=639.0 m | E_phys=7938.956 kJ | expanded=9604 | t_call=0.094 s
+[T7] seed=7 grade=1 S=2 tier=A | L=639.0 m | E_phys=15574.199 kJ | expanded=9588 | t_call=0.056 s
+[T7] seed=7 grade=1 S=2 tier=B | L=639.0 m | E_phys=15574.199 kJ | expanded=9588 | t_call=0.056 s
+[T7] seed=7 grade=1 S=2 tier=C | L=639.0 m | E_phys=14996.970 kJ | expanded=9600 | t_call=0.082 s
+[T7] seed=7 grade=1 S=2 tier=D | L=639.0 m | E_phys=14955.900 kJ | expanded=9600 | t_call=0.090 s
+[T9] seed=7 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14996.970 kJ | expanded=9600 | patchCellsHit=0 of 70
+[T9] seed=7 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14905.157 kJ | expanded=9600 | patchCellsHit=0 of 70
+[T9] seed=7 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14955.900 kJ | expanded=9600 | patchCellsHit=0 of 70
+[T9] seed=7 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14996.970 kJ | expanded=9600 | patchCellsHit=0 of 104
+[T9] seed=7 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14905.157 kJ | expanded=9600 | patchCellsHit=0 of 104
+[T9] seed=7 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14955.900 kJ | expanded=9600 | patchCellsHit=0 of 104
+[T9] seed=7 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14996.970 kJ | expanded=9600 | patchCellsHit=0 of 146
+[T9] seed=7 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14905.157 kJ | expanded=9600 | patchCellsHit=0 of 146
+[T9] seed=7 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14968.707 kJ | expanded=9600 | patchCellsHit=0 of 146
+[T9] seed=7 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14896.683 kJ | expanded=9600 | patchCellsHit=0 of 146
+[T9] seed=7 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14905.157 kJ | expanded=9600 | patchCellsHit=0 of 146
+[T9] seed=7 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14968.564 kJ | expanded=9600 | patchCellsHit=0 of 146
+[T7] seed=11 grade=1 S=0 tier=A | L=639.0 m | E_phys=2753.547 kJ | expanded=9588 | t_call=0.053 s
+[T7] seed=11 grade=1 S=0 tier=B | L=639.0 m | E_phys=2753.547 kJ | expanded=9588 | t_call=0.062 s
+[T7] seed=11 grade=1 S=0 tier=C | L=639.0 m | E_phys=2571.729 kJ | expanded=9592 | t_call=0.082 s
+[T7] seed=11 grade=1 S=0 tier=D | L=639.0 m | E_phys=2580.598 kJ | expanded=9593 | t_call=0.095 s
+[T7] seed=11 grade=1 S=1 tier=A | L=639.0 m | E_phys=8031.988 kJ | expanded=9588 | t_call=0.057 s
+[T7] seed=11 grade=1 S=1 tier=B | L=639.0 m | E_phys=8031.988 kJ | expanded=9588 | t_call=0.054 s
+[T7] seed=11 grade=1 S=1 tier=C | L=639.0 m | E_phys=7636.835 kJ | expanded=9592 | t_call=0.078 s
+[T7] seed=11 grade=1 S=1 tier=D | L=639.0 m | E_phys=7682.702 kJ | expanded=9592 | t_call=0.081 s
+[T7] seed=11 grade=1 S=2 tier=A | L=639.0 m | E_phys=15001.209 kJ | expanded=9588 | t_call=0.056 s
+[T7] seed=11 grade=1 S=2 tier=B | L=639.0 m | E_phys=15001.209 kJ | expanded=9588 | t_call=0.062 s
+[T7] seed=11 grade=1 S=2 tier=C | L=639.0 m | E_phys=14512.299 kJ | expanded=9592 | t_call=0.083 s
+[T7] seed=11 grade=1 S=2 tier=D | L=639.0 m | E_phys=14527.016 kJ | expanded=9591 | t_call=0.080 s
+[T9] seed=11 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14512.299 kJ | expanded=9592 | patchCellsHit=1 of 66
+[T9] seed=11 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14486.166 kJ | expanded=9592 | patchCellsHit=0 of 66
+[T9] seed=11 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14527.016 kJ | expanded=9591 | patchCellsHit=0 of 66
+[T9] seed=11 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14471.979 kJ | expanded=9592 | patchCellsHit=0 of 124
+[T9] seed=11 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14476.579 kJ | expanded=9592 | patchCellsHit=0 of 124
+[T9] seed=11 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14526.888 kJ | expanded=9591 | patchCellsHit=0 of 124
+[T9] seed=11 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14534.206 kJ | expanded=9591 | patchCellsHit=0 of 186
+[T9] seed=11 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14559.248 kJ | expanded=9591 | patchCellsHit=0 of 186
+[T9] seed=11 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14562.321 kJ | expanded=9591 | patchCellsHit=0 of 186
+[T9] seed=11 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14533.720 kJ | expanded=9591 | patchCellsHit=0 of 186
+[T9] seed=11 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14558.763 kJ | expanded=9591 | patchCellsHit=0 of 186
+[T9] seed=11 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14563.659 kJ | expanded=9591 | patchCellsHit=0 of 186
+[T7] seed=19 grade=1 S=0 tier=A | L=639.0 m | E_phys=2972.833 kJ | expanded=9588 | t_call=0.057 s
+[T7] seed=19 grade=1 S=0 tier=B | L=639.0 m | E_phys=2972.833 kJ | expanded=9588 | t_call=0.062 s
+[T7] seed=19 grade=1 S=0 tier=C | L=645.0 m | E_phys=2648.219 kJ | expanded=9595 | t_call=0.087 s
+[T7] seed=19 grade=1 S=0 tier=D | L=645.0 m | E_phys=2683.993 kJ | expanded=9595 | t_call=0.085 s
+[T7] seed=19 grade=1 S=1 tier=A | L=639.0 m | E_phys=8560.170 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=19 grade=1 S=1 tier=B | L=639.0 m | E_phys=8560.170 kJ | expanded=9588 | t_call=0.058 s
+[T7] seed=19 grade=1 S=1 tier=C | L=639.0 m | E_phys=7863.369 kJ | expanded=9595 | t_call=0.086 s
+[T7] seed=19 grade=1 S=1 tier=D | L=639.0 m | E_phys=7927.378 kJ | expanded=9594 | t_call=0.082 s
+[T7] seed=19 grade=1 S=2 tier=A | L=639.0 m | E_phys=15843.322 kJ | expanded=9588 | t_call=0.048 s
+[T7] seed=19 grade=1 S=2 tier=B | L=639.0 m | E_phys=15843.322 kJ | expanded=9588 | t_call=0.054 s
+[T7] seed=19 grade=1 S=2 tier=C | L=639.0 m | E_phys=14979.142 kJ | expanded=9594 | t_call=0.087 s
+[T7] seed=19 grade=1 S=2 tier=D | L=639.0 m | E_phys=15058.278 kJ | expanded=9591 | t_call=0.078 s
+[T9] seed=19 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14979.142 kJ | expanded=9594 | patchCellsHit=0 of 82
+[T9] seed=19 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15083.014 kJ | expanded=9594 | patchCellsHit=0 of 82
+[T9] seed=19 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15058.278 kJ | expanded=9591 | patchCellsHit=0 of 82
+[T9] seed=19 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14971.291 kJ | expanded=9594 | patchCellsHit=0 of 132
+[T9] seed=19 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15084.766 kJ | expanded=9594 | patchCellsHit=0 of 132
+[T9] seed=19 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15058.278 kJ | expanded=9591 | patchCellsHit=0 of 132
+[T9] seed=19 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15028.484 kJ | expanded=9594 | patchCellsHit=0 of 198
+[T9] seed=19 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15132.400 kJ | expanded=9594 | patchCellsHit=0 of 198
+[T9] seed=19 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15058.278 kJ | expanded=9591 | patchCellsHit=0 of 198
+[T9] seed=19 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15108.474 kJ | expanded=9594 | patchCellsHit=0 of 198
+[T9] seed=19 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15173.564 kJ | expanded=9594 | patchCellsHit=0 of 198
+[T9] seed=19 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15058.278 kJ | expanded=9591 | patchCellsHit=0 of 198
+[T7] seed=23 grade=1 S=0 tier=A | L=639.0 m | E_phys=2869.887 kJ | expanded=9588 | t_call=0.053 s
+[T7] seed=23 grade=1 S=0 tier=B | L=639.0 m | E_phys=2869.887 kJ | expanded=9588 | t_call=0.053 s
+[T7] seed=23 grade=1 S=0 tier=C | L=639.0 m | E_phys=2545.287 kJ | expanded=9554 | t_call=0.091 s
+[T7] seed=23 grade=1 S=0 tier=D | L=639.0 m | E_phys=2570.127 kJ | expanded=9559 | t_call=0.094 s
+[T7] seed=23 grade=1 S=1 tier=A | L=639.0 m | E_phys=8313.269 kJ | expanded=9588 | t_call=0.052 s
+[T7] seed=23 grade=1 S=1 tier=B | L=639.0 m | E_phys=8313.269 kJ | expanded=9588 | t_call=0.052 s
+[T7] seed=23 grade=1 S=1 tier=C | L=639.0 m | E_phys=7620.344 kJ | expanded=9562 | t_call=0.088 s
+[T7] seed=23 grade=1 S=1 tier=D | L=639.0 m | E_phys=7666.087 kJ | expanded=9563 | t_call=0.095 s
+[T7] seed=23 grade=1 S=2 tier=A | L=639.0 m | E_phys=15451.335 kJ | expanded=9588 | t_call=0.048 s
+[T7] seed=23 grade=1 S=2 tier=B | L=639.0 m | E_phys=15451.335 kJ | expanded=9588 | t_call=0.053 s
+[T7] seed=23 grade=1 S=2 tier=C | L=639.0 m | E_phys=14577.869 kJ | expanded=9564 | t_call=0.085 s
+[T7] seed=23 grade=1 S=2 tier=D | L=639.0 m | E_phys=14495.436 kJ | expanded=9566 | t_call=0.076 s
+[T9] seed=23 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14577.869 kJ | expanded=9564 | patchCellsHit=0 of 66
+[T9] seed=23 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14577.671 kJ | expanded=9564 | patchCellsHit=0 of 66
+[T9] seed=23 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14495.436 kJ | expanded=9566 | patchCellsHit=0 of 66
+[T9] seed=23 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14593.983 kJ | expanded=9564 | patchCellsHit=0 of 132
+[T9] seed=23 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14535.321 kJ | expanded=9564 | patchCellsHit=0 of 132
+[T9] seed=23 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14499.751 kJ | expanded=9566 | patchCellsHit=0 of 132
+[T9] seed=23 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14627.482 kJ | expanded=9564 | patchCellsHit=0 of 174
+[T9] seed=23 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14535.038 kJ | expanded=9564 | patchCellsHit=0 of 174
+[T9] seed=23 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14492.004 kJ | expanded=9566 | patchCellsHit=0 of 174
+[T9] seed=23 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14605.172 kJ | expanded=9564 | patchCellsHit=0 of 174
+[T9] seed=23 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14539.670 kJ | expanded=9564 | patchCellsHit=0 of 174
+[T9] seed=23 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14496.637 kJ | expanded=9566 | patchCellsHit=0 of 174
+[T7] seed=31 grade=1 S=0 tier=A | L=639.0 m | E_phys=2891.235 kJ | expanded=9588 | t_call=0.048 s
+[T7] seed=31 grade=1 S=0 tier=B | L=639.0 m | E_phys=2891.235 kJ | expanded=9588 | t_call=0.056 s
+[T7] seed=31 grade=1 S=0 tier=C | L=639.0 m | E_phys=2621.047 kJ | expanded=9631 | t_call=0.093 s
+[T7] seed=31 grade=1 S=0 tier=D | L=639.0 m | E_phys=2678.928 kJ | expanded=9627 | t_call=0.079 s
+[T7] seed=31 grade=1 S=1 tier=A | L=639.0 m | E_phys=8364.753 kJ | expanded=9588 | t_call=0.059 s
+[T7] seed=31 grade=1 S=1 tier=B | L=639.0 m | E_phys=8364.753 kJ | expanded=9588 | t_call=0.046 s
+[T7] seed=31 grade=1 S=1 tier=C | L=639.0 m | E_phys=7871.556 kJ | expanded=9614 | t_call=0.078 s
+[T7] seed=31 grade=1 S=1 tier=D | L=639.0 m | E_phys=7881.195 kJ | expanded=9611 | t_call=0.086 s
+[T7] seed=31 grade=1 S=2 tier=A | L=639.0 m | E_phys=15533.519 kJ | expanded=9588 | t_call=0.054 s
+[T7] seed=31 grade=1 S=2 tier=B | L=639.0 m | E_phys=15533.519 kJ | expanded=9588 | t_call=0.057 s
+[T7] seed=31 grade=1 S=2 tier=C | L=639.0 m | E_phys=15019.101 kJ | expanded=9592 | t_call=0.084 s
+[T7] seed=31 grade=1 S=2 tier=D | L=639.0 m | E_phys=14975.233 kJ | expanded=9591 | t_call=0.075 s
+[T9] seed=31 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15019.101 kJ | expanded=9592 | patchCellsHit=3 of 58
+[T9] seed=31 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14957.124 kJ | expanded=9592 | patchCellsHit=0 of 58
+[T9] seed=31 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14975.233 kJ | expanded=9591 | patchCellsHit=0 of 58
+[T9] seed=31 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14911.719 kJ | expanded=9592 | patchCellsHit=0 of 132
+[T9] seed=31 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14957.124 kJ | expanded=9592 | patchCellsHit=0 of 132
+[T9] seed=31 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14898.366 kJ | expanded=9591 | patchCellsHit=0 of 132
+[T9] seed=31 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14931.979 kJ | expanded=9592 | patchCellsHit=0 of 166
+[T9] seed=31 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14927.285 kJ | expanded=9592 | patchCellsHit=0 of 166
+[T9] seed=31 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14909.608 kJ | expanded=9591 | patchCellsHit=0 of 166
+[T9] seed=31 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14929.877 kJ | expanded=9592 | patchCellsHit=0 of 166
+[T9] seed=31 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14940.426 kJ | expanded=9592 | patchCellsHit=0 of 166
+[T9] seed=31 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14873.612 kJ | expanded=9591 | patchCellsHit=0 of 166
+   [seed 5/50 done, elapsed 10.8 s]
+[T7] seed=37 grade=1 S=0 tier=A | L=639.0 m | E_phys=3021.071 kJ | expanded=9588 | t_call=0.050 s
+[T7] seed=37 grade=1 S=0 tier=B | L=639.0 m | E_phys=3021.071 kJ | expanded=9588 | t_call=0.049 s
+[T7] seed=37 grade=1 S=0 tier=C | L=651.0 m | E_phys=2745.401 kJ | expanded=9614 | t_call=0.090 s
+[T7] seed=37 grade=1 S=0 tier=D | L=651.0 m | E_phys=2743.179 kJ | expanded=9614 | t_call=0.089 s
+[T7] seed=37 grade=1 S=1 tier=A | L=639.0 m | E_phys=8675.767 kJ | expanded=9588 | t_call=0.047 s
+[T7] seed=37 grade=1 S=1 tier=B | L=639.0 m | E_phys=8675.767 kJ | expanded=9588 | t_call=0.049 s
+[T7] seed=37 grade=1 S=1 tier=C | L=645.0 m | E_phys=8094.857 kJ | expanded=9609 | t_call=0.090 s
+[T7] seed=37 grade=1 S=1 tier=D | L=645.0 m | E_phys=8138.773 kJ | expanded=9605 | t_call=0.087 s
+[T7] seed=37 grade=1 S=2 tier=A | L=639.0 m | E_phys=16026.701 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=37 grade=1 S=2 tier=B | L=639.0 m | E_phys=16026.701 kJ | expanded=9588 | t_call=0.050 s
+[T7] seed=37 grade=1 S=2 tier=C | L=639.0 m | E_phys=15235.193 kJ | expanded=9604 | t_call=0.086 s
+[T7] seed=37 grade=1 S=2 tier=D | L=639.0 m | E_phys=15058.818 kJ | expanded=9600 | t_call=0.083 s
+[T9] seed=37 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15235.193 kJ | expanded=9604 | patchCellsHit=0 of 50
+[T9] seed=37 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15211.154 kJ | expanded=9604 | patchCellsHit=0 of 50
+[T9] seed=37 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15058.818 kJ | expanded=9600 | patchCellsHit=0 of 50
+[T9] seed=37 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15181.539 kJ | expanded=9604 | patchCellsHit=0 of 96
+[T9] seed=37 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15274.036 kJ | expanded=9604 | patchCellsHit=0 of 96
+[T9] seed=37 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15055.490 kJ | expanded=9599 | patchCellsHit=0 of 96
+[T9] seed=37 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15182.392 kJ | expanded=9604 | patchCellsHit=0 of 154
+[T9] seed=37 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15219.054 kJ | expanded=9604 | patchCellsHit=0 of 154
+[T9] seed=37 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15045.379 kJ | expanded=9599 | patchCellsHit=0 of 154
+[T9] seed=37 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15183.217 kJ | expanded=9604 | patchCellsHit=0 of 154
+[T9] seed=37 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15219.879 kJ | expanded=9604 | patchCellsHit=0 of 154
+[T9] seed=37 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15046.204 kJ | expanded=9599 | patchCellsHit=0 of 154
+[T7] seed=41 grade=1 S=0 tier=A | L=639.0 m | E_phys=3063.695 kJ | expanded=9588 | t_call=0.054 s
+[T7] seed=41 grade=1 S=0 tier=B | L=639.0 m | E_phys=3063.695 kJ | expanded=9588 | t_call=0.058 s
+[T7] seed=41 grade=1 S=0 tier=C | L=645.0 m | E_phys=2766.340 kJ | expanded=9672 | t_call=0.092 s
+[T7] seed=41 grade=1 S=0 tier=D | L=645.0 m | E_phys=2763.574 kJ | expanded=9670 | t_call=0.095 s
+[T7] seed=41 grade=1 S=1 tier=A | L=639.0 m | E_phys=8776.963 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=41 grade=1 S=1 tier=B | L=639.0 m | E_phys=8776.963 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=41 grade=1 S=1 tier=C | L=639.0 m | E_phys=8119.581 kJ | expanded=9649 | t_call=0.099 s
+[T7] seed=41 grade=1 S=1 tier=D | L=639.0 m | E_phys=8109.922 kJ | expanded=9643 | t_call=0.091 s
+[T7] seed=41 grade=1 S=2 tier=A | L=639.0 m | E_phys=16185.737 kJ | expanded=9588 | t_call=0.041 s
+[T7] seed=41 grade=1 S=2 tier=B | L=639.0 m | E_phys=16185.737 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=41 grade=1 S=2 tier=C | L=639.0 m | E_phys=15368.896 kJ | expanded=9628 | t_call=0.087 s
+[T7] seed=41 grade=1 S=2 tier=D | L=639.0 m | E_phys=15321.717 kJ | expanded=9623 | t_call=0.085 s
+[T9] seed=41 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15368.896 kJ | expanded=9628 | patchCellsHit=0 of 42
+[T9] seed=41 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15195.507 kJ | expanded=9628 | patchCellsHit=0 of 42
+[T9] seed=41 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15321.717 kJ | expanded=9623 | patchCellsHit=0 of 42
+[T9] seed=41 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15368.896 kJ | expanded=9628 | patchCellsHit=0 of 108
+[T9] seed=41 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15195.507 kJ | expanded=9628 | patchCellsHit=0 of 108
+[T9] seed=41 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15321.717 kJ | expanded=9623 | patchCellsHit=0 of 108
+[T9] seed=41 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15368.896 kJ | expanded=9628 | patchCellsHit=0 of 166
+[T9] seed=41 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15195.507 kJ | expanded=9628 | patchCellsHit=0 of 166
+[T9] seed=41 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15321.717 kJ | expanded=9623 | patchCellsHit=0 of 166
+[T9] seed=41 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15368.896 kJ | expanded=9628 | patchCellsHit=0 of 166
+[T9] seed=41 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15195.507 kJ | expanded=9628 | patchCellsHit=0 of 166
+[T9] seed=41 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15321.717 kJ | expanded=9623 | patchCellsHit=0 of 166
+[T7] seed=43 grade=1 S=0 tier=A | L=639.0 m | E_phys=2804.493 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=43 grade=1 S=0 tier=B | L=639.0 m | E_phys=2804.493 kJ | expanded=9588 | t_call=0.052 s
+[T7] seed=43 grade=1 S=0 tier=C | L=639.0 m | E_phys=2621.026 kJ | expanded=9593 | t_call=0.086 s
+[T7] seed=43 grade=1 S=0 tier=D | L=639.0 m | E_phys=2637.669 kJ | expanded=9592 | t_call=0.098 s
+[T7] seed=43 grade=1 S=1 tier=A | L=639.0 m | E_phys=8155.572 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=43 grade=1 S=1 tier=B | L=639.0 m | E_phys=8155.572 kJ | expanded=9588 | t_call=0.056 s
+[T7] seed=43 grade=1 S=1 tier=C | L=639.0 m | E_phys=7873.065 kJ | expanded=9590 | t_call=0.096 s
+[T7] seed=43 grade=1 S=1 tier=D | L=639.0 m | E_phys=7900.294 kJ | expanded=9592 | t_call=0.098 s
+[T7] seed=43 grade=1 S=2 tier=A | L=639.0 m | E_phys=15199.618 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=43 grade=1 S=2 tier=B | L=639.0 m | E_phys=15199.618 kJ | expanded=9588 | t_call=0.061 s
+[T7] seed=43 grade=1 S=2 tier=C | L=639.0 m | E_phys=15010.209 kJ | expanded=9590 | t_call=0.087 s
+[T7] seed=43 grade=1 S=2 tier=D | L=639.0 m | E_phys=14963.409 kJ | expanded=9589 | t_call=0.080 s
+[T9] seed=43 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15010.209 kJ | expanded=9590 | patchCellsHit=0 of 42
+[T9] seed=43 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14892.640 kJ | expanded=9590 | patchCellsHit=0 of 42
+[T9] seed=43 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14963.409 kJ | expanded=9589 | patchCellsHit=0 of 42
+[T9] seed=43 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15010.209 kJ | expanded=9590 | patchCellsHit=0 of 84
+[T9] seed=43 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14892.640 kJ | expanded=9590 | patchCellsHit=0 of 84
+[T9] seed=43 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14963.409 kJ | expanded=9589 | patchCellsHit=0 of 84
+[T9] seed=43 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15038.147 kJ | expanded=9590 | patchCellsHit=0 of 130
+[T9] seed=43 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14892.640 kJ | expanded=9590 | patchCellsHit=0 of 130
+[T9] seed=43 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14825.844 kJ | expanded=9589 | patchCellsHit=0 of 130
+[T9] seed=43 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15046.742 kJ | expanded=9590 | patchCellsHit=0 of 130
+[T9] seed=43 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14892.640 kJ | expanded=9590 | patchCellsHit=0 of 130
+[T9] seed=43 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14825.844 kJ | expanded=9589 | patchCellsHit=0 of 130
+[T7] seed=47 grade=1 S=0 tier=A | L=639.0 m | E_phys=2890.341 kJ | expanded=9588 | t_call=0.072 s
+[T7] seed=47 grade=1 S=0 tier=B | L=639.0 m | E_phys=2890.341 kJ | expanded=9588 | t_call=0.061 s
+[T7] seed=47 grade=1 S=0 tier=C | L=639.0 m | E_phys=2679.739 kJ | expanded=9561 | t_call=0.093 s
+[T7] seed=47 grade=1 S=0 tier=D | L=639.0 m | E_phys=2704.212 kJ | expanded=9569 | t_call=0.091 s
+[T7] seed=47 grade=1 S=1 tier=A | L=639.0 m | E_phys=8360.452 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=47 grade=1 S=1 tier=B | L=639.0 m | E_phys=8360.452 kJ | expanded=9588 | t_call=0.054 s
+[T7] seed=47 grade=1 S=1 tier=C | L=639.0 m | E_phys=8058.753 kJ | expanded=9570 | t_call=0.093 s
+[T7] seed=47 grade=1 S=1 tier=D | L=639.0 m | E_phys=7938.990 kJ | expanded=9573 | t_call=0.085 s
+[T7] seed=47 grade=1 S=2 tier=A | L=639.0 m | E_phys=15523.296 kJ | expanded=9588 | t_call=0.052 s
+[T7] seed=47 grade=1 S=2 tier=B | L=639.0 m | E_phys=15523.296 kJ | expanded=9588 | t_call=0.057 s
+[T7] seed=47 grade=1 S=2 tier=C | L=639.0 m | E_phys=15101.367 kJ | expanded=9574 | t_call=0.083 s
+[T7] seed=47 grade=1 S=2 tier=D | L=639.0 m | E_phys=15028.381 kJ | expanded=9574 | t_call=0.086 s
+[T9] seed=47 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15101.367 kJ | expanded=9574 | patchCellsHit=5 of 34
+[T9] seed=47 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15089.237 kJ | expanded=9574 | patchCellsHit=0 of 34
+[T9] seed=47 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15028.381 kJ | expanded=9574 | patchCellsHit=0 of 34
+[T9] seed=47 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15147.214 kJ | expanded=9573 | patchCellsHit=0 of 84
+[T9] seed=47 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15089.237 kJ | expanded=9574 | patchCellsHit=0 of 84
+[T9] seed=47 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15028.381 kJ | expanded=9574 | patchCellsHit=0 of 84
+[T9] seed=47 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15174.103 kJ | expanded=9573 | patchCellsHit=0 of 150
+[T9] seed=47 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15089.164 kJ | expanded=9574 | patchCellsHit=0 of 150
+[T9] seed=47 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15028.309 kJ | expanded=9574 | patchCellsHit=0 of 150
+[T9] seed=47 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15176.552 kJ | expanded=9573 | patchCellsHit=0 of 150
+[T9] seed=47 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15089.127 kJ | expanded=9574 | patchCellsHit=0 of 150
+[T9] seed=47 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15028.271 kJ | expanded=9574 | patchCellsHit=0 of 150
+[T7] seed=53 grade=1 S=0 tier=A | L=639.0 m | E_phys=3052.288 kJ | expanded=9588 | t_call=0.050 s
+[T7] seed=53 grade=1 S=0 tier=B | L=639.0 m | E_phys=3052.288 kJ | expanded=9588 | t_call=0.049 s
+[T7] seed=53 grade=1 S=0 tier=C | L=651.0 m | E_phys=2734.211 kJ | expanded=9613 | t_call=0.092 s
+[T7] seed=53 grade=1 S=0 tier=D | L=651.0 m | E_phys=2722.904 kJ | expanded=9610 | t_call=0.096 s
+[T7] seed=53 grade=1 S=1 tier=A | L=639.0 m | E_phys=8745.319 kJ | expanded=9588 | t_call=0.046 s
+[T7] seed=53 grade=1 S=1 tier=B | L=639.0 m | E_phys=8745.319 kJ | expanded=9588 | t_call=0.046 s
+[T7] seed=53 grade=1 S=1 tier=C | L=639.0 m | E_phys=8114.413 kJ | expanded=9594 | t_call=0.101 s
+[T7] seed=53 grade=1 S=1 tier=D | L=639.0 m | E_phys=8072.440 kJ | expanded=9593 | t_call=0.090 s
+[T7] seed=53 grade=1 S=2 tier=A | L=639.0 m | E_phys=16128.747 kJ | expanded=9588 | t_call=0.053 s
+[T7] seed=53 grade=1 S=2 tier=B | L=639.0 m | E_phys=16128.747 kJ | expanded=9588 | t_call=0.050 s
+[T7] seed=53 grade=1 S=2 tier=C | L=639.0 m | E_phys=15373.761 kJ | expanded=9589 | t_call=0.091 s
+[T7] seed=53 grade=1 S=2 tier=D | L=639.0 m | E_phys=15492.153 kJ | expanded=9583 | t_call=0.080 s
+[T9] seed=53 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15373.761 kJ | expanded=9589 | patchCellsHit=0 of 34
+[T9] seed=53 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15366.161 kJ | expanded=9588 | patchCellsHit=0 of 34
+[T9] seed=53 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15492.153 kJ | expanded=9583 | patchCellsHit=0 of 34
+[T9] seed=53 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15373.761 kJ | expanded=9589 | patchCellsHit=0 of 84
+[T9] seed=53 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15366.161 kJ | expanded=9588 | patchCellsHit=0 of 84
+[T9] seed=53 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15492.153 kJ | expanded=9583 | patchCellsHit=0 of 84
+[T9] seed=53 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15373.761 kJ | expanded=9589 | patchCellsHit=0 of 166
+[T9] seed=53 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15366.161 kJ | expanded=9588 | patchCellsHit=0 of 166
+[T9] seed=53 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15492.153 kJ | expanded=9583 | patchCellsHit=0 of 166
+[T9] seed=53 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15373.761 kJ | expanded=9589 | patchCellsHit=0 of 166
+[T9] seed=53 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15366.161 kJ | expanded=9588 | patchCellsHit=0 of 166
+[T9] seed=53 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15492.153 kJ | expanded=9583 | patchCellsHit=0 of 166
+   [seed 10/50 done, elapsed 20.5 s]
+[T7] seed=59 grade=1 S=0 tier=A | L=639.0 m | E_phys=2928.035 kJ | expanded=9588 | t_call=0.048 s
+[T7] seed=59 grade=1 S=0 tier=B | L=639.0 m | E_phys=2928.035 kJ | expanded=9588 | t_call=0.052 s
+[T7] seed=59 grade=1 S=0 tier=C | L=639.0 m | E_phys=2661.573 kJ | expanded=9588 | t_call=0.088 s
+[T7] seed=59 grade=1 S=0 tier=D | L=639.0 m | E_phys=2690.397 kJ | expanded=9591 | t_call=0.096 s
+[T7] seed=59 grade=1 S=1 tier=A | L=639.0 m | E_phys=8446.973 kJ | expanded=9588 | t_call=0.064 s
+[T7] seed=59 grade=1 S=1 tier=B | L=639.0 m | E_phys=8446.973 kJ | expanded=9588 | t_call=0.058 s
+[T7] seed=59 grade=1 S=1 tier=C | L=639.0 m | E_phys=7925.746 kJ | expanded=9583 | t_call=0.093 s
+[T7] seed=59 grade=1 S=1 tier=D | L=639.0 m | E_phys=7959.089 kJ | expanded=9584 | t_call=0.089 s
+[T7] seed=59 grade=1 S=2 tier=A | L=639.0 m | E_phys=15654.540 kJ | expanded=9588 | t_call=0.057 s
+[T7] seed=59 grade=1 S=2 tier=B | L=639.0 m | E_phys=15654.540 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=59 grade=1 S=2 tier=C | L=639.0 m | E_phys=15138.283 kJ | expanded=9581 | t_call=0.082 s
+[T7] seed=59 grade=1 S=2 tier=D | L=639.0 m | E_phys=15038.810 kJ | expanded=9576 | t_call=0.080 s
+[T9] seed=59 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15138.283 kJ | expanded=9581 | patchCellsHit=0 of 74
+[T9] seed=59 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15075.482 kJ | expanded=9581 | patchCellsHit=0 of 74
+[T9] seed=59 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15038.810 kJ | expanded=9576 | patchCellsHit=0 of 74
+[T9] seed=59 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15083.858 kJ | expanded=9581 | patchCellsHit=0 of 132
+[T9] seed=59 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15040.154 kJ | expanded=9581 | patchCellsHit=0 of 132
+[T9] seed=59 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15038.953 kJ | expanded=9576 | patchCellsHit=0 of 132
+[T9] seed=59 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15108.828 kJ | expanded=9581 | patchCellsHit=0 of 190
+[T9] seed=59 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15066.305 kJ | expanded=9581 | patchCellsHit=0 of 190
+[T9] seed=59 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15065.901 kJ | expanded=9576 | patchCellsHit=0 of 190
+[T9] seed=59 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15124.258 kJ | expanded=9581 | patchCellsHit=0 of 190
+[T9] seed=59 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15113.424 kJ | expanded=9581 | patchCellsHit=0 of 190
+[T9] seed=59 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15081.331 kJ | expanded=9576 | patchCellsHit=0 of 190
+[T7] seed=61 grade=1 S=0 tier=A | L=639.0 m | E_phys=3054.166 kJ | expanded=9588 | t_call=0.048 s
+[T7] seed=61 grade=1 S=0 tier=B | L=639.0 m | E_phys=3054.166 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=61 grade=1 S=0 tier=C | L=639.0 m | E_phys=2733.958 kJ | expanded=9607 | t_call=0.090 s
+[T7] seed=61 grade=1 S=0 tier=D | L=639.0 m | E_phys=2736.415 kJ | expanded=9605 | t_call=0.098 s
+[T7] seed=61 grade=1 S=1 tier=A | L=639.0 m | E_phys=8749.765 kJ | expanded=9588 | t_call=0.047 s
+[T7] seed=61 grade=1 S=1 tier=B | L=639.0 m | E_phys=8749.765 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=61 grade=1 S=1 tier=C | L=639.0 m | E_phys=8041.992 kJ | expanded=9602 | t_call=0.089 s
+[T7] seed=61 grade=1 S=1 tier=D | L=639.0 m | E_phys=8049.512 kJ | expanded=9602 | t_call=0.090 s
+[T7] seed=61 grade=1 S=2 tier=A | L=639.0 m | E_phys=16135.714 kJ | expanded=9588 | t_call=0.054 s
+[T7] seed=61 grade=1 S=2 tier=B | L=639.0 m | E_phys=16135.714 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=61 grade=1 S=2 tier=C | L=639.0 m | E_phys=15166.359 kJ | expanded=9601 | t_call=0.080 s
+[T7] seed=61 grade=1 S=2 tier=D | L=639.0 m | E_phys=15252.143 kJ | expanded=9601 | t_call=0.087 s
+[T9] seed=61 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15166.359 kJ | expanded=9601 | patchCellsHit=0 of 58
+[T9] seed=61 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15202.119 kJ | expanded=9601 | patchCellsHit=0 of 58
+[T9] seed=61 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15252.143 kJ | expanded=9601 | patchCellsHit=0 of 58
+[T9] seed=61 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15166.359 kJ | expanded=9601 | patchCellsHit=0 of 100
+[T9] seed=61 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15202.119 kJ | expanded=9601 | patchCellsHit=0 of 100
+[T9] seed=61 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15252.143 kJ | expanded=9601 | patchCellsHit=0 of 100
+[T9] seed=61 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15166.359 kJ | expanded=9601 | patchCellsHit=0 of 146
+[T9] seed=61 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15202.119 kJ | expanded=9601 | patchCellsHit=0 of 146
+[T9] seed=61 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15252.143 kJ | expanded=9601 | patchCellsHit=0 of 146
+[T9] seed=61 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15166.359 kJ | expanded=9601 | patchCellsHit=0 of 146
+[T9] seed=61 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15202.119 kJ | expanded=9601 | patchCellsHit=0 of 146
+[T9] seed=61 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15252.143 kJ | expanded=9601 | patchCellsHit=0 of 146
+[T7] seed=67 grade=1 S=0 tier=A | L=639.0 m | E_phys=3090.755 kJ | expanded=9588 | t_call=0.045 s
+[T7] seed=67 grade=1 S=0 tier=B | L=639.0 m | E_phys=3090.755 kJ | expanded=9588 | t_call=0.053 s
+[T7] seed=67 grade=1 S=0 tier=C | L=645.0 m | E_phys=2748.526 kJ | expanded=9611 | t_call=0.092 s
+[T7] seed=67 grade=1 S=0 tier=D | L=645.0 m | E_phys=2741.525 kJ | expanded=9606 | t_call=0.094 s
+[T7] seed=67 grade=1 S=1 tier=A | L=639.0 m | E_phys=8843.825 kJ | expanded=9588 | t_call=0.048 s
+[T7] seed=67 grade=1 S=1 tier=B | L=639.0 m | E_phys=8843.825 kJ | expanded=9588 | t_call=0.048 s
+[T7] seed=67 grade=1 S=1 tier=C | L=639.0 m | E_phys=8002.514 kJ | expanded=9596 | t_call=0.080 s
+[T7] seed=67 grade=1 S=1 tier=D | L=639.0 m | E_phys=8101.027 kJ | expanded=9594 | t_call=0.092 s
+[T7] seed=67 grade=1 S=2 tier=A | L=639.0 m | E_phys=16294.981 kJ | expanded=9588 | t_call=0.049 s
+[T7] seed=67 grade=1 S=2 tier=B | L=639.0 m | E_phys=16294.981 kJ | expanded=9588 | t_call=0.047 s
+[T7] seed=67 grade=1 S=2 tier=C | L=639.0 m | E_phys=15104.856 kJ | expanded=9588 | t_call=0.076 s
+[T7] seed=67 grade=1 S=2 tier=D | L=639.0 m | E_phys=15153.501 kJ | expanded=9588 | t_call=0.091 s
+[T9] seed=67 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15104.856 kJ | expanded=9588 | patchCellsHit=0 of 58
+[T9] seed=67 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15107.770 kJ | expanded=9588 | patchCellsHit=0 of 58
+[T9] seed=67 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15153.501 kJ | expanded=9588 | patchCellsHit=0 of 58
+[T9] seed=67 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15102.861 kJ | expanded=9588 | patchCellsHit=0 of 100
+[T9] seed=67 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15105.776 kJ | expanded=9588 | patchCellsHit=0 of 100
+[T9] seed=67 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15153.501 kJ | expanded=9588 | patchCellsHit=0 of 100
+[T9] seed=67 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14989.087 kJ | expanded=9588 | patchCellsHit=0 of 170
+[T9] seed=67 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15054.792 kJ | expanded=9588 | patchCellsHit=0 of 170
+[T9] seed=67 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15161.236 kJ | expanded=9588 | patchCellsHit=0 of 170
+[T9] seed=67 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15058.350 kJ | expanded=9588 | patchCellsHit=0 of 170
+[T9] seed=67 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15052.098 kJ | expanded=9588 | patchCellsHit=0 of 170
+[T9] seed=67 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15094.339 kJ | expanded=9588 | patchCellsHit=0 of 170
+[T7] seed=71 grade=1 S=0 tier=A | L=639.0 m | E_phys=2984.774 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=71 grade=1 S=0 tier=B | L=639.0 m | E_phys=2984.774 kJ | expanded=9588 | t_call=0.054 s
+[T7] seed=71 grade=1 S=0 tier=C | L=639.0 m | E_phys=2734.997 kJ | expanded=9603 | t_call=0.082 s
+[T7] seed=71 grade=1 S=0 tier=D | L=645.0 m | E_phys=2754.206 kJ | expanded=9604 | t_call=0.085 s
+[T7] seed=71 grade=1 S=1 tier=A | L=639.0 m | E_phys=8583.507 kJ | expanded=9588 | t_call=0.046 s
+[T7] seed=71 grade=1 S=1 tier=B | L=639.0 m | E_phys=8583.507 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=71 grade=1 S=1 tier=C | L=639.0 m | E_phys=8081.607 kJ | expanded=9604 | t_call=0.077 s
+[T7] seed=71 grade=1 S=1 tier=D | L=639.0 m | E_phys=8138.434 kJ | expanded=9602 | t_call=0.089 s
+[T7] seed=71 grade=1 S=2 tier=A | L=639.0 m | E_phys=15872.024 kJ | expanded=9588 | t_call=0.047 s
+[T7] seed=71 grade=1 S=2 tier=B | L=639.0 m | E_phys=15872.024 kJ | expanded=9588 | t_call=0.057 s
+[T7] seed=71 grade=1 S=2 tier=C | L=639.0 m | E_phys=15243.255 kJ | expanded=9598 | t_call=0.079 s
+[T7] seed=71 grade=1 S=2 tier=D | L=639.0 m | E_phys=15283.446 kJ | expanded=9598 | t_call=0.085 s
+[T9] seed=71 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15243.255 kJ | expanded=9598 | patchCellsHit=0 of 38
+[T9] seed=71 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15284.884 kJ | expanded=9598 | patchCellsHit=0 of 38
+[T9] seed=71 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15283.446 kJ | expanded=9598 | patchCellsHit=0 of 38
+[T9] seed=71 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15243.255 kJ | expanded=9598 | patchCellsHit=0 of 72
+[T9] seed=71 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15284.884 kJ | expanded=9598 | patchCellsHit=0 of 72
+[T9] seed=71 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15283.446 kJ | expanded=9598 | patchCellsHit=0 of 72
+[T9] seed=71 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15295.669 kJ | expanded=9597 | patchCellsHit=0 of 146
+[T9] seed=71 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15323.332 kJ | expanded=9598 | patchCellsHit=0 of 146
+[T9] seed=71 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15306.199 kJ | expanded=9598 | patchCellsHit=0 of 146
+[T9] seed=71 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15295.151 kJ | expanded=9597 | patchCellsHit=0 of 146
+[T9] seed=71 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15322.814 kJ | expanded=9598 | patchCellsHit=0 of 146
+[T9] seed=71 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15269.775 kJ | expanded=9598 | patchCellsHit=0 of 146
+[T7] seed=73 grade=1 S=0 tier=A | L=639.0 m | E_phys=3034.748 kJ | expanded=9588 | t_call=0.050 s
+[T7] seed=73 grade=1 S=0 tier=B | L=639.0 m | E_phys=3034.748 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=73 grade=1 S=0 tier=C | L=639.0 m | E_phys=2746.414 kJ | expanded=9570 | t_call=0.094 s
+[T7] seed=73 grade=1 S=0 tier=D | L=639.0 m | E_phys=2761.320 kJ | expanded=9570 | t_call=0.092 s
+[T7] seed=73 grade=1 S=1 tier=A | L=639.0 m | E_phys=8705.034 kJ | expanded=9588 | t_call=0.047 s
+[T7] seed=73 grade=1 S=1 tier=B | L=639.0 m | E_phys=8705.034 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=73 grade=1 S=1 tier=C | L=639.0 m | E_phys=8109.536 kJ | expanded=9569 | t_call=0.089 s
+[T7] seed=73 grade=1 S=1 tier=D | L=639.0 m | E_phys=8082.439 kJ | expanded=9570 | t_call=0.087 s
+[T7] seed=73 grade=1 S=2 tier=A | L=639.0 m | E_phys=16067.597 kJ | expanded=9588 | t_call=0.056 s
+[T7] seed=73 grade=1 S=2 tier=B | L=639.0 m | E_phys=16067.597 kJ | expanded=9588 | t_call=0.046 s
+[T7] seed=73 grade=1 S=2 tier=C | L=639.0 m | E_phys=15163.660 kJ | expanded=9572 | t_call=0.084 s
+[T7] seed=73 grade=1 S=2 tier=D | L=639.0 m | E_phys=15177.736 kJ | expanded=9572 | t_call=0.079 s
+[T9] seed=73 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15163.660 kJ | expanded=9572 | patchCellsHit=0 of 82
+[T9] seed=73 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15109.105 kJ | expanded=9572 | patchCellsHit=0 of 82
+[T9] seed=73 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15177.736 kJ | expanded=9572 | patchCellsHit=0 of 82
+[T9] seed=73 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15163.614 kJ | expanded=9572 | patchCellsHit=0 of 156
+[T9] seed=73 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15109.059 kJ | expanded=9572 | patchCellsHit=0 of 156
+[T9] seed=73 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15177.736 kJ | expanded=9572 | patchCellsHit=0 of 156
+[T9] seed=73 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15167.039 kJ | expanded=9572 | patchCellsHit=0 of 226
+[T9] seed=73 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15109.035 kJ | expanded=9572 | patchCellsHit=0 of 226
+[T9] seed=73 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15177.736 kJ | expanded=9572 | patchCellsHit=0 of 226
+[T9] seed=73 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15168.162 kJ | expanded=9572 | patchCellsHit=0 of 226
+[T9] seed=73 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15109.009 kJ | expanded=9572 | patchCellsHit=0 of 226
+[T9] seed=73 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15177.736 kJ | expanded=9572 | patchCellsHit=0 of 226
+   [seed 15/50 done, elapsed 29.8 s]
+[T7] seed=79 grade=1 S=0 tier=A | L=639.0 m | E_phys=2956.193 kJ | expanded=9588 | t_call=0.047 s
+[T7] seed=79 grade=1 S=0 tier=B | L=639.0 m | E_phys=2956.193 kJ | expanded=9588 | t_call=0.058 s
+[T7] seed=79 grade=1 S=0 tier=C | L=639.0 m | E_phys=2649.951 kJ | expanded=9574 | t_call=0.090 s
+[T7] seed=79 grade=1 S=0 tier=D | L=639.0 m | E_phys=2651.939 kJ | expanded=9576 | t_call=0.083 s
+[T7] seed=79 grade=1 S=1 tier=A | L=639.0 m | E_phys=8521.891 kJ | expanded=9588 | t_call=0.049 s
+[T7] seed=79 grade=1 S=1 tier=B | L=639.0 m | E_phys=8521.891 kJ | expanded=9588 | t_call=0.041 s
+[T7] seed=79 grade=1 S=1 tier=C | L=639.0 m | E_phys=7892.956 kJ | expanded=9577 | t_call=0.088 s
+[T7] seed=79 grade=1 S=1 tier=D | L=639.0 m | E_phys=7948.046 kJ | expanded=9577 | t_call=0.080 s
+[T7] seed=79 grade=1 S=2 tier=A | L=639.0 m | E_phys=15785.119 kJ | expanded=9588 | t_call=0.053 s
+[T7] seed=79 grade=1 S=2 tier=B | L=639.0 m | E_phys=15785.119 kJ | expanded=9588 | t_call=0.046 s
+[T7] seed=79 grade=1 S=2 tier=C | L=639.0 m | E_phys=15016.641 kJ | expanded=9583 | t_call=0.082 s
+[T7] seed=79 grade=1 S=2 tier=D | L=639.0 m | E_phys=14910.098 kJ | expanded=9585 | t_call=0.071 s
+[T9] seed=79 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15016.641 kJ | expanded=9583 | patchCellsHit=0 of 50
+[T9] seed=79 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15032.923 kJ | expanded=9585 | patchCellsHit=0 of 50
+[T9] seed=79 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14910.098 kJ | expanded=9585 | patchCellsHit=0 of 50
+[T9] seed=79 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15099.404 kJ | expanded=9583 | patchCellsHit=0 of 100
+[T9] seed=79 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15068.074 kJ | expanded=9585 | patchCellsHit=0 of 100
+[T9] seed=79 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14945.515 kJ | expanded=9585 | patchCellsHit=0 of 100
+[T9] seed=79 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15147.937 kJ | expanded=9584 | patchCellsHit=0 of 170
+[T9] seed=79 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15116.439 kJ | expanded=9585 | patchCellsHit=0 of 170
+[T9] seed=79 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15014.726 kJ | expanded=9585 | patchCellsHit=0 of 170
+[T9] seed=79 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15147.937 kJ | expanded=9584 | patchCellsHit=0 of 170
+[T9] seed=79 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15116.439 kJ | expanded=9585 | patchCellsHit=0 of 170
+[T9] seed=79 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15014.726 kJ | expanded=9585 | patchCellsHit=0 of 170
+[T7] seed=83 grade=1 S=0 tier=A | L=639.0 m | E_phys=3036.865 kJ | expanded=9588 | t_call=0.062 s
+[T7] seed=83 grade=1 S=0 tier=B | L=639.0 m | E_phys=3036.865 kJ | expanded=9588 | t_call=0.056 s
+[T7] seed=83 grade=1 S=0 tier=C | L=639.0 m | E_phys=2676.491 kJ | expanded=9614 | t_call=0.096 s
+[T7] seed=83 grade=1 S=0 tier=D | L=639.0 m | E_phys=2694.574 kJ | expanded=9614 | t_call=0.095 s
+[T7] seed=83 grade=1 S=1 tier=A | L=639.0 m | E_phys=8712.042 kJ | expanded=9588 | t_call=0.049 s
+[T7] seed=83 grade=1 S=1 tier=B | L=639.0 m | E_phys=8712.042 kJ | expanded=9588 | t_call=0.058 s
+[T7] seed=83 grade=1 S=1 tier=C | L=639.0 m | E_phys=8063.178 kJ | expanded=9607 | t_call=0.080 s
+[T7] seed=83 grade=1 S=1 tier=D | L=639.0 m | E_phys=8006.093 kJ | expanded=9606 | t_call=0.083 s
+[T7] seed=83 grade=1 S=2 tier=A | L=639.0 m | E_phys=16081.766 kJ | expanded=9588 | t_call=0.057 s
+[T7] seed=83 grade=1 S=2 tier=B | L=639.0 m | E_phys=16081.766 kJ | expanded=9588 | t_call=0.056 s
+[T7] seed=83 grade=1 S=2 tier=C | L=639.0 m | E_phys=15131.474 kJ | expanded=9605 | t_call=0.091 s
+[T7] seed=83 grade=1 S=2 tier=D | L=639.0 m | E_phys=15068.304 kJ | expanded=9605 | t_call=0.085 s
+[T9] seed=83 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15131.474 kJ | expanded=9605 | patchCellsHit=0 of 50
+[T9] seed=83 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15002.531 kJ | expanded=9605 | patchCellsHit=0 of 50
+[T9] seed=83 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15068.304 kJ | expanded=9605 | patchCellsHit=0 of 50
+[T9] seed=83 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15131.474 kJ | expanded=9605 | patchCellsHit=0 of 116
+[T9] seed=83 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15002.531 kJ | expanded=9605 | patchCellsHit=0 of 116
+[T9] seed=83 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15068.304 kJ | expanded=9605 | patchCellsHit=0 of 116
+[T9] seed=83 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15131.474 kJ | expanded=9605 | patchCellsHit=0 of 198
+[T9] seed=83 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15002.531 kJ | expanded=9605 | patchCellsHit=0 of 198
+[T9] seed=83 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15068.304 kJ | expanded=9605 | patchCellsHit=0 of 198
+[T9] seed=83 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15131.474 kJ | expanded=9605 | patchCellsHit=0 of 198
+[T9] seed=83 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15002.531 kJ | expanded=9605 | patchCellsHit=0 of 198
+[T9] seed=83 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15068.304 kJ | expanded=9605 | patchCellsHit=0 of 198
+[T7] seed=89 grade=1 S=0 tier=A | L=639.0 m | E_phys=2947.042 kJ | expanded=9588 | t_call=0.042 s
+[T7] seed=89 grade=1 S=0 tier=B | L=639.0 m | E_phys=2947.042 kJ | expanded=9588 | t_call=0.048 s
+[T7] seed=89 grade=1 S=0 tier=C | L=639.0 m | E_phys=2601.433 kJ | expanded=9586 | t_call=0.095 s
+[T7] seed=89 grade=1 S=0 tier=D | L=639.0 m | E_phys=2606.482 kJ | expanded=9584 | t_call=0.095 s
+[T7] seed=89 grade=1 S=1 tier=A | L=639.0 m | E_phys=8496.447 kJ | expanded=9588 | t_call=0.043 s
+[T7] seed=89 grade=1 S=1 tier=B | L=639.0 m | E_phys=8496.447 kJ | expanded=9588 | t_call=0.045 s
+[T7] seed=89 grade=1 S=1 tier=C | L=639.0 m | E_phys=7761.158 kJ | expanded=9581 | t_call=0.088 s
+[T7] seed=89 grade=1 S=1 tier=D | L=639.0 m | E_phys=7743.342 kJ | expanded=9578 | t_call=0.080 s
+[T7] seed=89 grade=1 S=2 tier=A | L=639.0 m | E_phys=15739.213 kJ | expanded=9588 | t_call=0.050 s
+[T7] seed=89 grade=1 S=2 tier=B | L=639.0 m | E_phys=15739.213 kJ | expanded=9588 | t_call=0.054 s
+[T7] seed=89 grade=1 S=2 tier=C | L=639.0 m | E_phys=14713.555 kJ | expanded=9579 | t_call=0.083 s
+[T7] seed=89 grade=1 S=2 tier=D | L=639.0 m | E_phys=14616.361 kJ | expanded=9576 | t_call=0.084 s
+[T9] seed=89 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14713.555 kJ | expanded=9579 | patchCellsHit=0 of 50
+[T9] seed=89 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14679.015 kJ | expanded=9576 | patchCellsHit=0 of 50
+[T9] seed=89 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14616.361 kJ | expanded=9576 | patchCellsHit=0 of 50
+[T9] seed=89 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14708.909 kJ | expanded=9579 | patchCellsHit=0 of 132
+[T9] seed=89 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14678.806 kJ | expanded=9576 | patchCellsHit=0 of 132
+[T9] seed=89 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14616.151 kJ | expanded=9576 | patchCellsHit=0 of 132
+[T9] seed=89 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14708.756 kJ | expanded=9579 | patchCellsHit=0 of 206
+[T9] seed=89 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14678.653 kJ | expanded=9576 | patchCellsHit=0 of 206
+[T9] seed=89 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14615.999 kJ | expanded=9576 | patchCellsHit=0 of 206
+[T9] seed=89 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14708.569 kJ | expanded=9579 | patchCellsHit=0 of 206
+[T9] seed=89 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14678.467 kJ | expanded=9576 | patchCellsHit=0 of 206
+[T9] seed=89 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14615.812 kJ | expanded=9576 | patchCellsHit=0 of 206
+[T7] seed=97 grade=1 S=0 tier=A | L=639.0 m | E_phys=2733.883 kJ | expanded=9588 | t_call=0.050 s
+[T7] seed=97 grade=1 S=0 tier=B | L=639.0 m | E_phys=2733.883 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=97 grade=1 S=0 tier=C | L=639.0 m | E_phys=2586.457 kJ | expanded=9608 | t_call=0.088 s
+[T7] seed=97 grade=1 S=0 tier=D | L=639.0 m | E_phys=2578.649 kJ | expanded=9607 | t_call=0.091 s
+[T7] seed=97 grade=1 S=1 tier=A | L=639.0 m | E_phys=7991.548 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=97 grade=1 S=1 tier=B | L=639.0 m | E_phys=7991.548 kJ | expanded=9588 | t_call=0.049 s
+[T7] seed=97 grade=1 S=1 tier=C | L=639.0 m | E_phys=7799.621 kJ | expanded=9603 | t_call=0.080 s
+[T7] seed=97 grade=1 S=1 tier=D | L=639.0 m | E_phys=7751.808 kJ | expanded=9601 | t_call=0.072 s
+[T7] seed=97 grade=1 S=2 tier=A | L=639.0 m | E_phys=14947.590 kJ | expanded=9588 | t_call=0.057 s
+[T7] seed=97 grade=1 S=2 tier=B | L=639.0 m | E_phys=14947.590 kJ | expanded=9588 | t_call=0.062 s
+[T7] seed=97 grade=1 S=2 tier=C | L=639.0 m | E_phys=14493.785 kJ | expanded=9601 | t_call=0.075 s
+[T7] seed=97 grade=1 S=2 tier=D | L=639.0 m | E_phys=14646.043 kJ | expanded=9601 | t_call=0.064 s
+[T9] seed=97 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14493.785 kJ | expanded=9601 | patchCellsHit=0 of 66
+[T9] seed=97 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14622.665 kJ | expanded=9601 | patchCellsHit=0 of 66
+[T9] seed=97 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14646.043 kJ | expanded=9601 | patchCellsHit=0 of 66
+[T9] seed=97 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14545.904 kJ | expanded=9601 | patchCellsHit=0 of 148
+[T9] seed=97 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14633.979 kJ | expanded=9601 | patchCellsHit=0 of 148
+[T9] seed=97 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14523.377 kJ | expanded=9601 | patchCellsHit=0 of 148
+[T9] seed=97 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14661.715 kJ | expanded=9601 | patchCellsHit=0 of 174
+[T9] seed=97 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14622.665 kJ | expanded=9601 | patchCellsHit=0 of 174
+[T9] seed=97 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14545.583 kJ | expanded=9601 | patchCellsHit=0 of 174
+[T9] seed=97 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14682.591 kJ | expanded=9601 | patchCellsHit=0 of 174
+[T9] seed=97 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14622.665 kJ | expanded=9601 | patchCellsHit=0 of 174
+[T9] seed=97 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14545.583 kJ | expanded=9601 | patchCellsHit=0 of 174
+[T7] seed=101 grade=1 S=0 tier=A | L=639.0 m | E_phys=2981.949 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=101 grade=1 S=0 tier=B | L=639.0 m | E_phys=2981.949 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=101 grade=1 S=0 tier=C | L=639.0 m | E_phys=2804.841 kJ | expanded=9582 | t_call=0.097 s
+[T7] seed=101 grade=1 S=0 tier=D | L=639.0 m | E_phys=2797.901 kJ | expanded=9593 | t_call=0.094 s
+[T7] seed=101 grade=1 S=1 tier=A | L=639.0 m | E_phys=8579.062 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=101 grade=1 S=1 tier=B | L=639.0 m | E_phys=8579.062 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=101 grade=1 S=1 tier=C | L=639.0 m | E_phys=8223.600 kJ | expanded=9595 | t_call=0.085 s
+[T7] seed=101 grade=1 S=1 tier=D | L=639.0 m | E_phys=8267.721 kJ | expanded=9597 | t_call=0.080 s
+[T7] seed=101 grade=1 S=2 tier=A | L=639.0 m | E_phys=15868.638 kJ | expanded=9588 | t_call=0.047 s
+[T7] seed=101 grade=1 S=2 tier=B | L=639.0 m | E_phys=15868.638 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=101 grade=1 S=2 tier=C | L=639.0 m | E_phys=15506.552 kJ | expanded=9597 | t_call=0.084 s
+[T7] seed=101 grade=1 S=2 tier=D | L=639.0 m | E_phys=15426.528 kJ | expanded=9597 | t_call=0.081 s
+[T9] seed=101 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15506.552 kJ | expanded=9597 | patchCellsHit=0 of 26
+[T9] seed=101 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15518.297 kJ | expanded=9597 | patchCellsHit=0 of 26
+[T9] seed=101 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15426.528 kJ | expanded=9597 | patchCellsHit=0 of 26
+[T9] seed=101 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15488.880 kJ | expanded=9597 | patchCellsHit=0 of 92
+[T9] seed=101 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15545.944 kJ | expanded=9597 | patchCellsHit=0 of 92
+[T9] seed=101 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15399.317 kJ | expanded=9597 | patchCellsHit=0 of 92
+[T9] seed=101 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15486.807 kJ | expanded=9597 | patchCellsHit=0 of 142
+[T9] seed=101 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15348.688 kJ | expanded=9597 | patchCellsHit=0 of 142
+[T9] seed=101 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15503.338 kJ | expanded=9597 | patchCellsHit=0 of 142
+[T9] seed=101 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15486.483 kJ | expanded=9597 | patchCellsHit=0 of 142
+[T9] seed=101 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15348.688 kJ | expanded=9597 | patchCellsHit=0 of 142
+[T9] seed=101 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15503.338 kJ | expanded=9597 | patchCellsHit=0 of 142
+   [seed 20/50 done, elapsed 39.2 s]
+[T7] seed=103 grade=1 S=0 tier=A | L=639.0 m | E_phys=3118.867 kJ | expanded=9588 | t_call=0.052 s
+[T7] seed=103 grade=1 S=0 tier=B | L=639.0 m | E_phys=3118.867 kJ | expanded=9588 | t_call=0.047 s
+[T7] seed=103 grade=1 S=0 tier=C | L=639.0 m | E_phys=2722.395 kJ | expanded=9621 | t_call=0.088 s
+[T7] seed=103 grade=1 S=0 tier=D | L=639.0 m | E_phys=2743.852 kJ | expanded=9612 | t_call=0.087 s
+[T7] seed=103 grade=1 S=1 tier=A | L=639.0 m | E_phys=8907.465 kJ | expanded=9588 | t_call=0.049 s
+[T7] seed=103 grade=1 S=1 tier=B | L=639.0 m | E_phys=8907.465 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=103 grade=1 S=1 tier=C | L=639.0 m | E_phys=8041.274 kJ | expanded=9600 | t_call=0.085 s
+[T7] seed=103 grade=1 S=1 tier=D | L=639.0 m | E_phys=8046.407 kJ | expanded=9599 | t_call=0.081 s
+[T7] seed=103 grade=1 S=2 tier=A | L=639.0 m | E_phys=16390.059 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=103 grade=1 S=2 tier=B | L=639.0 m | E_phys=16390.059 kJ | expanded=9588 | t_call=0.049 s
+[T7] seed=103 grade=1 S=2 tier=C | L=639.0 m | E_phys=15149.308 kJ | expanded=9599 | t_call=0.075 s
+[T7] seed=103 grade=1 S=2 tier=D | L=639.0 m | E_phys=15376.383 kJ | expanded=9596 | t_call=0.076 s
+[T9] seed=103 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15149.308 kJ | expanded=9599 | patchCellsHit=0 of 58
+[T9] seed=103 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15130.620 kJ | expanded=9600 | patchCellsHit=0 of 58
+[T9] seed=103 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15376.383 kJ | expanded=9596 | patchCellsHit=0 of 58
+[T9] seed=103 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15148.205 kJ | expanded=9599 | patchCellsHit=0 of 140
+[T9] seed=103 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15139.115 kJ | expanded=9600 | patchCellsHit=0 of 140
+[T9] seed=103 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15376.383 kJ | expanded=9596 | patchCellsHit=0 of 140
+[T9] seed=103 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15450.662 kJ | expanded=9600 | patchCellsHit=0 of 222
+[T9] seed=103 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15404.630 kJ | expanded=9600 | patchCellsHit=0 of 222
+[T9] seed=103 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15390.374 kJ | expanded=9596 | patchCellsHit=0 of 222
+[T9] seed=103 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15450.667 kJ | expanded=9600 | patchCellsHit=0 of 222
+[T9] seed=103 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15404.635 kJ | expanded=9600 | patchCellsHit=0 of 222
+[T9] seed=103 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15406.410 kJ | expanded=9596 | patchCellsHit=0 of 222
+[T7] seed=107 grade=1 S=0 tier=A | L=639.0 m | E_phys=2941.009 kJ | expanded=9588 | t_call=0.054 s
+[T7] seed=107 grade=1 S=0 tier=B | L=639.0 m | E_phys=2941.009 kJ | expanded=9588 | t_call=0.056 s
+[T7] seed=107 grade=1 S=0 tier=C | L=639.0 m | E_phys=2742.582 kJ | expanded=9605 | t_call=0.093 s
+[T7] seed=107 grade=1 S=0 tier=D | L=639.0 m | E_phys=2733.819 kJ | expanded=9605 | t_call=0.093 s
+[T7] seed=107 grade=1 S=1 tier=A | L=639.0 m | E_phys=8481.716 kJ | expanded=9588 | t_call=0.059 s
+[T7] seed=107 grade=1 S=1 tier=B | L=639.0 m | E_phys=8481.716 kJ | expanded=9588 | t_call=0.058 s
+[T7] seed=107 grade=1 S=1 tier=C | L=639.0 m | E_phys=8016.883 kJ | expanded=9606 | t_call=0.084 s
+[T7] seed=107 grade=1 S=1 tier=D | L=639.0 m | E_phys=8042.362 kJ | expanded=9606 | t_call=0.084 s
+[T7] seed=107 grade=1 S=2 tier=A | L=639.0 m | E_phys=15715.413 kJ | expanded=9588 | t_call=0.057 s
+[T7] seed=107 grade=1 S=2 tier=B | L=639.0 m | E_phys=15715.413 kJ | expanded=9588 | t_call=0.053 s
+[T7] seed=107 grade=1 S=2 tier=C | L=639.0 m | E_phys=15119.964 kJ | expanded=9606 | t_call=0.091 s
+[T7] seed=107 grade=1 S=2 tier=D | L=639.0 m | E_phys=15301.574 kJ | expanded=9606 | t_call=0.081 s
+[T9] seed=107 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15119.964 kJ | expanded=9606 | patchCellsHit=0 of 58
+[T9] seed=107 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15209.030 kJ | expanded=9605 | patchCellsHit=0 of 58
+[T9] seed=107 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15301.574 kJ | expanded=9606 | patchCellsHit=0 of 58
+[T9] seed=107 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15213.117 kJ | expanded=9606 | patchCellsHit=0 of 116
+[T9] seed=107 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15209.030 kJ | expanded=9605 | patchCellsHit=0 of 116
+[T9] seed=107 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15163.539 kJ | expanded=9606 | patchCellsHit=0 of 116
+[T9] seed=107 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15191.102 kJ | expanded=9606 | patchCellsHit=0 of 150
+[T9] seed=107 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15209.030 kJ | expanded=9605 | patchCellsHit=0 of 150
+[T9] seed=107 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15249.488 kJ | expanded=9606 | patchCellsHit=0 of 150
+[T9] seed=107 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15214.788 kJ | expanded=9606 | patchCellsHit=0 of 150
+[T9] seed=107 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15209.030 kJ | expanded=9605 | patchCellsHit=0 of 150
+[T9] seed=107 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15259.553 kJ | expanded=9606 | patchCellsHit=0 of 150
+[T7] seed=109 grade=1 S=0 tier=A | L=639.0 m | E_phys=2718.692 kJ | expanded=9588 | t_call=0.050 s
+[T7] seed=109 grade=1 S=0 tier=B | L=639.0 m | E_phys=2718.692 kJ | expanded=9588 | t_call=0.046 s
+[T7] seed=109 grade=1 S=0 tier=C | L=645.0 m | E_phys=2616.728 kJ | expanded=9612 | t_call=0.073 s
+[T7] seed=109 grade=1 S=0 tier=D | L=639.0 m | E_phys=2592.710 kJ | expanded=9604 | t_call=0.072 s
+[T7] seed=109 grade=1 S=1 tier=A | L=639.0 m | E_phys=7947.322 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=109 grade=1 S=1 tier=B | L=639.0 m | E_phys=7947.322 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=109 grade=1 S=1 tier=C | L=639.0 m | E_phys=7766.618 kJ | expanded=9595 | t_call=0.072 s
+[T7] seed=109 grade=1 S=1 tier=D | L=639.0 m | E_phys=7767.098 kJ | expanded=9588 | t_call=0.081 s
+[T7] seed=109 grade=1 S=2 tier=A | L=639.0 m | E_phys=14865.104 kJ | expanded=9588 | t_call=0.050 s
+[T7] seed=109 grade=1 S=2 tier=B | L=639.0 m | E_phys=14865.104 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=109 grade=1 S=2 tier=C | L=639.0 m | E_phys=14831.336 kJ | expanded=9580 | t_call=0.078 s
+[T7] seed=109 grade=1 S=2 tier=D | L=639.0 m | E_phys=14777.973 kJ | expanded=9577 | t_call=0.071 s
+[T9] seed=109 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14831.336 kJ | expanded=9580 | patchCellsHit=0 of 58
+[T9] seed=109 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14675.110 kJ | expanded=9577 | patchCellsHit=0 of 58
+[T9] seed=109 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14777.973 kJ | expanded=9577 | patchCellsHit=0 of 58
+[T9] seed=109 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14712.455 kJ | expanded=9580 | patchCellsHit=0 of 100
+[T9] seed=109 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14694.198 kJ | expanded=9577 | patchCellsHit=0 of 100
+[T9] seed=109 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14781.795 kJ | expanded=9577 | patchCellsHit=0 of 100
+[T9] seed=109 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14693.492 kJ | expanded=9580 | patchCellsHit=0 of 134
+[T9] seed=109 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14573.232 kJ | expanded=9577 | patchCellsHit=0 of 134
+[T9] seed=109 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14783.294 kJ | expanded=9577 | patchCellsHit=0 of 134
+[T9] seed=109 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14662.985 kJ | expanded=9580 | patchCellsHit=0 of 134
+[T9] seed=109 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14573.232 kJ | expanded=9577 | patchCellsHit=0 of 134
+[T9] seed=109 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14784.526 kJ | expanded=9577 | patchCellsHit=0 of 134
+[T7] seed=113 grade=1 S=0 tier=A | L=639.0 m | E_phys=3026.579 kJ | expanded=9588 | t_call=0.045 s
+[T7] seed=113 grade=1 S=0 tier=B | L=639.0 m | E_phys=3026.579 kJ | expanded=9588 | t_call=0.054 s
+[T7] seed=113 grade=1 S=0 tier=C | L=639.0 m | E_phys=2913.698 kJ | expanded=9616 | t_call=0.095 s
+[T7] seed=113 grade=1 S=0 tier=D | L=639.0 m | E_phys=2937.306 kJ | expanded=9616 | t_call=0.089 s
+[T7] seed=113 grade=1 S=1 tier=A | L=639.0 m | E_phys=8686.465 kJ | expanded=9588 | t_call=0.043 s
+[T7] seed=113 grade=1 S=1 tier=B | L=639.0 m | E_phys=8686.465 kJ | expanded=9588 | t_call=0.048 s
+[T7] seed=113 grade=1 S=1 tier=C | L=639.0 m | E_phys=8482.741 kJ | expanded=9615 | t_call=0.081 s
+[T7] seed=113 grade=1 S=1 tier=D | L=639.0 m | E_phys=8470.118 kJ | expanded=9616 | t_call=0.083 s
+[T7] seed=113 grade=1 S=2 tier=A | L=639.0 m | E_phys=16039.729 kJ | expanded=9588 | t_call=0.053 s
+[T7] seed=113 grade=1 S=2 tier=B | L=639.0 m | E_phys=16039.729 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=113 grade=1 S=2 tier=C | L=639.0 m | E_phys=15920.904 kJ | expanded=9608 | t_call=0.091 s
+[T7] seed=113 grade=1 S=2 tier=D | L=639.0 m | E_phys=15915.804 kJ | expanded=9608 | t_call=0.084 s
+[T9] seed=113 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15920.904 kJ | expanded=9608 | patchCellsHit=0 of 74
+[T9] seed=113 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15901.078 kJ | expanded=9608 | patchCellsHit=0 of 74
+[T9] seed=113 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15915.804 kJ | expanded=9608 | patchCellsHit=0 of 74
+[T9] seed=113 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15944.628 kJ | expanded=9608 | patchCellsHit=0 of 132
+[T9] seed=113 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15929.127 kJ | expanded=9608 | patchCellsHit=0 of 132
+[T9] seed=113 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15915.485 kJ | expanded=9608 | patchCellsHit=0 of 132
+[T9] seed=113 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15944.339 kJ | expanded=9608 | patchCellsHit=0 of 214
+[T9] seed=113 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15928.847 kJ | expanded=9608 | patchCellsHit=0 of 214
+[T9] seed=113 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15915.205 kJ | expanded=9608 | patchCellsHit=0 of 214
+[T9] seed=113 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15943.964 kJ | expanded=9608 | patchCellsHit=0 of 214
+[T9] seed=113 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15928.483 kJ | expanded=9608 | patchCellsHit=0 of 214
+[T9] seed=113 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15914.841 kJ | expanded=9608 | patchCellsHit=0 of 214
+[T7] seed=127 grade=1 S=0 tier=A | L=639.0 m | E_phys=2926.923 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=127 grade=1 S=0 tier=B | L=639.0 m | E_phys=2926.923 kJ | expanded=9588 | t_call=0.054 s
+[T7] seed=127 grade=1 S=0 tier=C | L=639.0 m | E_phys=2644.549 kJ | expanded=9622 | t_call=0.099 s
+[T7] seed=127 grade=1 S=0 tier=D | L=639.0 m | E_phys=2650.085 kJ | expanded=9616 | t_call=0.090 s
+[T7] seed=127 grade=1 S=1 tier=A | L=639.0 m | E_phys=8449.753 kJ | expanded=9588 | t_call=0.052 s
+[T7] seed=127 grade=1 S=1 tier=B | L=639.0 m | E_phys=8449.753 kJ | expanded=9588 | t_call=0.048 s
+[T7] seed=127 grade=1 S=1 tier=C | L=639.0 m | E_phys=7905.292 kJ | expanded=9608 | t_call=0.090 s
+[T7] seed=127 grade=1 S=1 tier=D | L=639.0 m | E_phys=7942.953 kJ | expanded=9605 | t_call=0.082 s
+[T7] seed=127 grade=1 S=2 tier=A | L=639.0 m | E_phys=15667.533 kJ | expanded=9588 | t_call=0.049 s
+[T7] seed=127 grade=1 S=2 tier=B | L=639.0 m | E_phys=15667.533 kJ | expanded=9588 | t_call=0.040 s
+[T7] seed=127 grade=1 S=2 tier=C | L=639.0 m | E_phys=14960.104 kJ | expanded=9601 | t_call=0.089 s
+[T7] seed=127 grade=1 S=2 tier=D | L=639.0 m | E_phys=15116.263 kJ | expanded=9598 | t_call=0.088 s
+[T9] seed=127 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14960.104 kJ | expanded=9601 | patchCellsHit=3 of 50
+[T9] seed=127 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14981.068 kJ | expanded=9598 | patchCellsHit=0 of 50
+[T9] seed=127 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15116.263 kJ | expanded=9598 | patchCellsHit=0 of 50
+[T9] seed=127 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15005.993 kJ | expanded=9601 | patchCellsHit=0 of 116
+[T9] seed=127 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14986.034 kJ | expanded=9601 | patchCellsHit=0 of 116
+[T9] seed=127 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15062.052 kJ | expanded=9598 | patchCellsHit=0 of 116
+[T9] seed=127 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15008.571 kJ | expanded=9601 | patchCellsHit=0 of 174
+[T9] seed=127 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14996.670 kJ | expanded=9601 | patchCellsHit=0 of 174
+[T9] seed=127 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15062.052 kJ | expanded=9598 | patchCellsHit=0 of 174
+[T9] seed=127 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15011.062 kJ | expanded=9601 | patchCellsHit=0 of 174
+[T9] seed=127 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15012.486 kJ | expanded=9598 | patchCellsHit=0 of 174
+[T9] seed=127 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15062.052 kJ | expanded=9598 | patchCellsHit=0 of 174
+   [seed 25/50 done, elapsed 48.6 s]
+[T7] seed=131 grade=1 S=0 tier=A | L=639.0 m | E_phys=3013.484 kJ | expanded=9588 | t_call=0.056 s
+[T7] seed=131 grade=1 S=0 tier=B | L=639.0 m | E_phys=3013.484 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=131 grade=1 S=0 tier=C | L=639.0 m | E_phys=2705.354 kJ | expanded=9595 | t_call=0.084 s
+[T7] seed=131 grade=1 S=0 tier=D | L=639.0 m | E_phys=2697.719 kJ | expanded=9594 | t_call=0.083 s
+[T7] seed=131 grade=1 S=1 tier=A | L=639.0 m | E_phys=8653.324 kJ | expanded=9588 | t_call=0.050 s
+[T7] seed=131 grade=1 S=1 tier=B | L=639.0 m | E_phys=8653.324 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=131 grade=1 S=1 tier=C | L=639.0 m | E_phys=7963.190 kJ | expanded=9593 | t_call=0.095 s
+[T7] seed=131 grade=1 S=1 tier=D | L=639.0 m | E_phys=7914.581 kJ | expanded=9593 | t_call=0.075 s
+[T7] seed=131 grade=1 S=2 tier=A | L=639.0 m | E_phys=15984.379 kJ | expanded=9588 | t_call=0.046 s
+[T7] seed=131 grade=1 S=2 tier=B | L=639.0 m | E_phys=15984.379 kJ | expanded=9588 | t_call=0.046 s
+[T7] seed=131 grade=1 S=2 tier=C | L=639.0 m | E_phys=15153.461 kJ | expanded=9593 | t_call=0.083 s
+[T7] seed=131 grade=1 S=2 tier=D | L=639.0 m | E_phys=15248.564 kJ | expanded=9593 | t_call=0.080 s
+[T9] seed=131 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15153.461 kJ | expanded=9593 | patchCellsHit=9 of 74
+[T9] seed=131 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15062.200 kJ | expanded=9594 | patchCellsHit=0 of 74
+[T9] seed=131 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15248.564 kJ | expanded=9593 | patchCellsHit=0 of 74
+[T9] seed=131 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15154.192 kJ | expanded=9593 | patchCellsHit=9 of 116
+[T9] seed=131 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15116.822 kJ | expanded=9594 | patchCellsHit=0 of 116
+[T9] seed=131 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15258.088 kJ | expanded=9593 | patchCellsHit=0 of 116
+[T9] seed=131 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15107.021 kJ | expanded=9593 | patchCellsHit=0 of 174
+[T9] seed=131 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15105.482 kJ | expanded=9594 | patchCellsHit=0 of 174
+[T9] seed=131 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15282.823 kJ | expanded=9593 | patchCellsHit=0 of 174
+[T9] seed=131 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15103.209 kJ | expanded=9593 | patchCellsHit=0 of 174
+[T9] seed=131 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15080.267 kJ | expanded=9594 | patchCellsHit=0 of 174
+[T9] seed=131 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15257.608 kJ | expanded=9593 | patchCellsHit=0 of 174
+[T7] seed=137 grade=1 S=0 tier=A | L=639.0 m | E_phys=3073.506 kJ | expanded=9588 | t_call=0.065 s
+[T7] seed=137 grade=1 S=0 tier=B | L=639.0 m | E_phys=3073.506 kJ | expanded=9588 | t_call=0.052 s
+[T7] seed=137 grade=1 S=0 tier=C | L=639.0 m | E_phys=2637.290 kJ | expanded=9553 | t_call=0.089 s
+[T7] seed=137 grade=1 S=0 tier=D | L=639.0 m | E_phys=2639.343 kJ | expanded=9554 | t_call=0.091 s
+[T7] seed=137 grade=1 S=1 tier=A | L=639.0 m | E_phys=8801.317 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=137 grade=1 S=1 tier=B | L=639.0 m | E_phys=8801.317 kJ | expanded=9588 | t_call=0.057 s
+[T7] seed=137 grade=1 S=1 tier=C | L=639.0 m | E_phys=7835.468 kJ | expanded=9556 | t_call=0.080 s
+[T7] seed=137 grade=1 S=1 tier=D | L=639.0 m | E_phys=7864.648 kJ | expanded=9556 | t_call=0.093 s
+[T7] seed=137 grade=1 S=2 tier=A | L=639.0 m | E_phys=16225.704 kJ | expanded=9588 | t_call=0.058 s
+[T7] seed=137 grade=1 S=2 tier=B | L=639.0 m | E_phys=16225.704 kJ | expanded=9588 | t_call=0.050 s
+[T7] seed=137 grade=1 S=2 tier=C | L=639.0 m | E_phys=14841.968 kJ | expanded=9557 | t_call=0.090 s
+[T7] seed=137 grade=1 S=2 tier=D | L=639.0 m | E_phys=14866.865 kJ | expanded=9558 | t_call=0.085 s
+[T9] seed=137 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14841.968 kJ | expanded=9557 | patchCellsHit=0 of 74
+[T9] seed=137 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14843.912 kJ | expanded=9557 | patchCellsHit=0 of 74
+[T9] seed=137 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14866.865 kJ | expanded=9558 | patchCellsHit=0 of 74
+[T9] seed=137 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14850.318 kJ | expanded=9557 | patchCellsHit=0 of 148
+[T9] seed=137 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14843.912 kJ | expanded=9557 | patchCellsHit=0 of 148
+[T9] seed=137 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14866.865 kJ | expanded=9558 | patchCellsHit=0 of 148
+[T9] seed=137 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14860.497 kJ | expanded=9557 | patchCellsHit=0 of 198
+[T9] seed=137 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14843.912 kJ | expanded=9557 | patchCellsHit=0 of 198
+[T9] seed=137 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14866.865 kJ | expanded=9558 | patchCellsHit=0 of 198
+[T9] seed=137 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14866.032 kJ | expanded=9557 | patchCellsHit=0 of 198
+[T9] seed=137 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14843.912 kJ | expanded=9557 | patchCellsHit=0 of 198
+[T9] seed=137 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14866.865 kJ | expanded=9558 | patchCellsHit=0 of 198
+[T7] seed=139 grade=1 S=0 tier=A | L=639.0 m | E_phys=3289.281 kJ | expanded=9588 | t_call=0.053 s
+[T7] seed=139 grade=1 S=0 tier=B | L=639.0 m | E_phys=3289.281 kJ | expanded=9588 | t_call=0.050 s
+[T7] seed=139 grade=1 S=0 tier=C | L=639.0 m | E_phys=2683.344 kJ | expanded=9568 | t_call=0.099 s
+[T7] seed=139 grade=1 S=0 tier=D | L=639.0 m | E_phys=2685.704 kJ | expanded=9569 | t_call=0.086 s
+[T7] seed=139 grade=1 S=1 tier=A | L=639.0 m | E_phys=9312.177 kJ | expanded=9588 | t_call=0.049 s
+[T7] seed=139 grade=1 S=1 tier=B | L=639.0 m | E_phys=9312.177 kJ | expanded=9588 | t_call=0.047 s
+[T7] seed=139 grade=1 S=1 tier=C | L=639.0 m | E_phys=7985.601 kJ | expanded=9570 | t_call=0.086 s
+[T7] seed=139 grade=1 S=1 tier=D | L=639.0 m | E_phys=8029.765 kJ | expanded=9571 | t_call=0.082 s
+[T7] seed=139 grade=1 S=2 tier=A | L=639.0 m | E_phys=17026.294 kJ | expanded=9588 | t_call=0.053 s
+[T7] seed=139 grade=1 S=2 tier=B | L=639.0 m | E_phys=17026.294 kJ | expanded=9588 | t_call=0.053 s
+[T7] seed=139 grade=1 S=2 tier=C | L=639.0 m | E_phys=15123.283 kJ | expanded=9571 | t_call=0.088 s
+[T7] seed=139 grade=1 S=2 tier=D | L=639.0 m | E_phys=15096.115 kJ | expanded=9572 | t_call=0.084 s
+[T9] seed=139 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15123.283 kJ | expanded=9571 | patchCellsHit=0 of 38
+[T9] seed=139 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15222.678 kJ | expanded=9571 | patchCellsHit=0 of 38
+[T9] seed=139 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15096.115 kJ | expanded=9572 | patchCellsHit=0 of 38
+[T9] seed=139 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15114.289 kJ | expanded=9571 | patchCellsHit=0 of 80
+[T9] seed=139 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15157.715 kJ | expanded=9571 | patchCellsHit=0 of 80
+[T9] seed=139 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15087.402 kJ | expanded=9572 | patchCellsHit=0 of 80
+[T9] seed=139 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15114.261 kJ | expanded=9571 | patchCellsHit=0 of 130
+[T9] seed=139 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15182.671 kJ | expanded=9571 | patchCellsHit=0 of 130
+[T9] seed=139 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15087.296 kJ | expanded=9572 | patchCellsHit=0 of 130
+[T9] seed=139 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15114.222 kJ | expanded=9571 | patchCellsHit=0 of 130
+[T9] seed=139 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15177.629 kJ | expanded=9571 | patchCellsHit=0 of 130
+[T9] seed=139 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15087.146 kJ | expanded=9572 | patchCellsHit=0 of 130
+[T7] seed=149 grade=1 S=0 tier=A | L=639.0 m | E_phys=2787.905 kJ | expanded=9588 | t_call=0.057 s
+[T7] seed=149 grade=1 S=0 tier=B | L=639.0 m | E_phys=2787.905 kJ | expanded=9588 | t_call=0.056 s
+[T7] seed=149 grade=1 S=0 tier=C | L=639.0 m | E_phys=2657.541 kJ | expanded=9583 | t_call=0.088 s
+[T7] seed=149 grade=1 S=0 tier=D | L=639.0 m | E_phys=2669.542 kJ | expanded=9583 | t_call=0.091 s
+[T7] seed=149 grade=1 S=1 tier=A | L=639.0 m | E_phys=8117.421 kJ | expanded=9588 | t_call=0.056 s
+[T7] seed=149 grade=1 S=1 tier=B | L=639.0 m | E_phys=8117.421 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=149 grade=1 S=1 tier=C | L=639.0 m | E_phys=7863.844 kJ | expanded=9581 | t_call=0.090 s
+[T7] seed=149 grade=1 S=1 tier=D | L=639.0 m | E_phys=7867.229 kJ | expanded=9580 | t_call=0.084 s
+[T7] seed=149 grade=1 S=2 tier=A | L=639.0 m | E_phys=15141.617 kJ | expanded=9588 | t_call=0.049 s
+[T7] seed=149 grade=1 S=2 tier=B | L=639.0 m | E_phys=15141.617 kJ | expanded=9588 | t_call=0.054 s
+[T7] seed=149 grade=1 S=2 tier=C | L=639.0 m | E_phys=14784.373 kJ | expanded=9579 | t_call=0.077 s
+[T7] seed=149 grade=1 S=2 tier=D | L=639.0 m | E_phys=14816.964 kJ | expanded=9579 | t_call=0.079 s
+[T9] seed=149 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14784.373 kJ | expanded=9579 | patchCellsHit=0 of 58
+[T9] seed=149 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14832.410 kJ | expanded=9579 | patchCellsHit=0 of 58
+[T9] seed=149 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14816.964 kJ | expanded=9579 | patchCellsHit=0 of 58
+[T9] seed=149 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14798.888 kJ | expanded=9579 | patchCellsHit=0 of 108
+[T9] seed=149 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14832.319 kJ | expanded=9579 | patchCellsHit=0 of 108
+[T9] seed=149 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14859.309 kJ | expanded=9579 | patchCellsHit=0 of 108
+[T9] seed=149 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14903.266 kJ | expanded=9579 | patchCellsHit=0 of 174
+[T9] seed=149 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14846.851 kJ | expanded=9579 | patchCellsHit=0 of 174
+[T9] seed=149 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14876.609 kJ | expanded=9579 | patchCellsHit=0 of 174
+[T9] seed=149 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14896.716 kJ | expanded=9579 | patchCellsHit=0 of 174
+[T9] seed=149 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14856.456 kJ | expanded=9579 | patchCellsHit=0 of 174
+[T9] seed=149 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14889.831 kJ | expanded=9579 | patchCellsHit=0 of 174
+[T7] seed=151 grade=1 S=0 tier=A | L=639.0 m | E_phys=2864.400 kJ | expanded=9588 | t_call=0.042 s
+[T7] seed=151 grade=1 S=0 tier=B | L=639.0 m | E_phys=2864.400 kJ | expanded=9588 | t_call=0.049 s
+[T7] seed=151 grade=1 S=0 tier=C | L=639.0 m | E_phys=2700.427 kJ | expanded=9595 | t_call=0.099 s
+[T7] seed=151 grade=1 S=0 tier=D | L=639.0 m | E_phys=2710.245 kJ | expanded=9595 | t_call=0.089 s
+[T7] seed=151 grade=1 S=1 tier=A | L=639.0 m | E_phys=8301.052 kJ | expanded=9588 | t_call=0.053 s
+[T7] seed=151 grade=1 S=1 tier=B | L=639.0 m | E_phys=8301.052 kJ | expanded=9588 | t_call=0.059 s
+[T7] seed=151 grade=1 S=1 tier=C | L=639.0 m | E_phys=8014.089 kJ | expanded=9593 | t_call=0.086 s
+[T7] seed=151 grade=1 S=1 tier=D | L=639.0 m | E_phys=8078.129 kJ | expanded=9594 | t_call=0.076 s
+[T7] seed=151 grade=1 S=2 tier=A | L=639.0 m | E_phys=15433.422 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=151 grade=1 S=2 tier=B | L=639.0 m | E_phys=15433.422 kJ | expanded=9588 | t_call=0.061 s
+[T7] seed=151 grade=1 S=2 tier=C | L=639.0 m | E_phys=15121.092 kJ | expanded=9592 | t_call=0.074 s
+[T7] seed=151 grade=1 S=2 tier=D | L=639.0 m | E_phys=15072.728 kJ | expanded=9592 | t_call=0.076 s
+[T9] seed=151 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15121.092 kJ | expanded=9592 | patchCellsHit=5 of 34
+[T9] seed=151 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14974.803 kJ | expanded=9593 | patchCellsHit=5 of 34
+[T9] seed=151 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15072.728 kJ | expanded=9592 | patchCellsHit=0 of 34
+[T9] seed=151 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15037.789 kJ | expanded=9592 | patchCellsHit=0 of 108
+[T9] seed=151 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14943.632 kJ | expanded=9593 | patchCellsHit=0 of 108
+[T9] seed=151 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15069.030 kJ | expanded=9592 | patchCellsHit=0 of 108
+[T9] seed=151 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15050.950 kJ | expanded=9592 | patchCellsHit=0 of 142
+[T9] seed=151 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14970.225 kJ | expanded=9593 | patchCellsHit=0 of 142
+[T9] seed=151 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15064.797 kJ | expanded=9592 | patchCellsHit=0 of 142
+[T9] seed=151 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15050.376 kJ | expanded=9592 | patchCellsHit=0 of 142
+[T9] seed=151 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14969.650 kJ | expanded=9593 | patchCellsHit=0 of 142
+[T9] seed=151 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15062.302 kJ | expanded=9592 | patchCellsHit=0 of 142
+   [seed 30/50 done, elapsed 57.9 s]
+[T7] seed=157 grade=1 S=0 tier=A | L=639.0 m | E_phys=2838.837 kJ | expanded=9588 | t_call=0.049 s
+[T7] seed=157 grade=1 S=0 tier=B | L=639.0 m | E_phys=2838.837 kJ | expanded=9588 | t_call=0.052 s
+[T7] seed=157 grade=1 S=0 tier=C | L=639.0 m | E_phys=2627.918 kJ | expanded=9592 | t_call=0.085 s
+[T7] seed=157 grade=1 S=0 tier=D | L=639.0 m | E_phys=2640.731 kJ | expanded=9591 | t_call=0.091 s
+[T7] seed=157 grade=1 S=1 tier=A | L=639.0 m | E_phys=8240.822 kJ | expanded=9588 | t_call=0.054 s
+[T7] seed=157 grade=1 S=1 tier=B | L=639.0 m | E_phys=8240.822 kJ | expanded=9588 | t_call=0.048 s
+[T7] seed=157 grade=1 S=1 tier=C | L=639.0 m | E_phys=7817.981 kJ | expanded=9592 | t_call=0.092 s
+[T7] seed=157 grade=1 S=1 tier=D | L=639.0 m | E_phys=7898.978 kJ | expanded=9592 | t_call=0.081 s
+[T7] seed=157 grade=1 S=2 tier=A | L=639.0 m | E_phys=15339.499 kJ | expanded=9588 | t_call=0.053 s
+[T7] seed=157 grade=1 S=2 tier=B | L=639.0 m | E_phys=15339.499 kJ | expanded=9588 | t_call=0.056 s
+[T7] seed=157 grade=1 S=2 tier=C | L=639.0 m | E_phys=14961.498 kJ | expanded=9591 | t_call=0.087 s
+[T7] seed=157 grade=1 S=2 tier=D | L=639.0 m | E_phys=14832.285 kJ | expanded=9591 | t_call=0.083 s
+[T9] seed=157 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14961.498 kJ | expanded=9591 | patchCellsHit=0 of 70
+[T9] seed=157 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14801.132 kJ | expanded=9592 | patchCellsHit=0 of 70
+[T9] seed=157 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14832.285 kJ | expanded=9591 | patchCellsHit=0 of 70
+[T9] seed=157 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14961.498 kJ | expanded=9591 | patchCellsHit=0 of 124
+[T9] seed=157 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14801.132 kJ | expanded=9592 | patchCellsHit=0 of 124
+[T9] seed=157 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14832.285 kJ | expanded=9591 | patchCellsHit=0 of 124
+[T9] seed=157 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14966.744 kJ | expanded=9591 | patchCellsHit=0 of 182
+[T9] seed=157 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14801.132 kJ | expanded=9592 | patchCellsHit=0 of 182
+[T9] seed=157 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14832.285 kJ | expanded=9591 | patchCellsHit=0 of 182
+[T9] seed=157 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14926.541 kJ | expanded=9591 | patchCellsHit=0 of 182
+[T9] seed=157 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14801.132 kJ | expanded=9592 | patchCellsHit=0 of 182
+[T9] seed=157 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14832.285 kJ | expanded=9591 | patchCellsHit=0 of 182
+[T7] seed=163 grade=1 S=0 tier=A | L=639.0 m | E_phys=2968.222 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=163 grade=1 S=0 tier=B | L=639.0 m | E_phys=2968.222 kJ | expanded=9588 | t_call=0.061 s
+[T7] seed=163 grade=1 S=0 tier=C | L=639.0 m | E_phys=2698.677 kJ | expanded=9554 | t_call=0.091 s
+[T7] seed=163 grade=1 S=0 tier=D | L=639.0 m | E_phys=2709.493 kJ | expanded=9555 | t_call=0.083 s
+[T7] seed=163 grade=1 S=1 tier=A | L=639.0 m | E_phys=8548.706 kJ | expanded=9588 | t_call=0.049 s
+[T7] seed=163 grade=1 S=1 tier=B | L=639.0 m | E_phys=8548.706 kJ | expanded=9588 | t_call=0.047 s
+[T7] seed=163 grade=1 S=1 tier=C | L=639.0 m | E_phys=8109.151 kJ | expanded=9558 | t_call=0.089 s
+[T7] seed=163 grade=1 S=1 tier=D | L=639.0 m | E_phys=8091.783 kJ | expanded=9558 | t_call=0.088 s
+[T7] seed=163 grade=1 S=2 tier=A | L=639.0 m | E_phys=15824.484 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=163 grade=1 S=2 tier=B | L=639.0 m | E_phys=15824.484 kJ | expanded=9588 | t_call=0.052 s
+[T7] seed=163 grade=1 S=2 tier=C | L=639.0 m | E_phys=15093.755 kJ | expanded=9560 | t_call=0.083 s
+[T7] seed=163 grade=1 S=2 tier=D | L=639.0 m | E_phys=15176.306 kJ | expanded=9562 | t_call=0.083 s
+[T9] seed=163 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15093.755 kJ | expanded=9560 | patchCellsHit=0 of 50
+[T9] seed=163 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15217.074 kJ | expanded=9560 | patchCellsHit=0 of 50
+[T9] seed=163 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15176.306 kJ | expanded=9562 | patchCellsHit=0 of 50
+[T9] seed=163 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15093.755 kJ | expanded=9560 | patchCellsHit=0 of 96
+[T9] seed=163 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15217.074 kJ | expanded=9560 | patchCellsHit=0 of 96
+[T9] seed=163 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15176.306 kJ | expanded=9562 | patchCellsHit=0 of 96
+[T9] seed=163 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15093.755 kJ | expanded=9560 | patchCellsHit=0 of 138
+[T9] seed=163 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15217.074 kJ | expanded=9560 | patchCellsHit=0 of 138
+[T9] seed=163 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15176.306 kJ | expanded=9562 | patchCellsHit=0 of 138
+[T9] seed=163 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15093.755 kJ | expanded=9560 | patchCellsHit=0 of 138
+[T9] seed=163 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15217.074 kJ | expanded=9560 | patchCellsHit=0 of 138
+[T9] seed=163 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15176.306 kJ | expanded=9562 | patchCellsHit=0 of 138
+[T7] seed=167 grade=1 S=0 tier=A | L=639.0 m | E_phys=2932.744 kJ | expanded=9588 | t_call=0.059 s
+[T7] seed=167 grade=1 S=0 tier=B | L=639.0 m | E_phys=2932.744 kJ | expanded=9588 | t_call=0.053 s
+[T7] seed=167 grade=1 S=0 tier=C | L=639.0 m | E_phys=2687.574 kJ | expanded=9599 | t_call=0.083 s
+[T7] seed=167 grade=1 S=0 tier=D | L=639.0 m | E_phys=2686.476 kJ | expanded=9599 | t_call=0.089 s
+[T7] seed=167 grade=1 S=1 tier=A | L=639.0 m | E_phys=8461.939 kJ | expanded=9588 | t_call=0.056 s
+[T7] seed=167 grade=1 S=1 tier=B | L=639.0 m | E_phys=8461.939 kJ | expanded=9588 | t_call=0.049 s
+[T7] seed=167 grade=1 S=1 tier=C | L=639.0 m | E_phys=7991.071 kJ | expanded=9600 | t_call=0.088 s
+[T7] seed=167 grade=1 S=1 tier=D | L=639.0 m | E_phys=7917.207 kJ | expanded=9600 | t_call=0.086 s
+[T7] seed=167 grade=1 S=2 tier=A | L=639.0 m | E_phys=15684.087 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=167 grade=1 S=2 tier=B | L=639.0 m | E_phys=15684.087 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=167 grade=1 S=2 tier=C | L=639.0 m | E_phys=15026.170 kJ | expanded=9599 | t_call=0.080 s
+[T7] seed=167 grade=1 S=2 tier=D | L=639.0 m | E_phys=14928.662 kJ | expanded=9595 | t_call=0.081 s
+[T9] seed=167 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15026.170 kJ | expanded=9599 | patchCellsHit=0 of 34
+[T9] seed=167 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14930.821 kJ | expanded=9599 | patchCellsHit=0 of 34
+[T9] seed=167 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14928.662 kJ | expanded=9595 | patchCellsHit=0 of 34
+[T9] seed=167 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15017.088 kJ | expanded=9599 | patchCellsHit=0 of 76
+[T9] seed=167 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14930.818 kJ | expanded=9599 | patchCellsHit=0 of 76
+[T9] seed=167 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14954.461 kJ | expanded=9595 | patchCellsHit=0 of 76
+[T9] seed=167 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15016.831 kJ | expanded=9599 | patchCellsHit=0 of 142
+[T9] seed=167 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14930.815 kJ | expanded=9599 | patchCellsHit=0 of 142
+[T9] seed=167 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14954.205 kJ | expanded=9595 | patchCellsHit=0 of 142
+[T9] seed=167 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15021.101 kJ | expanded=9599 | patchCellsHit=0 of 142
+[T9] seed=167 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14930.811 kJ | expanded=9599 | patchCellsHit=0 of 142
+[T9] seed=167 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14958.475 kJ | expanded=9595 | patchCellsHit=0 of 142
+[T7] seed=173 grade=1 S=0 tier=A | L=639.0 m | E_phys=2908.795 kJ | expanded=9588 | t_call=0.054 s
+[T7] seed=173 grade=1 S=0 tier=B | L=639.0 m | E_phys=2908.795 kJ | expanded=9588 | t_call=0.060 s
+[T7] seed=173 grade=1 S=0 tier=C | L=639.0 m | E_phys=2639.951 kJ | expanded=9611 | t_call=0.103 s
+[T7] seed=173 grade=1 S=0 tier=D | L=639.0 m | E_phys=2646.342 kJ | expanded=9610 | t_call=0.093 s
+[T7] seed=173 grade=1 S=1 tier=A | L=639.0 m | E_phys=8406.738 kJ | expanded=9588 | t_call=0.062 s
+[T7] seed=173 grade=1 S=1 tier=B | L=639.0 m | E_phys=8406.738 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=173 grade=1 S=1 tier=C | L=639.0 m | E_phys=7808.983 kJ | expanded=9610 | t_call=0.089 s
+[T7] seed=173 grade=1 S=1 tier=D | L=639.0 m | E_phys=7780.771 kJ | expanded=9608 | t_call=0.092 s
+[T7] seed=173 grade=1 S=2 tier=A | L=639.0 m | E_phys=15599.972 kJ | expanded=9588 | t_call=0.054 s
+[T7] seed=173 grade=1 S=2 tier=B | L=639.0 m | E_phys=15599.972 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=173 grade=1 S=2 tier=C | L=639.0 m | E_phys=14884.484 kJ | expanded=9603 | t_call=0.089 s
+[T7] seed=173 grade=1 S=2 tier=D | L=639.0 m | E_phys=14803.164 kJ | expanded=9600 | t_call=0.083 s
+[T9] seed=173 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14884.484 kJ | expanded=9603 | patchCellsHit=0 of 74
+[T9] seed=173 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14780.734 kJ | expanded=9602 | patchCellsHit=0 of 74
+[T9] seed=173 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14803.164 kJ | expanded=9600 | patchCellsHit=0 of 74
+[T9] seed=173 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14857.782 kJ | expanded=9603 | patchCellsHit=0 of 132
+[T9] seed=173 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14740.530 kJ | expanded=9602 | patchCellsHit=0 of 132
+[T9] seed=173 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14803.164 kJ | expanded=9600 | patchCellsHit=0 of 132
+[T9] seed=173 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14857.782 kJ | expanded=9603 | patchCellsHit=0 of 190
+[T9] seed=173 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14740.530 kJ | expanded=9602 | patchCellsHit=0 of 190
+[T9] seed=173 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14803.164 kJ | expanded=9600 | patchCellsHit=0 of 190
+[T9] seed=173 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14857.782 kJ | expanded=9603 | patchCellsHit=0 of 190
+[T9] seed=173 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14740.530 kJ | expanded=9602 | patchCellsHit=0 of 190
+[T9] seed=173 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14803.164 kJ | expanded=9600 | patchCellsHit=0 of 190
+[T7] seed=179 grade=1 S=0 tier=A | L=639.0 m | E_phys=2862.922 kJ | expanded=9588 | t_call=0.054 s
+[T7] seed=179 grade=1 S=0 tier=B | L=639.0 m | E_phys=2862.922 kJ | expanded=9588 | t_call=0.067 s
+[T7] seed=179 grade=1 S=0 tier=C | L=645.0 m | E_phys=2675.557 kJ | expanded=9577 | t_call=0.113 s
+[T7] seed=179 grade=1 S=0 tier=D | L=645.0 m | E_phys=2670.185 kJ | expanded=9576 | t_call=0.103 s
+[T7] seed=179 grade=1 S=1 tier=A | L=639.0 m | E_phys=8296.365 kJ | expanded=9588 | t_call=0.053 s
+[T7] seed=179 grade=1 S=1 tier=B | L=639.0 m | E_phys=8296.365 kJ | expanded=9588 | t_call=0.058 s
+[T7] seed=179 grade=1 S=1 tier=C | L=639.0 m | E_phys=7900.670 kJ | expanded=9578 | t_call=0.107 s
+[T7] seed=179 grade=1 S=1 tier=D | L=639.0 m | E_phys=7929.078 kJ | expanded=9584 | t_call=0.145 s
+[T7] seed=179 grade=1 S=2 tier=A | L=639.0 m | E_phys=15424.185 kJ | expanded=9588 | t_call=0.075 s
+[T7] seed=179 grade=1 S=2 tier=B | L=639.0 m | E_phys=15424.185 kJ | expanded=9588 | t_call=0.066 s
+[T7] seed=179 grade=1 S=2 tier=C | L=639.0 m | E_phys=15021.724 kJ | expanded=9585 | t_call=0.109 s
+[T7] seed=179 grade=1 S=2 tier=D | FAILED (error: 内存不足。) | t_call=1.013 s
+[T9] seed=179 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15021.724 kJ | expanded=9585 | patchCellsHit=0 of 82
+[T9] seed=179 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14942.560 kJ | expanded=9585 | patchCellsHit=0 of 82
+[T9] seed=179 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15060.978 kJ | expanded=9586 | patchCellsHit=0 of 82
+[T9] seed=179 grade=2 fusion=No-Terrain S=2 tier=D | FAILED (error: 内存不足。) | t_call=1.016 s
+[T9] seed=179 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14942.560 kJ | expanded=9585 | patchCellsHit=0 of 120
+[T9] seed=179 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15060.978 kJ | expanded=9586 | patchCellsHit=0 of 120
+[T9] seed=179 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15021.724 kJ | expanded=9585 | patchCellsHit=0 of 178
+[T9] seed=179 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14942.560 kJ | expanded=9585 | patchCellsHit=0 of 178
+[T9] seed=179 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15060.978 kJ | expanded=9586 | patchCellsHit=0 of 178
+[T9] seed=179 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15021.724 kJ | expanded=9585 | patchCellsHit=0 of 178
+[T9] seed=179 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14942.560 kJ | expanded=9585 | patchCellsHit=0 of 178
+[T9] seed=179 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15060.978 kJ | expanded=9586 | patchCellsHit=0 of 178
+   [seed 35/50 done, elapsed 69.5 s]
+[T7] seed=181 grade=1 S=0 tier=A | L=639.0 m | E_phys=3044.207 kJ | expanded=9588 | t_call=0.050 s
+[T7] seed=181 grade=1 S=0 tier=B | L=639.0 m | E_phys=3044.207 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=181 grade=1 S=0 tier=C | L=651.0 m | E_phys=2665.416 kJ | expanded=9583 | t_call=0.095 s
+[T7] seed=181 grade=1 S=0 tier=D | L=651.0 m | E_phys=2675.769 kJ | expanded=9589 | t_call=0.095 s
+[T7] seed=181 grade=1 S=1 tier=A | L=639.0 m | E_phys=8731.129 kJ | expanded=9588 | t_call=0.047 s
+[T7] seed=181 grade=1 S=1 tier=B | L=639.0 m | E_phys=8731.129 kJ | expanded=9588 | t_call=0.045 s
+[T7] seed=181 grade=1 S=1 tier=C | L=639.0 m | E_phys=7964.436 kJ | expanded=9585 | t_call=0.082 s
+[T7] seed=181 grade=1 S=1 tier=D | L=639.0 m | E_phys=7938.757 kJ | expanded=9582 | t_call=0.076 s
+[T7] seed=181 grade=1 S=2 tier=A | L=639.0 m | E_phys=16114.397 kJ | expanded=9588 | t_call=0.050 s
+[T7] seed=181 grade=1 S=2 tier=B | L=639.0 m | E_phys=16114.397 kJ | expanded=9588 | t_call=0.044 s
+[T7] seed=181 grade=1 S=2 tier=C | L=639.0 m | E_phys=15053.195 kJ | expanded=9581 | t_call=0.067 s
+[T7] seed=181 grade=1 S=2 tier=D | L=639.0 m | E_phys=15211.363 kJ | expanded=9580 | t_call=0.059 s
+[T9] seed=181 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15053.195 kJ | expanded=9581 | patchCellsHit=0 of 82
+[T9] seed=181 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15077.339 kJ | expanded=9581 | patchCellsHit=0 of 82
+[T9] seed=181 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15211.363 kJ | expanded=9580 | patchCellsHit=0 of 82
+[T9] seed=181 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15053.197 kJ | expanded=9581 | patchCellsHit=0 of 140
+[T9] seed=181 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15077.341 kJ | expanded=9581 | patchCellsHit=0 of 140
+[T9] seed=181 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15172.250 kJ | expanded=9580 | patchCellsHit=0 of 140
+[T9] seed=181 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15049.673 kJ | expanded=9581 | patchCellsHit=0 of 214
+[T9] seed=181 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15077.343 kJ | expanded=9581 | patchCellsHit=0 of 214
+[T9] seed=181 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15184.590 kJ | expanded=9580 | patchCellsHit=0 of 214
+[T9] seed=181 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15032.669 kJ | expanded=9581 | patchCellsHit=0 of 214
+[T9] seed=181 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15077.345 kJ | expanded=9581 | patchCellsHit=0 of 214
+[T9] seed=181 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15180.921 kJ | expanded=9580 | patchCellsHit=0 of 214
+[T7] seed=191 grade=1 S=0 tier=A | L=639.0 m | E_phys=2840.916 kJ | expanded=9588 | t_call=0.051 s
+[T7] seed=191 grade=1 S=0 tier=B | L=639.0 m | E_phys=2840.916 kJ | expanded=9588 | t_call=0.048 s
+[T7] seed=191 grade=1 S=0 tier=C | L=639.0 m | E_phys=2567.257 kJ | expanded=9606 | t_call=0.107 s
+[T7] seed=191 grade=1 S=0 tier=D | L=639.0 m | E_phys=2573.003 kJ | expanded=9606 | t_call=0.095 s
+[T7] seed=191 grade=1 S=1 tier=A | L=639.0 m | E_phys=8244.062 kJ | expanded=9588 | t_call=0.055 s
+[T7] seed=191 grade=1 S=1 tier=B | L=639.0 m | E_phys=8244.062 kJ | expanded=9588 | t_call=0.061 s
+[T7] seed=191 grade=1 S=1 tier=C | L=639.0 m | E_phys=7793.915 kJ | expanded=9601 | t_call=0.093 s
+[T7] seed=191 grade=1 S=1 tier=D | L=639.0 m | E_phys=7832.631 kJ | expanded=9601 | t_call=0.100 s
+[T7] seed=191 grade=1 S=2 tier=A | L=639.0 m | E_phys=15341.891 kJ | expanded=9588 | t_call=0.053 s
+[T7] seed=191 grade=1 S=2 tier=B | L=639.0 m | E_phys=15341.891 kJ | expanded=9588 | t_call=0.059 s
+[T7] seed=191 grade=1 S=2 tier=C | L=639.0 m | E_phys=15038.164 kJ | expanded=9604 | t_call=0.085 s
+[T7] seed=191 grade=1 S=2 tier=D | L=639.0 m | E_phys=14996.486 kJ | expanded=9600 | t_call=0.085 s
+[T9] seed=191 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15038.164 kJ | expanded=9604 | patchCellsHit=0 of 34
+[T9] seed=191 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14963.915 kJ | expanded=9601 | patchCellsHit=0 of 34
+[T9] seed=191 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14996.486 kJ | expanded=9600 | patchCellsHit=0 of 34
+[T9] seed=191 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15038.164 kJ | expanded=9604 | patchCellsHit=0 of 80
+[T9] seed=191 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14829.681 kJ | expanded=9599 | patchCellsHit=0 of 80
+[T9] seed=191 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14940.407 kJ | expanded=9600 | patchCellsHit=0 of 80
+[T9] seed=191 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14925.622 kJ | expanded=9605 | patchCellsHit=0 of 138
+[T9] seed=191 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14825.901 kJ | expanded=9604 | patchCellsHit=0 of 138
+[T9] seed=191 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14922.690 kJ | expanded=9604 | patchCellsHit=0 of 138
+[T9] seed=191 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14926.432 kJ | expanded=9605 | patchCellsHit=0 of 138
+[T9] seed=191 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14825.867 kJ | expanded=9604 | patchCellsHit=0 of 138
+[T9] seed=191 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14922.669 kJ | expanded=9604 | patchCellsHit=0 of 138
+[T7] seed=193 grade=1 S=0 tier=A | L=639.0 m | E_phys=3082.336 kJ | expanded=9588 | t_call=0.045 s
+[T7] seed=193 grade=1 S=0 tier=B | L=639.0 m | E_phys=3082.336 kJ | expanded=9588 | t_call=0.053 s
+[T7] seed=193 grade=1 S=0 tier=C | L=639.0 m | E_phys=2704.748 kJ | expanded=9589 | t_call=0.084 s
+[T7] seed=193 grade=1 S=0 tier=D | L=639.0 m | E_phys=2695.875 kJ | expanded=9587 | t_call=0.077 s
+[T7] seed=193 grade=1 S=1 tier=A | L=639.0 m | E_phys=8816.958 kJ | expanded=9588 | t_call=0.052 s
+[T7] seed=193 grade=1 S=1 tier=B | L=639.0 m | E_phys=8816.958 kJ | expanded=9588 | t_call=0.038 s
+[T7] seed=193 grade=1 S=1 tier=C | L=639.0 m | E_phys=7987.743 kJ | expanded=9587 | t_call=0.065 s
+[T7] seed=193 grade=1 S=1 tier=D | L=639.0 m | E_phys=8047.315 kJ | expanded=9587 | t_call=0.062 s
+[T7] seed=193 grade=1 S=2 tier=A | L=639.0 m | E_phys=16241.812 kJ | expanded=9588 | t_call=0.046 s
+[T7] seed=193 grade=1 S=2 tier=B | L=639.0 m | E_phys=16241.812 kJ | expanded=9588 | t_call=0.046 s
+[T7] seed=193 grade=1 S=2 tier=C | L=639.0 m | E_phys=15091.392 kJ | expanded=9584 | t_call=0.073 s
+[T7] seed=193 grade=1 S=2 tier=D | L=639.0 m | E_phys=15022.267 kJ | expanded=9584 | t_call=0.073 s
+[T9] seed=193 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15091.392 kJ | expanded=9584 | patchCellsHit=0 of 66
+[T9] seed=193 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15073.003 kJ | expanded=9584 | patchCellsHit=0 of 66
+[T9] seed=193 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15022.267 kJ | expanded=9584 | patchCellsHit=0 of 66
+[T9] seed=193 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15104.991 kJ | expanded=9584 | patchCellsHit=0 of 100
+[T9] seed=193 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15060.524 kJ | expanded=9584 | patchCellsHit=0 of 100
+[T9] seed=193 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15022.267 kJ | expanded=9584 | patchCellsHit=0 of 100
+[T9] seed=193 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15126.941 kJ | expanded=9584 | patchCellsHit=0 of 166
+[T9] seed=193 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15030.611 kJ | expanded=9584 | patchCellsHit=0 of 166
+[T9] seed=193 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15048.029 kJ | expanded=9584 | patchCellsHit=0 of 166
+[T9] seed=193 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15126.956 kJ | expanded=9584 | patchCellsHit=0 of 166
+[T9] seed=193 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15017.196 kJ | expanded=9584 | patchCellsHit=0 of 166
+[T9] seed=193 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15048.029 kJ | expanded=9584 | patchCellsHit=0 of 166
+[T7] seed=197 grade=1 S=0 tier=A | L=639.0 m | E_phys=2926.692 kJ | expanded=9588 | t_call=0.043 s
+[T7] seed=197 grade=1 S=0 tier=B | L=639.0 m | E_phys=2926.692 kJ | expanded=9588 | t_call=0.041 s
+[T7] seed=197 grade=1 S=0 tier=C | L=639.0 m | E_phys=2696.078 kJ | expanded=9609 | t_call=0.084 s
+[T7] seed=197 grade=1 S=0 tier=D | L=639.0 m | E_phys=2711.224 kJ | expanded=9604 | t_call=0.068 s
+[T7] seed=197 grade=1 S=1 tier=A | L=639.0 m | E_phys=8445.343 kJ | expanded=9588 | t_call=0.050 s
+[T7] seed=197 grade=1 S=1 tier=B | L=639.0 m | E_phys=8445.343 kJ | expanded=9588 | t_call=0.048 s
+[T7] seed=197 grade=1 S=1 tier=C | L=639.0 m | E_phys=7949.941 kJ | expanded=9597 | t_call=0.064 s
+[T7] seed=197 grade=1 S=1 tier=D | L=639.0 m | E_phys=7938.659 kJ | expanded=9594 | t_call=0.076 s
+[T7] seed=197 grade=1 S=2 tier=A | L=639.0 m | E_phys=15654.460 kJ | expanded=9588 | t_call=0.042 s
+[T7] seed=197 grade=1 S=2 tier=B | L=639.0 m | E_phys=15654.460 kJ | expanded=9588 | t_call=0.038 s
+[T7] seed=197 grade=1 S=2 tier=C | L=639.0 m | E_phys=15018.001 kJ | expanded=9590 | t_call=0.058 s
+[T7] seed=197 grade=1 S=2 tier=D | L=639.0 m | E_phys=14888.507 kJ | expanded=9592 | t_call=0.067 s
+[T9] seed=197 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15018.001 kJ | expanded=9590 | patchCellsHit=8 of 58
+[T9] seed=197 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15036.103 kJ | expanded=9590 | patchCellsHit=7 of 58
+[T9] seed=197 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14888.507 kJ | expanded=9592 | patchCellsHit=7 of 58
+[T9] seed=197 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15088.398 kJ | expanded=9590 | patchCellsHit=8 of 132
+[T9] seed=197 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15163.468 kJ | expanded=9590 | patchCellsHit=0 of 132
+[T9] seed=197 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15092.334 kJ | expanded=9592 | patchCellsHit=0 of 132
+[T9] seed=197 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15169.849 kJ | expanded=9590 | patchCellsHit=0 of 182
+[T9] seed=197 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15163.109 kJ | expanded=9590 | patchCellsHit=0 of 182
+[T9] seed=197 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15092.334 kJ | expanded=9592 | patchCellsHit=0 of 182
+[T9] seed=197 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15169.406 kJ | expanded=9590 | patchCellsHit=0 of 182
+[T9] seed=197 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15162.666 kJ | expanded=9590 | patchCellsHit=0 of 182
+[T9] seed=197 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15092.334 kJ | expanded=9592 | patchCellsHit=0 of 182
+[T7] seed=199 grade=1 S=0 tier=A | L=639.0 m | E_phys=3038.117 kJ | expanded=9588 | t_call=0.033 s
+[T7] seed=199 grade=1 S=0 tier=B | L=639.0 m | E_phys=3038.117 kJ | expanded=9588 | t_call=0.038 s
+[T7] seed=199 grade=1 S=0 tier=C | L=639.0 m | E_phys=2700.356 kJ | expanded=9586 | t_call=0.073 s
+[T7] seed=199 grade=1 S=0 tier=D | L=639.0 m | E_phys=2708.610 kJ | expanded=9588 | t_call=0.069 s
+[T7] seed=199 grade=1 S=1 tier=A | L=639.0 m | E_phys=8714.062 kJ | expanded=9588 | t_call=0.036 s
+[T7] seed=199 grade=1 S=1 tier=B | L=639.0 m | E_phys=8714.062 kJ | expanded=9588 | t_call=0.041 s
+[T7] seed=199 grade=1 S=1 tier=C | L=639.0 m | E_phys=7933.454 kJ | expanded=9590 | t_call=0.062 s
+[T7] seed=199 grade=1 S=1 tier=D | L=639.0 m | E_phys=7993.493 kJ | expanded=9593 | t_call=0.059 s
+[T7] seed=199 grade=1 S=2 tier=A | L=639.0 m | E_phys=16083.424 kJ | expanded=9588 | t_call=0.043 s
+[T7] seed=199 grade=1 S=2 tier=B | L=639.0 m | E_phys=16083.424 kJ | expanded=9588 | t_call=0.037 s
+[T7] seed=199 grade=1 S=2 tier=C | L=639.0 m | E_phys=15000.958 kJ | expanded=9594 | t_call=0.064 s
+[T7] seed=199 grade=1 S=2 tier=D | L=639.0 m | E_phys=15065.080 kJ | expanded=9596 | t_call=0.061 s
+[T9] seed=199 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15000.958 kJ | expanded=9594 | patchCellsHit=0 of 58
+[T9] seed=199 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14989.661 kJ | expanded=9595 | patchCellsHit=0 of 58
+[T9] seed=199 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15065.080 kJ | expanded=9596 | patchCellsHit=0 of 58
+[T9] seed=199 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15000.958 kJ | expanded=9594 | patchCellsHit=0 of 140
+[T9] seed=199 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14989.661 kJ | expanded=9595 | patchCellsHit=0 of 140
+[T9] seed=199 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15065.080 kJ | expanded=9595 | patchCellsHit=0 of 140
+[T9] seed=199 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15000.958 kJ | expanded=9594 | patchCellsHit=0 of 230
+[T9] seed=199 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14989.661 kJ | expanded=9595 | patchCellsHit=0 of 230
+[T9] seed=199 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15065.080 kJ | expanded=9595 | patchCellsHit=0 of 230
+[T9] seed=199 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15000.958 kJ | expanded=9594 | patchCellsHit=0 of 230
+[T9] seed=199 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14989.661 kJ | expanded=9595 | patchCellsHit=0 of 230
+[T9] seed=199 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15065.080 kJ | expanded=9595 | patchCellsHit=0 of 230
+   [seed 40/50 done, elapsed 78.0 s]
+[T7] seed=211 grade=1 S=0 tier=A | L=639.0 m | E_phys=3036.017 kJ | expanded=9588 | t_call=0.042 s
+[T7] seed=211 grade=1 S=0 tier=B | L=639.0 m | E_phys=3036.017 kJ | expanded=9588 | t_call=0.034 s
+[T7] seed=211 grade=1 S=0 tier=C | L=639.0 m | E_phys=2652.304 kJ | expanded=9618 | t_call=0.073 s
+[T7] seed=211 grade=1 S=0 tier=D | L=639.0 m | E_phys=2640.357 kJ | expanded=9618 | t_call=0.063 s
+[T7] seed=211 grade=1 S=1 tier=A | L=639.0 m | E_phys=8713.324 kJ | expanded=9588 | t_call=0.033 s
+[T7] seed=211 grade=1 S=1 tier=B | L=639.0 m | E_phys=8713.324 kJ | expanded=9588 | t_call=0.044 s
+[T7] seed=211 grade=1 S=1 tier=C | L=639.0 m | E_phys=7792.996 kJ | expanded=9613 | t_call=0.068 s
+[T7] seed=211 grade=1 S=1 tier=D | L=639.0 m | E_phys=7764.272 kJ | expanded=9611 | t_call=0.067 s
+[T7] seed=211 grade=1 S=2 tier=A | L=639.0 m | E_phys=16089.022 kJ | expanded=9588 | t_call=0.038 s
+[T7] seed=211 grade=1 S=2 tier=B | L=639.0 m | E_phys=16089.022 kJ | expanded=9588 | t_call=0.047 s
+[T7] seed=211 grade=1 S=2 tier=C | L=639.0 m | E_phys=14927.304 kJ | expanded=9602 | t_call=0.066 s
+[T7] seed=211 grade=1 S=2 tier=D | L=639.0 m | E_phys=15014.516 kJ | expanded=9599 | t_call=0.071 s
+[T9] seed=211 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14927.304 kJ | expanded=9602 | patchCellsHit=0 of 66
+[T9] seed=211 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15032.909 kJ | expanded=9600 | patchCellsHit=0 of 66
+[T9] seed=211 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15014.516 kJ | expanded=9599 | patchCellsHit=0 of 66
+[T9] seed=211 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14897.871 kJ | expanded=9602 | patchCellsHit=0 of 124
+[T9] seed=211 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15032.909 kJ | expanded=9600 | patchCellsHit=0 of 124
+[T9] seed=211 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15014.517 kJ | expanded=9599 | patchCellsHit=0 of 124
+[T9] seed=211 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14897.758 kJ | expanded=9601 | patchCellsHit=0 of 162
+[T9] seed=211 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15032.909 kJ | expanded=9599 | patchCellsHit=0 of 162
+[T9] seed=211 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15014.518 kJ | expanded=9599 | patchCellsHit=0 of 162
+[T9] seed=211 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14897.614 kJ | expanded=9601 | patchCellsHit=0 of 162
+[T9] seed=211 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15032.909 kJ | expanded=9599 | patchCellsHit=0 of 162
+[T9] seed=211 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15014.518 kJ | expanded=9599 | patchCellsHit=0 of 162
+[T7] seed=223 grade=1 S=0 tier=A | L=639.0 m | E_phys=2909.474 kJ | expanded=9588 | t_call=0.038 s
+[T7] seed=223 grade=1 S=0 tier=B | L=639.0 m | E_phys=2909.474 kJ | expanded=9588 | t_call=0.044 s
+[T7] seed=223 grade=1 S=0 tier=C | L=645.0 m | E_phys=2704.639 kJ | expanded=9580 | t_call=0.061 s
+[T7] seed=223 grade=1 S=0 tier=D | L=645.0 m | E_phys=2694.414 kJ | expanded=9577 | t_call=0.072 s
+[T7] seed=223 grade=1 S=1 tier=A | L=639.0 m | E_phys=8410.348 kJ | expanded=9588 | t_call=0.048 s
+[T7] seed=223 grade=1 S=1 tier=B | L=639.0 m | E_phys=8410.348 kJ | expanded=9588 | t_call=0.041 s
+[T7] seed=223 grade=1 S=1 tier=C | L=645.0 m | E_phys=7903.190 kJ | expanded=9576 | t_call=0.069 s
+[T7] seed=223 grade=1 S=1 tier=D | L=639.0 m | E_phys=7934.364 kJ | expanded=9576 | t_call=0.072 s
+[T7] seed=223 grade=1 S=2 tier=A | L=639.0 m | E_phys=15608.823 kJ | expanded=9588 | t_call=0.039 s
+[T7] seed=223 grade=1 S=2 tier=B | L=639.0 m | E_phys=15608.823 kJ | expanded=9588 | t_call=0.044 s
+[T7] seed=223 grade=1 S=2 tier=C | L=639.0 m | E_phys=14958.308 kJ | expanded=9576 | t_call=0.063 s
+[T7] seed=223 grade=1 S=2 tier=D | L=639.0 m | E_phys=14905.295 kJ | expanded=9574 | t_call=0.069 s
+[T9] seed=223 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14958.308 kJ | expanded=9576 | patchCellsHit=0 of 66
+[T9] seed=223 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14917.234 kJ | expanded=9575 | patchCellsHit=0 of 66
+[T9] seed=223 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14905.295 kJ | expanded=9574 | patchCellsHit=0 of 66
+[T9] seed=223 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14957.832 kJ | expanded=9576 | patchCellsHit=0 of 140
+[T9] seed=223 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14916.758 kJ | expanded=9575 | patchCellsHit=0 of 140
+[T9] seed=223 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14904.819 kJ | expanded=9574 | patchCellsHit=0 of 140
+[T9] seed=223 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14990.870 kJ | expanded=9575 | patchCellsHit=0 of 206
+[T9] seed=223 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14898.874 kJ | expanded=9575 | patchCellsHit=0 of 206
+[T9] seed=223 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14916.609 kJ | expanded=9574 | patchCellsHit=0 of 206
+[T9] seed=223 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14994.801 kJ | expanded=9575 | patchCellsHit=0 of 206
+[T9] seed=223 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14904.097 kJ | expanded=9575 | patchCellsHit=0 of 206
+[T9] seed=223 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14921.978 kJ | expanded=9574 | patchCellsHit=0 of 206
+[T7] seed=227 grade=1 S=0 tier=A | L=639.0 m | E_phys=3017.568 kJ | expanded=9588 | t_call=0.042 s
+[T7] seed=227 grade=1 S=0 tier=B | L=639.0 m | E_phys=3017.568 kJ | expanded=9588 | t_call=0.045 s
+[T7] seed=227 grade=1 S=0 tier=C | L=645.0 m | E_phys=2723.582 kJ | expanded=9593 | t_call=0.074 s
+[T7] seed=227 grade=1 S=0 tier=D | L=645.0 m | E_phys=2732.790 kJ | expanded=9593 | t_call=0.080 s
+[T7] seed=227 grade=1 S=1 tier=A | L=639.0 m | E_phys=8668.826 kJ | expanded=9588 | t_call=0.039 s
+[T7] seed=227 grade=1 S=1 tier=B | L=639.0 m | E_phys=8668.826 kJ | expanded=9588 | t_call=0.046 s
+[T7] seed=227 grade=1 S=1 tier=C | L=639.0 m | E_phys=8018.080 kJ | expanded=9587 | t_call=0.082 s
+[T7] seed=227 grade=1 S=1 tier=D | L=639.0 m | E_phys=8035.008 kJ | expanded=9585 | t_call=0.068 s
+[T7] seed=227 grade=1 S=2 tier=A | L=639.0 m | E_phys=16017.979 kJ | expanded=9588 | t_call=0.040 s
+[T7] seed=227 grade=1 S=2 tier=B | L=639.0 m | E_phys=16017.979 kJ | expanded=9588 | t_call=0.037 s
+[T7] seed=227 grade=1 S=2 tier=C | L=639.0 m | E_phys=15011.872 kJ | expanded=9584 | t_call=0.067 s
+[T7] seed=227 grade=1 S=2 tier=D | L=639.0 m | E_phys=15072.919 kJ | expanded=9582 | t_call=0.058 s
+[T9] seed=227 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15011.872 kJ | expanded=9584 | patchCellsHit=0 of 58
+[T9] seed=227 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15082.082 kJ | expanded=9584 | patchCellsHit=0 of 58
+[T9] seed=227 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15072.919 kJ | expanded=9582 | patchCellsHit=0 of 58
+[T9] seed=227 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15011.872 kJ | expanded=9584 | patchCellsHit=0 of 116
+[T9] seed=227 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15082.082 kJ | expanded=9584 | patchCellsHit=0 of 116
+[T9] seed=227 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15072.919 kJ | expanded=9582 | patchCellsHit=0 of 116
+[T9] seed=227 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15011.872 kJ | expanded=9584 | patchCellsHit=0 of 182
+[T9] seed=227 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15143.672 kJ | expanded=9584 | patchCellsHit=0 of 182
+[T9] seed=227 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15215.338 kJ | expanded=9582 | patchCellsHit=0 of 182
+[T9] seed=227 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15011.872 kJ | expanded=9584 | patchCellsHit=0 of 182
+[T9] seed=227 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15143.672 kJ | expanded=9584 | patchCellsHit=0 of 182
+[T9] seed=227 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15215.338 kJ | expanded=9582 | patchCellsHit=0 of 182
+[T7] seed=229 grade=1 S=0 tier=A | L=639.0 m | E_phys=2994.779 kJ | expanded=9588 | t_call=0.035 s
+[T7] seed=229 grade=1 S=0 tier=B | L=639.0 m | E_phys=2994.779 kJ | expanded=9588 | t_call=0.041 s
+[T7] seed=229 grade=1 S=0 tier=C | L=639.0 m | E_phys=2704.798 kJ | expanded=9619 | t_call=0.072 s
+[T7] seed=229 grade=1 S=0 tier=D | L=639.0 m | E_phys=2685.869 kJ | expanded=9617 | t_call=0.069 s
+[T7] seed=229 grade=1 S=1 tier=A | L=639.0 m | E_phys=8608.989 kJ | expanded=9588 | t_call=0.039 s
+[T7] seed=229 grade=1 S=1 tier=B | L=639.0 m | E_phys=8608.989 kJ | expanded=9588 | t_call=0.042 s
+[T7] seed=229 grade=1 S=1 tier=C | L=639.0 m | E_phys=7984.131 kJ | expanded=9615 | t_call=0.065 s
+[T7] seed=229 grade=1 S=1 tier=D | L=639.0 m | E_phys=7943.769 kJ | expanded=9615 | t_call=0.064 s
+[T7] seed=229 grade=1 S=2 tier=A | L=639.0 m | E_phys=15914.822 kJ | expanded=9588 | t_call=0.045 s
+[T7] seed=229 grade=1 S=2 tier=B | L=639.0 m | E_phys=15914.822 kJ | expanded=9588 | t_call=0.047 s
+[T7] seed=229 grade=1 S=2 tier=C | L=639.0 m | E_phys=15299.194 kJ | expanded=9615 | t_call=0.071 s
+[T7] seed=229 grade=1 S=2 tier=D | L=639.0 m | E_phys=15123.722 kJ | expanded=9614 | t_call=0.060 s
+[T9] seed=229 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15299.194 kJ | expanded=9615 | patchCellsHit=0 of 46
+[T9] seed=229 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15137.673 kJ | expanded=9615 | patchCellsHit=0 of 46
+[T9] seed=229 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15123.722 kJ | expanded=9614 | patchCellsHit=0 of 46
+[T9] seed=229 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15239.397 kJ | expanded=9615 | patchCellsHit=0 of 104
+[T9] seed=229 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15137.673 kJ | expanded=9615 | patchCellsHit=0 of 104
+[T9] seed=229 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15172.603 kJ | expanded=9614 | patchCellsHit=0 of 104
+[T9] seed=229 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15216.209 kJ | expanded=9615 | patchCellsHit=0 of 146
+[T9] seed=229 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15137.577 kJ | expanded=9615 | patchCellsHit=0 of 146
+[T9] seed=229 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15107.905 kJ | expanded=9614 | patchCellsHit=0 of 146
+[T9] seed=229 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15202.520 kJ | expanded=9615 | patchCellsHit=0 of 146
+[T9] seed=229 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15137.527 kJ | expanded=9615 | patchCellsHit=0 of 146
+[T9] seed=229 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15129.395 kJ | expanded=9614 | patchCellsHit=0 of 146
+[T7] seed=233 grade=1 S=0 tier=A | L=639.0 m | E_phys=2988.578 kJ | expanded=9588 | t_call=0.034 s
+[T7] seed=233 grade=1 S=0 tier=B | L=639.0 m | E_phys=2988.578 kJ | expanded=9588 | t_call=0.038 s
+[T7] seed=233 grade=1 S=0 tier=C | L=639.0 m | E_phys=2676.987 kJ | expanded=9611 | t_call=0.063 s
+[T7] seed=233 grade=1 S=0 tier=D | L=639.0 m | E_phys=2678.187 kJ | expanded=9600 | t_call=0.073 s
+[T7] seed=233 grade=1 S=1 tier=A | L=639.0 m | E_phys=8594.353 kJ | expanded=9588 | t_call=0.038 s
+[T7] seed=233 grade=1 S=1 tier=B | L=639.0 m | E_phys=8594.353 kJ | expanded=9588 | t_call=0.034 s
+[T7] seed=233 grade=1 S=1 tier=C | L=639.0 m | E_phys=7907.294 kJ | expanded=9598 | t_call=0.060 s
+[T7] seed=233 grade=1 S=1 tier=D | L=639.0 m | E_phys=7899.916 kJ | expanded=9596 | t_call=0.073 s
+[T7] seed=233 grade=1 S=2 tier=A | L=639.0 m | E_phys=15891.956 kJ | expanded=9588 | t_call=0.044 s
+[T7] seed=233 grade=1 S=2 tier=B | L=639.0 m | E_phys=15891.956 kJ | expanded=9588 | t_call=0.038 s
+[T7] seed=233 grade=1 S=2 tier=C | L=639.0 m | E_phys=14910.020 kJ | expanded=9596 | t_call=0.051 s
+[T7] seed=233 grade=1 S=2 tier=D | L=639.0 m | E_phys=15202.389 kJ | expanded=9594 | t_call=0.061 s
+[T9] seed=233 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14910.020 kJ | expanded=9596 | patchCellsHit=0 of 74
+[T9] seed=233 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14992.661 kJ | expanded=9595 | patchCellsHit=0 of 74
+[T9] seed=233 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15202.389 kJ | expanded=9594 | patchCellsHit=0 of 74
+[T9] seed=233 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14908.951 kJ | expanded=9596 | patchCellsHit=0 of 132
+[T9] seed=233 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15014.972 kJ | expanded=9595 | patchCellsHit=0 of 132
+[T9] seed=233 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15210.562 kJ | expanded=9594 | patchCellsHit=0 of 132
+[T9] seed=233 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15055.326 kJ | expanded=9596 | patchCellsHit=0 of 198
+[T9] seed=233 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15089.413 kJ | expanded=9595 | patchCellsHit=0 of 198
+[T9] seed=233 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15269.838 kJ | expanded=9594 | patchCellsHit=0 of 198
+[T9] seed=233 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15031.729 kJ | expanded=9596 | patchCellsHit=0 of 198
+[T9] seed=233 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=15092.665 kJ | expanded=9595 | patchCellsHit=0 of 198
+[T9] seed=233 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15269.665 kJ | expanded=9594 | patchCellsHit=0 of 198
+   [seed 45/50 done, elapsed 85.5 s]
+[T7] seed=239 grade=1 S=0 tier=A | L=639.0 m | E_phys=2920.700 kJ | expanded=9588 | t_call=0.043 s
+[T7] seed=239 grade=1 S=0 tier=B | L=639.0 m | E_phys=2920.700 kJ | expanded=9588 | t_call=0.044 s
+[T7] seed=239 grade=1 S=0 tier=C | L=639.0 m | E_phys=2522.224 kJ | expanded=9590 | t_call=0.059 s
+[T7] seed=239 grade=1 S=0 tier=D | L=639.0 m | E_phys=2549.711 kJ | expanded=9589 | t_call=0.060 s
+[T7] seed=239 grade=1 S=1 tier=A | L=639.0 m | E_phys=8431.959 kJ | expanded=9588 | t_call=0.034 s
+[T7] seed=239 grade=1 S=1 tier=B | L=639.0 m | E_phys=8431.959 kJ | expanded=9588 | t_call=0.037 s
+[T7] seed=239 grade=1 S=1 tier=C | L=639.0 m | E_phys=7589.566 kJ | expanded=9592 | t_call=0.070 s
+[T7] seed=239 grade=1 S=1 tier=D | L=639.0 m | E_phys=7634.732 kJ | expanded=9592 | t_call=0.068 s
+[T7] seed=239 grade=1 S=2 tier=A | L=639.0 m | E_phys=15634.766 kJ | expanded=9588 | t_call=0.039 s
+[T7] seed=239 grade=1 S=2 tier=B | L=639.0 m | E_phys=15634.766 kJ | expanded=9588 | t_call=0.038 s
+[T7] seed=239 grade=1 S=2 tier=C | L=639.0 m | E_phys=14529.346 kJ | expanded=9593 | t_call=0.051 s
+[T7] seed=239 grade=1 S=2 tier=D | L=639.0 m | E_phys=14553.198 kJ | expanded=9593 | t_call=0.052 s
+[T9] seed=239 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14529.346 kJ | expanded=9593 | patchCellsHit=0 of 42
+[T9] seed=239 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14598.982 kJ | expanded=9593 | patchCellsHit=0 of 42
+[T9] seed=239 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14553.198 kJ | expanded=9593 | patchCellsHit=0 of 42
+[T9] seed=239 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14529.346 kJ | expanded=9593 | patchCellsHit=0 of 76
+[T9] seed=239 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14555.598 kJ | expanded=9593 | patchCellsHit=0 of 76
+[T9] seed=239 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14553.198 kJ | expanded=9593 | patchCellsHit=0 of 76
+[T9] seed=239 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14524.996 kJ | expanded=9593 | patchCellsHit=0 of 138
+[T9] seed=239 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14555.346 kJ | expanded=9593 | patchCellsHit=0 of 138
+[T9] seed=239 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14533.444 kJ | expanded=9593 | patchCellsHit=0 of 138
+[T9] seed=239 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14529.668 kJ | expanded=9593 | patchCellsHit=0 of 138
+[T9] seed=239 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14561.237 kJ | expanded=9593 | patchCellsHit=0 of 138
+[T9] seed=239 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14538.116 kJ | expanded=9593 | patchCellsHit=0 of 138
+[T7] seed=241 grade=1 S=0 tier=A | L=639.0 m | E_phys=2854.319 kJ | expanded=9588 | t_call=0.035 s
+[T7] seed=241 grade=1 S=0 tier=B | L=639.0 m | E_phys=2854.319 kJ | expanded=9588 | t_call=0.041 s
+[T7] seed=241 grade=1 S=0 tier=C | L=639.0 m | E_phys=2583.934 kJ | expanded=9557 | t_call=0.069 s
+[T7] seed=241 grade=1 S=0 tier=D | L=639.0 m | E_phys=2579.866 kJ | expanded=9557 | t_call=0.058 s
+[T7] seed=241 grade=1 S=1 tier=A | L=639.0 m | E_phys=8277.821 kJ | expanded=9588 | t_call=0.043 s
+[T7] seed=241 grade=1 S=1 tier=B | L=639.0 m | E_phys=8277.821 kJ | expanded=9588 | t_call=0.040 s
+[T7] seed=241 grade=1 S=1 tier=C | L=639.0 m | E_phys=7680.355 kJ | expanded=9561 | t_call=0.069 s
+[T7] seed=241 grade=1 S=1 tier=D | L=639.0 m | E_phys=7702.254 kJ | expanded=9564 | t_call=0.064 s
+[T7] seed=241 grade=1 S=2 tier=A | L=639.0 m | E_phys=15398.032 kJ | expanded=9588 | t_call=0.037 s
+[T7] seed=241 grade=1 S=2 tier=B | L=639.0 m | E_phys=15398.032 kJ | expanded=9588 | t_call=0.047 s
+[T7] seed=241 grade=1 S=2 tier=C | L=639.0 m | E_phys=14568.500 kJ | expanded=9565 | t_call=0.059 s
+[T7] seed=241 grade=1 S=2 tier=D | L=639.0 m | E_phys=14569.389 kJ | expanded=9567 | t_call=0.056 s
+[T9] seed=241 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14568.500 kJ | expanded=9565 | patchCellsHit=0 of 74
+[T9] seed=241 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14554.171 kJ | expanded=9565 | patchCellsHit=0 of 74
+[T9] seed=241 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14569.389 kJ | expanded=9567 | patchCellsHit=0 of 74
+[T9] seed=241 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14661.489 kJ | expanded=9565 | patchCellsHit=0 of 136
+[T9] seed=241 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14711.240 kJ | expanded=9566 | patchCellsHit=0 of 136
+[T9] seed=241 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14695.664 kJ | expanded=9567 | patchCellsHit=0 of 136
+[T9] seed=241 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14661.489 kJ | expanded=9565 | patchCellsHit=0 of 194
+[T9] seed=241 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14719.403 kJ | expanded=9566 | patchCellsHit=0 of 194
+[T9] seed=241 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14698.783 kJ | expanded=9567 | patchCellsHit=0 of 194
+[T9] seed=241 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14661.489 kJ | expanded=9565 | patchCellsHit=0 of 194
+[T9] seed=241 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14727.641 kJ | expanded=9566 | patchCellsHit=0 of 194
+[T9] seed=241 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14707.017 kJ | expanded=9567 | patchCellsHit=0 of 194
+[T7] seed=251 grade=1 S=0 tier=A | L=639.0 m | E_phys=3045.015 kJ | expanded=9588 | t_call=0.034 s
+[T7] seed=251 grade=1 S=0 tier=B | L=639.0 m | E_phys=3045.015 kJ | expanded=9588 | t_call=0.033 s
+[T7] seed=251 grade=1 S=0 tier=C | L=645.0 m | E_phys=2718.763 kJ | expanded=9595 | t_call=0.063 s
+[T7] seed=251 grade=1 S=0 tier=D | L=639.0 m | E_phys=2715.301 kJ | expanded=9594 | t_call=0.072 s
+[T7] seed=251 grade=1 S=1 tier=A | L=639.0 m | E_phys=8734.128 kJ | expanded=9588 | t_call=0.036 s
+[T7] seed=251 grade=1 S=1 tier=B | L=639.0 m | E_phys=8734.128 kJ | expanded=9588 | t_call=0.046 s
+[T7] seed=251 grade=1 S=1 tier=C | L=639.0 m | E_phys=8050.816 kJ | expanded=9594 | t_call=0.062 s
+[T7] seed=251 grade=1 S=1 tier=D | L=639.0 m | E_phys=8013.148 kJ | expanded=9592 | t_call=0.060 s
+[T7] seed=251 grade=1 S=2 tier=A | L=639.0 m | E_phys=16120.829 kJ | expanded=9588 | t_call=0.042 s
+[T7] seed=251 grade=1 S=2 tier=B | L=639.0 m | E_phys=16120.829 kJ | expanded=9588 | t_call=0.041 s
+[T7] seed=251 grade=1 S=2 tier=C | L=639.0 m | E_phys=15077.766 kJ | expanded=9592 | t_call=0.067 s
+[T7] seed=251 grade=1 S=2 tier=D | L=639.0 m | E_phys=14981.668 kJ | expanded=9589 | t_call=0.069 s
+[T9] seed=251 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15077.766 kJ | expanded=9592 | patchCellsHit=1 of 70
+[T9] seed=251 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14956.252 kJ | expanded=9591 | patchCellsHit=0 of 70
+[T9] seed=251 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14981.668 kJ | expanded=9589 | patchCellsHit=0 of 70
+[T9] seed=251 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15076.730 kJ | expanded=9592 | patchCellsHit=0 of 128
+[T9] seed=251 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14984.593 kJ | expanded=9591 | patchCellsHit=0 of 128
+[T9] seed=251 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15116.264 kJ | expanded=9589 | patchCellsHit=0 of 128
+[T9] seed=251 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15039.587 kJ | expanded=9592 | patchCellsHit=0 of 186
+[T9] seed=251 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14926.708 kJ | expanded=9591 | patchCellsHit=0 of 186
+[T9] seed=251 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14956.011 kJ | expanded=9589 | patchCellsHit=0 of 186
+[T9] seed=251 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=15075.878 kJ | expanded=9592 | patchCellsHit=0 of 186
+[T9] seed=251 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14928.489 kJ | expanded=9591 | patchCellsHit=0 of 186
+[T9] seed=251 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14961.466 kJ | expanded=9589 | patchCellsHit=0 of 186
+[T7] seed=257 grade=1 S=0 tier=A | L=639.0 m | E_phys=2857.937 kJ | expanded=9588 | t_call=0.039 s
+[T7] seed=257 grade=1 S=0 tier=B | L=639.0 m | E_phys=2857.937 kJ | expanded=9588 | t_call=0.041 s
+[T7] seed=257 grade=1 S=0 tier=C | L=645.0 m | E_phys=2707.697 kJ | expanded=9602 | t_call=0.073 s
+[T7] seed=257 grade=1 S=0 tier=D | L=639.0 m | E_phys=2676.591 kJ | expanded=9601 | t_call=0.074 s
+[T7] seed=257 grade=1 S=1 tier=A | L=639.0 m | E_phys=8284.665 kJ | expanded=9588 | t_call=0.043 s
+[T7] seed=257 grade=1 S=1 tier=B | L=639.0 m | E_phys=8284.665 kJ | expanded=9588 | t_call=0.035 s
+[T7] seed=257 grade=1 S=1 tier=C | L=639.0 m | E_phys=7938.743 kJ | expanded=9602 | t_call=0.067 s
+[T7] seed=257 grade=1 S=1 tier=D | L=639.0 m | E_phys=7993.154 kJ | expanded=9599 | t_call=0.069 s
+[T7] seed=257 grade=1 S=2 tier=A | L=639.0 m | E_phys=15406.010 kJ | expanded=9588 | t_call=0.041 s
+[T7] seed=257 grade=1 S=2 tier=B | L=639.0 m | E_phys=15406.010 kJ | expanded=9588 | t_call=0.039 s
+[T7] seed=257 grade=1 S=2 tier=C | L=639.0 m | E_phys=14934.904 kJ | expanded=9599 | t_call=0.057 s
+[T7] seed=257 grade=1 S=2 tier=D | L=639.0 m | E_phys=15010.250 kJ | expanded=9600 | t_call=0.057 s
+[T9] seed=257 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14934.904 kJ | expanded=9599 | patchCellsHit=0 of 34
+[T9] seed=257 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14915.085 kJ | expanded=9600 | patchCellsHit=0 of 34
+[T9] seed=257 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15010.250 kJ | expanded=9600 | patchCellsHit=0 of 34
+[T9] seed=257 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14934.904 kJ | expanded=9599 | patchCellsHit=0 of 92
+[T9] seed=257 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14915.085 kJ | expanded=9600 | patchCellsHit=0 of 92
+[T9] seed=257 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15010.250 kJ | expanded=9599 | patchCellsHit=0 of 92
+[T9] seed=257 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14934.904 kJ | expanded=9599 | patchCellsHit=0 of 150
+[T9] seed=257 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14915.085 kJ | expanded=9600 | patchCellsHit=0 of 150
+[T9] seed=257 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15010.250 kJ | expanded=9599 | patchCellsHit=0 of 150
+[T9] seed=257 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14934.904 kJ | expanded=9599 | patchCellsHit=0 of 150
+[T9] seed=257 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14915.085 kJ | expanded=9600 | patchCellsHit=0 of 150
+[T9] seed=257 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=15010.250 kJ | expanded=9599 | patchCellsHit=0 of 150
+[T7] seed=263 grade=1 S=0 tier=A | L=639.0 m | E_phys=2838.417 kJ | expanded=9588 | t_call=0.039 s
+[T7] seed=263 grade=1 S=0 tier=B | L=639.0 m | E_phys=2838.417 kJ | expanded=9588 | t_call=0.038 s
+[T7] seed=263 grade=1 S=0 tier=C | L=639.0 m | E_phys=2589.059 kJ | expanded=9587 | t_call=0.055 s
+[T7] seed=263 grade=1 S=0 tier=D | L=639.0 m | E_phys=2590.091 kJ | expanded=9587 | t_call=0.059 s
+[T7] seed=263 grade=1 S=1 tier=A | L=639.0 m | E_phys=8237.137 kJ | expanded=9588 | t_call=0.042 s
+[T7] seed=263 grade=1 S=1 tier=B | L=639.0 m | E_phys=8237.137 kJ | expanded=9588 | t_call=0.043 s
+[T7] seed=263 grade=1 S=1 tier=C | L=639.0 m | E_phys=7800.621 kJ | expanded=9583 | t_call=0.066 s
+[T7] seed=263 grade=1 S=1 tier=D | L=639.0 m | E_phys=7838.524 kJ | expanded=9584 | t_call=0.076 s
+[T7] seed=263 grade=1 S=2 tier=A | L=639.0 m | E_phys=15329.429 kJ | expanded=9588 | t_call=0.038 s
+[T7] seed=263 grade=1 S=2 tier=B | L=639.0 m | E_phys=15329.429 kJ | expanded=9588 | t_call=0.036 s
+[T7] seed=263 grade=1 S=2 tier=C | L=639.0 m | E_phys=14678.028 kJ | expanded=9581 | t_call=0.064 s
+[T7] seed=263 grade=1 S=2 tier=D | L=639.0 m | E_phys=14650.406 kJ | expanded=9581 | t_call=0.050 s
+[T9] seed=263 grade=1 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14678.028 kJ | expanded=9581 | patchCellsHit=0 of 82
+[T9] seed=263 grade=1 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14643.232 kJ | expanded=9581 | patchCellsHit=0 of 82
+[T9] seed=263 grade=1 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14650.406 kJ | expanded=9581 | patchCellsHit=0 of 82
+[T9] seed=263 grade=2 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14694.510 kJ | expanded=9581 | patchCellsHit=0 of 116
+[T9] seed=263 grade=2 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14643.232 kJ | expanded=9581 | patchCellsHit=0 of 116
+[T9] seed=263 grade=2 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14650.251 kJ | expanded=9581 | patchCellsHit=0 of 116
+[T9] seed=263 grade=3 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14691.833 kJ | expanded=9581 | patchCellsHit=0 of 174
+[T9] seed=263 grade=3 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14622.494 kJ | expanded=9581 | patchCellsHit=0 of 174
+[T9] seed=263 grade=3 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14699.974 kJ | expanded=9581 | patchCellsHit=0 of 174
+[T9] seed=263 grade=4 fusion=No-Terrain S=2 tier=D | L=639.0 m | E_phys=14682.515 kJ | expanded=9581 | patchCellsHit=0 of 174
+[T9] seed=263 grade=4 fusion=Single-Factor S=2 tier=D | L=639.0 m | E_phys=14622.494 kJ | expanded=9581 | patchCellsHit=0 of 174
+[T9] seed=263 grade=4 fusion=AHP S=2 tier=D | L=639.0 m | E_phys=14699.028 kJ | expanded=9581 | patchCellsHit=0 of 174
+   [seed 50/50 done, elapsed 92.6 s]
+
+# finished : 2026-11-18 00:56:45  (total 92.6 s)

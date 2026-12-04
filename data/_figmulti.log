@@ -1,0 +1,21 @@
+dir50 记录 600 条
+总记录 750 条
+low4 cbs: 10/50 E=6407.962 T=0.64
+low4 icbs: 10/50 E=6407.962 T=0.61
+low4 ecbs: 50/50 E=6324.318 T=0.64
+low4 pbs: 50/50 E=6324.318 T=0.27
+low4 escbs: 50/50 E=6324.318 T=0.45
+mid8 cbs: 9/50 E=17786.823 T=3.96
+mid8 icbs: 9/50 E=17786.823 T=3.78
+mid8 ecbs: 50/50 E=17758.613 T=2.21
+mid8 pbs: 25/50 E=17682.878 T=1.49
+mid8 escbs: 50/50 E=17752.912 T=1.62
+low12 cbs: 0/50 E=NaN T=NaN
+low12 icbs: 0/50 E=NaN T=NaN
+low12 ecbs: 0/50 E=NaN T=NaN
+low12 pbs: 0/50 E=NaN T=NaN
+low12 escbs: 50/50 E=40029.180 T=3.92
+fig19 ok
+fig20 ok
+fig21 ok
+DONE

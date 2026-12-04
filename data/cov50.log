@@ -1,0 +1,572 @@
+# coverage sweep 50 seeds — run_coverage50.m / th_astar_grid_exact.m
+# K=5.0 | S=2 | S1->D6 | 50 seeds (first 30 == the 30-seed set) | tier D | degradation mu=0.51 H=0.55 Cb=0.95
+# seeds: [7 11 19 23 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97 101 103 107 109 113 127 131 137 139 149 151 157 163 167 173 179 181 191 193 197 199 211 223 227 229 233 239 241 251 257 263]
+# elevation / slope NOT modified
+# started 2026-11-18 05:32:26
+
+[COV] mode=A seed=7 f=0.00 nDeg=0/214 | NT=14446.3 SF=14446.5 AHP=14446.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=7 f=0.10 nDeg=21/214 | NT=14446.3 SF=14446.5 AHP=14446.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=7 f=0.20 nDeg=43/214 | NT=14446.3 SF=14446.5 AHP=14446.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=7 f=0.30 nDeg=64/214 | NT=14446.3 SF=14446.5 AHP=14446.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=7 f=0.50 nDeg=107/214 | NT=14446.3 SF=14446.5 AHP=14446.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=7 f=0.00 nDeg=0/214 | NT=14446.3 SF=14446.5 AHP=14446.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=7 f=0.10 nDeg=21/214 | NT=14657.0 SF=14480.6 AHP=14480.3 kJ | hit NT/SF/AHP=21/0/0
+[COV] mode=D seed=7 f=0.20 nDeg=43/214 | NT=14867.9 SF=14518.4 AHP=14518.1 kJ | hit NT/SF/AHP=42/4/4
+[COV] mode=D seed=7 f=0.30 nDeg=64/214 | NT=15064.1 SF=14542.5 AHP=14531.5 kJ | hit NT/SF/AHP=63/0/0
+[COV] mode=D seed=7 f=0.50 nDeg=107/214 | NT=15484.4 SF=14532.1 AHP=14531.5 kJ | hit NT/SF/AHP=106/0/0
+   [seed 1/50 = 7 done, elapsed 2.8 s]
+[COV] mode=A seed=11 f=0.00 nDeg=0/214 | NT=14054.4 SF=14054.2 AHP=14053.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=11 f=0.10 nDeg=21/214 | NT=14054.4 SF=14054.2 AHP=14053.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=11 f=0.20 nDeg=43/214 | NT=14054.4 SF=14054.2 AHP=14053.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=11 f=0.30 nDeg=64/214 | NT=14054.4 SF=14054.2 AHP=14053.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=11 f=0.50 nDeg=107/214 | NT=14054.4 SF=14054.2 AHP=14053.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=11 f=0.00 nDeg=0/214 | NT=14054.4 SF=14054.2 AHP=14053.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=11 f=0.10 nDeg=21/214 | NT=14250.4 SF=14075.9 AHP=14075.7 kJ | hit NT/SF/AHP=20/0/0
+[COV] mode=D seed=11 f=0.20 nDeg=43/214 | NT=14453.2 SF=14093.4 AHP=14092.6 kJ | hit NT/SF/AHP=41/0/0
+[COV] mode=D seed=11 f=0.30 nDeg=64/214 | NT=14660.5 SF=14093.4 AHP=14092.6 kJ | hit NT/SF/AHP=62/0/0
+[COV] mode=D seed=11 f=0.50 nDeg=107/214 | NT=15080.4 SF=14093.4 AHP=14092.6 kJ | hit NT/SF/AHP=105/0/0
+   [seed 2/50 = 11 done, elapsed 5.2 s]
+[COV] mode=A seed=19 f=0.00 nDeg=0/214 | NT=14446.0 SF=14444.3 AHP=14442.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=19 f=0.10 nDeg=21/214 | NT=14446.0 SF=14444.3 AHP=14442.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=19 f=0.20 nDeg=43/214 | NT=14446.0 SF=14444.3 AHP=14442.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=19 f=0.30 nDeg=64/214 | NT=14446.0 SF=14444.3 AHP=14442.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=19 f=0.50 nDeg=107/214 | NT=14446.0 SF=14444.3 AHP=14442.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=19 f=0.00 nDeg=0/214 | NT=14446.0 SF=14444.3 AHP=14442.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=19 f=0.10 nDeg=21/214 | NT=14484.8 SF=14483.1 AHP=14482.8 kJ | hit NT/SF/AHP=4/4/4
+[COV] mode=D seed=19 f=0.20 nDeg=43/214 | NT=14593.0 SF=14509.0 AHP=14508.6 kJ | hit NT/SF/AHP=15/4/4
+[COV] mode=D seed=19 f=0.30 nDeg=64/214 | NT=14681.0 SF=14597.7 AHP=14555.0 kJ | hit NT/SF/AHP=24/13/3
+[COV] mode=D seed=19 f=0.50 nDeg=107/214 | NT=15040.1 SF=14599.7 AHP=14599.1 kJ | hit NT/SF/AHP=60/4/4
+   [seed 3/50 = 19 done, elapsed 7.6 s]
+[COV] mode=A seed=23 f=0.00 nDeg=0/214 | NT=14069.9 SF=14068.6 AHP=14068.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=23 f=0.10 nDeg=21/214 | NT=14069.9 SF=14068.6 AHP=14068.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=23 f=0.20 nDeg=43/214 | NT=14069.9 SF=14068.6 AHP=14068.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=23 f=0.30 nDeg=64/214 | NT=14069.9 SF=14068.6 AHP=14068.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=23 f=0.50 nDeg=107/214 | NT=14069.9 SF=14068.6 AHP=14068.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=23 f=0.00 nDeg=0/214 | NT=14069.9 SF=14068.6 AHP=14068.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=23 f=0.10 nDeg=21/214 | NT=14273.1 SF=14121.1 AHP=14121.1 kJ | hit NT/SF/AHP=21/0/0
+[COV] mode=D seed=23 f=0.20 nDeg=43/214 | NT=14482.5 SF=14153.5 AHP=14153.5 kJ | hit NT/SF/AHP=43/1/1
+[COV] mode=D seed=23 f=0.30 nDeg=64/214 | NT=14673.2 SF=14185.1 AHP=14181.8 kJ | hit NT/SF/AHP=63/1/1
+[COV] mode=D seed=23 f=0.50 nDeg=107/214 | NT=15062.2 SF=14190.9 AHP=14181.8 kJ | hit NT/SF/AHP=103/0/1
+   [seed 4/50 = 23 done, elapsed 10.1 s]
+[COV] mode=A seed=31 f=0.00 nDeg=0/214 | NT=14320.8 SF=14317.2 AHP=14315.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=31 f=0.10 nDeg=21/214 | NT=14320.8 SF=14317.2 AHP=14315.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=31 f=0.20 nDeg=43/214 | NT=14320.8 SF=14317.2 AHP=14315.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=31 f=0.30 nDeg=64/214 | NT=14320.8 SF=14317.2 AHP=14315.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=31 f=0.50 nDeg=107/214 | NT=14320.8 SF=14317.2 AHP=14315.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=31 f=0.00 nDeg=0/214 | NT=14320.8 SF=14317.2 AHP=14315.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=31 f=0.10 nDeg=21/214 | NT=14521.4 SF=14338.4 AHP=14338.4 kJ | hit NT/SF/AHP=21/0/0
+[COV] mode=D seed=31 f=0.20 nDeg=43/214 | NT=14735.8 SF=14338.4 AHP=14338.4 kJ | hit NT/SF/AHP=43/0/0
+[COV] mode=D seed=31 f=0.30 nDeg=64/214 | NT=14947.9 SF=14338.4 AHP=14338.4 kJ | hit NT/SF/AHP=64/0/0
+[COV] mode=D seed=31 f=0.50 nDeg=107/214 | NT=15307.9 SF=14338.4 AHP=14338.4 kJ | hit NT/SF/AHP=101/0/0
+   [seed 5/50 = 31 done, elapsed 12.5 s]
+[COV] mode=A seed=37 f=0.00 nDeg=0/214 | NT=14672.7 SF=14672.7 AHP=14672.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=37 f=0.10 nDeg=21/214 | NT=14672.7 SF=14672.7 AHP=14672.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=37 f=0.20 nDeg=43/214 | NT=14672.7 SF=14672.7 AHP=14672.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=37 f=0.30 nDeg=64/214 | NT=14672.7 SF=14672.7 AHP=14672.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=37 f=0.50 nDeg=107/214 | NT=14672.7 SF=14672.7 AHP=14672.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=37 f=0.00 nDeg=0/214 | NT=14672.7 SF=14672.7 AHP=14672.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=37 f=0.10 nDeg=21/214 | NT=14864.2 SF=14692.8 AHP=14692.8 kJ | hit NT/SF/AHP=21/0/0
+[COV] mode=D seed=37 f=0.20 nDeg=43/214 | NT=15078.9 SF=14692.8 AHP=14692.8 kJ | hit NT/SF/AHP=43/0/0
+[COV] mode=D seed=37 f=0.30 nDeg=64/214 | NT=15284.8 SF=14709.4 AHP=14709.4 kJ | hit NT/SF/AHP=64/0/0
+[COV] mode=D seed=37 f=0.50 nDeg=107/214 | NT=15715.2 SF=14716.5 AHP=14716.5 kJ | hit NT/SF/AHP=107/0/0
+   [seed 6/50 = 37 done, elapsed 15.0 s]
+[COV] mode=A seed=41 f=0.00 nDeg=0/214 | NT=14760.6 SF=14760.6 AHP=14758.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=41 f=0.10 nDeg=21/214 | NT=14760.6 SF=14760.6 AHP=14758.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=41 f=0.20 nDeg=43/214 | NT=14760.6 SF=14760.6 AHP=14758.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=41 f=0.30 nDeg=64/214 | NT=14760.6 SF=14760.6 AHP=14758.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=41 f=0.50 nDeg=107/214 | NT=14760.6 SF=14760.6 AHP=14758.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=41 f=0.00 nDeg=0/214 | NT=14760.6 SF=14760.6 AHP=14758.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=41 f=0.10 nDeg=21/214 | NT=14967.7 SF=14778.8 AHP=14776.6 kJ | hit NT/SF/AHP=21/1/1
+[COV] mode=D seed=41 f=0.20 nDeg=43/214 | NT=15176.3 SF=14907.6 AHP=14905.5 kJ | hit NT/SF/AHP=43/14/14
+[COV] mode=D seed=41 f=0.30 nDeg=64/214 | NT=15378.8 SF=14925.7 AHP=14917.9 kJ | hit NT/SF/AHP=64/8/5
+[COV] mode=D seed=41 f=0.50 nDeg=107/214 | NT=15707.9 SF=15022.7 AHP=15003.0 kJ | hit NT/SF/AHP=98/17/8
+   [seed 7/50 = 41 done, elapsed 17.5 s]
+[COV] mode=A seed=43 f=0.00 nDeg=0/214 | NT=14383.8 SF=14382.6 AHP=14380.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=43 f=0.10 nDeg=21/214 | NT=14383.8 SF=14382.6 AHP=14380.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=43 f=0.20 nDeg=43/214 | NT=14383.8 SF=14382.6 AHP=14380.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=43 f=0.30 nDeg=64/214 | NT=14383.8 SF=14382.6 AHP=14380.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=43 f=0.50 nDeg=107/214 | NT=14383.8 SF=14382.6 AHP=14380.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=43 f=0.00 nDeg=0/214 | NT=14383.8 SF=14382.6 AHP=14380.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=43 f=0.10 nDeg=21/214 | NT=14587.2 SF=14408.7 AHP=14401.8 kJ | hit NT/SF/AHP=21/0/0
+[COV] mode=D seed=43 f=0.20 nDeg=43/214 | NT=14796.3 SF=14408.7 AHP=14402.0 kJ | hit NT/SF/AHP=43/0/0
+[COV] mode=D seed=43 f=0.30 nDeg=64/214 | NT=14978.5 SF=14445.1 AHP=14429.8 kJ | hit NT/SF/AHP=62/3/0
+[COV] mode=D seed=43 f=0.50 nDeg=107/214 | NT=15411.3 SF=14467.1 AHP=14443.2 kJ | hit NT/SF/AHP=105/5/1
+   [seed 8/50 = 43 done, elapsed 19.9 s]
+[COV] mode=A seed=47 f=0.00 nDeg=0/214 | NT=14468.7 SF=14469.3 AHP=14454.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=47 f=0.10 nDeg=21/214 | NT=14468.7 SF=14469.3 AHP=14454.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=47 f=0.20 nDeg=43/214 | NT=14468.7 SF=14469.3 AHP=14454.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=47 f=0.30 nDeg=64/214 | NT=14468.7 SF=14469.3 AHP=14454.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=47 f=0.50 nDeg=107/214 | NT=14468.7 SF=14469.3 AHP=14454.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=47 f=0.00 nDeg=0/214 | NT=14468.7 SF=14469.3 AHP=14454.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=47 f=0.10 nDeg=21/214 | NT=14478.1 SF=14469.3 AHP=14458.4 kJ | hit NT/SF/AHP=1/0/0
+[COV] mode=D seed=47 f=0.20 nDeg=43/214 | NT=14566.7 SF=14458.5 AHP=14458.4 kJ | hit NT/SF/AHP=10/0/0
+[COV] mode=D seed=47 f=0.30 nDeg=64/214 | NT=14667.8 SF=14458.5 AHP=14458.4 kJ | hit NT/SF/AHP=20/0/0
+[COV] mode=D seed=47 f=0.50 nDeg=107/214 | NT=14936.2 SF=14459.9 AHP=14459.7 kJ | hit NT/SF/AHP=47/0/0
+   [seed 9/50 = 47 done, elapsed 22.4 s]
+[COV] mode=A seed=53 f=0.00 nDeg=0/214 | NT=14649.6 SF=14651.9 AHP=14649.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=53 f=0.10 nDeg=21/214 | NT=14649.6 SF=14651.9 AHP=14649.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=53 f=0.20 nDeg=43/214 | NT=14649.6 SF=14651.9 AHP=14649.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=53 f=0.30 nDeg=64/214 | NT=14649.6 SF=14651.9 AHP=14649.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=53 f=0.50 nDeg=107/214 | NT=14649.6 SF=14651.9 AHP=14649.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=53 f=0.00 nDeg=0/214 | NT=14649.6 SF=14651.9 AHP=14649.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=53 f=0.10 nDeg=21/214 | NT=14859.4 SF=14692.5 AHP=14689.9 kJ | hit NT/SF/AHP=21/0/0
+[COV] mode=D seed=53 f=0.20 nDeg=43/214 | NT=15076.0 SF=14714.6 AHP=14713.5 kJ | hit NT/SF/AHP=43/0/0
+[COV] mode=D seed=53 f=0.30 nDeg=64/214 | NT=15283.8 SF=14714.6 AHP=14713.5 kJ | hit NT/SF/AHP=64/0/0
+[COV] mode=D seed=53 f=0.50 nDeg=107/214 | NT=15702.4 SF=14713.5 AHP=14713.5 kJ | hit NT/SF/AHP=107/0/0
+   [seed 10/50 = 53 done, elapsed 25.0 s]
+[COV] mode=A seed=59 f=0.00 nDeg=0/214 | NT=14486.3 SF=14483.1 AHP=14483.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=59 f=0.10 nDeg=21/214 | NT=14486.3 SF=14483.1 AHP=14483.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=59 f=0.20 nDeg=43/214 | NT=14486.3 SF=14483.1 AHP=14483.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=59 f=0.30 nDeg=64/214 | NT=14486.3 SF=14483.1 AHP=14483.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=59 f=0.50 nDeg=107/214 | NT=14486.3 SF=14483.1 AHP=14483.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=59 f=0.00 nDeg=0/214 | NT=14486.3 SF=14483.1 AHP=14483.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=59 f=0.10 nDeg=21/214 | NT=14686.7 SF=14578.8 AHP=14569.2 kJ | hit NT/SF/AHP=21/5/3
+[COV] mode=D seed=59 f=0.20 nDeg=43/214 | NT=14902.9 SF=14713.2 AHP=14636.7 kJ | hit NT/SF/AHP=43/18/0
+[COV] mode=D seed=59 f=0.30 nDeg=64/214 | NT=15109.5 SF=14658.8 AHP=14658.5 kJ | hit NT/SF/AHP=64/0/0
+[COV] mode=D seed=59 f=0.50 nDeg=107/214 | NT=15390.7 SF=14658.8 AHP=14658.5 kJ | hit NT/SF/AHP=93/0/0
+   [seed 11/50 = 59 done, elapsed 27.4 s]
+[COV] mode=A seed=61 f=0.00 nDeg=0/214 | NT=14739.1 SF=14738.8 AHP=14738.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=61 f=0.10 nDeg=21/214 | NT=14739.1 SF=14738.8 AHP=14738.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=61 f=0.20 nDeg=43/214 | NT=14739.1 SF=14738.8 AHP=14738.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=61 f=0.30 nDeg=64/214 | NT=14739.1 SF=14738.8 AHP=14738.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=61 f=0.50 nDeg=107/214 | NT=14739.1 SF=14738.8 AHP=14738.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=61 f=0.00 nDeg=0/214 | NT=14739.1 SF=14738.8 AHP=14738.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=61 f=0.10 nDeg=21/214 | NT=14937.5 SF=14800.9 AHP=14778.4 kJ | hit NT/SF/AHP=21/6/1
+[COV] mode=D seed=61 f=0.20 nDeg=43/214 | NT=15154.6 SF=14821.1 AHP=14820.2 kJ | hit NT/SF/AHP=43/1/1
+[COV] mode=D seed=61 f=0.30 nDeg=64/214 | NT=15360.7 SF=14835.2 AHP=14834.5 kJ | hit NT/SF/AHP=64/1/1
+[COV] mode=D seed=61 f=0.50 nDeg=107/214 | NT=15784.0 SF=14836.4 AHP=14835.8 kJ | hit NT/SF/AHP=107/1/1
+   [seed 12/50 = 61 done, elapsed 29.9 s]
+[COV] mode=A seed=67 f=0.00 nDeg=0/214 | NT=14692.6 SF=14689.2 AHP=14687.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=67 f=0.10 nDeg=21/214 | NT=14692.6 SF=14689.2 AHP=14687.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=67 f=0.20 nDeg=43/214 | NT=14692.6 SF=14689.2 AHP=14687.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=67 f=0.30 nDeg=64/214 | NT=14692.6 SF=14689.2 AHP=14687.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=67 f=0.50 nDeg=107/214 | NT=14692.6 SF=14689.2 AHP=14687.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=67 f=0.00 nDeg=0/214 | NT=14692.6 SF=14689.2 AHP=14687.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=67 f=0.10 nDeg=21/214 | NT=14879.9 SF=14725.1 AHP=14725.1 kJ | hit NT/SF/AHP=19/0/0
+[COV] mode=D seed=67 f=0.20 nDeg=43/214 | NT=15092.5 SF=14725.1 AHP=14725.1 kJ | hit NT/SF/AHP=41/0/0
+[COV] mode=D seed=67 f=0.30 nDeg=64/214 | NT=15304.0 SF=14725.1 AHP=14725.1 kJ | hit NT/SF/AHP=62/0/0
+[COV] mode=D seed=67 f=0.50 nDeg=107/214 | NT=15725.7 SF=14745.4 AHP=14745.3 kJ | hit NT/SF/AHP=105/0/0
+   [seed 13/50 = 67 done, elapsed 32.5 s]
+[COV] mode=A seed=71 f=0.00 nDeg=0/214 | NT=14603.3 SF=14603.9 AHP=14601.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=71 f=0.10 nDeg=21/214 | NT=14603.3 SF=14603.9 AHP=14601.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=71 f=0.20 nDeg=43/214 | NT=14603.3 SF=14603.9 AHP=14601.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=71 f=0.30 nDeg=64/214 | NT=14603.3 SF=14603.9 AHP=14601.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=71 f=0.50 nDeg=107/214 | NT=14603.3 SF=14603.9 AHP=14601.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=71 f=0.00 nDeg=0/214 | NT=14603.3 SF=14603.9 AHP=14601.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=71 f=0.10 nDeg=21/214 | NT=14612.4 SF=14613.0 AHP=14612.3 kJ | hit NT/SF/AHP=1/1/1
+[COV] mode=D seed=71 f=0.20 nDeg=43/214 | NT=14712.7 SF=14704.1 AHP=14669.8 kJ | hit NT/SF/AHP=12/11/1
+[COV] mode=D seed=71 f=0.30 nDeg=64/214 | NT=14877.2 SF=14737.8 AHP=14737.0 kJ | hit NT/SF/AHP=29/8/8
+[COV] mode=D seed=71 f=0.50 nDeg=107/214 | NT=15288.0 SF=14786.4 AHP=14775.4 kJ | hit NT/SF/AHP=71/3/0
+   [seed 14/50 = 71 done, elapsed 34.8 s]
+[COV] mode=A seed=73 f=0.00 nDeg=0/214 | NT=14719.6 SF=14719.5 AHP=14719.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=73 f=0.10 nDeg=21/214 | NT=14719.6 SF=14719.5 AHP=14719.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=73 f=0.20 nDeg=43/214 | NT=14719.6 SF=14719.5 AHP=14719.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=73 f=0.30 nDeg=64/214 | NT=14719.6 SF=14719.5 AHP=14719.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=73 f=0.50 nDeg=107/214 | NT=14719.6 SF=14719.5 AHP=14719.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=73 f=0.00 nDeg=0/214 | NT=14719.6 SF=14719.5 AHP=14719.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=73 f=0.10 nDeg=21/214 | NT=14929.6 SF=14730.5 AHP=14730.1 kJ | hit NT/SF/AHP=21/0/0
+[COV] mode=D seed=73 f=0.20 nDeg=43/214 | NT=15147.8 SF=14770.5 AHP=14770.3 kJ | hit NT/SF/AHP=43/0/0
+[COV] mode=D seed=73 f=0.30 nDeg=64/214 | NT=15354.1 SF=14770.5 AHP=14770.3 kJ | hit NT/SF/AHP=64/0/0
+[COV] mode=D seed=73 f=0.50 nDeg=107/214 | NT=15767.6 SF=14792.8 AHP=14792.7 kJ | hit NT/SF/AHP=107/0/0
+   [seed 15/50 = 73 done, elapsed 37.2 s]
+[COV] mode=A seed=79 f=0.00 nDeg=0/214 | NT=14367.6 SF=14367.0 AHP=14366.5 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=79 f=0.10 nDeg=21/214 | NT=14367.6 SF=14367.0 AHP=14366.5 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=79 f=0.20 nDeg=43/214 | NT=14367.6 SF=14367.0 AHP=14366.5 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=79 f=0.30 nDeg=64/214 | NT=14367.6 SF=14367.0 AHP=14366.5 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=79 f=0.50 nDeg=107/214 | NT=14367.6 SF=14367.0 AHP=14366.5 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=79 f=0.00 nDeg=0/214 | NT=14367.6 SF=14367.0 AHP=14366.5 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=79 f=0.10 nDeg=21/214 | NT=14548.4 SF=14407.6 AHP=14406.4 kJ | hit NT/SF/AHP=19/0/0
+[COV] mode=D seed=79 f=0.20 nDeg=43/214 | NT=14747.6 SF=14407.6 AHP=14406.4 kJ | hit NT/SF/AHP=40/0/0
+[COV] mode=D seed=79 f=0.30 nDeg=64/214 | NT=14949.5 SF=14407.6 AHP=14406.4 kJ | hit NT/SF/AHP=61/0/0
+[COV] mode=D seed=79 f=0.50 nDeg=107/214 | NT=15355.2 SF=14407.6 AHP=14406.4 kJ | hit NT/SF/AHP=103/0/0
+   [seed 16/50 = 79 done, elapsed 39.7 s]
+[COV] mode=A seed=83 f=0.00 nDeg=0/214 | NT=14521.3 SF=14519.8 AHP=14519.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=83 f=0.10 nDeg=21/214 | NT=14521.3 SF=14519.8 AHP=14519.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=83 f=0.20 nDeg=43/214 | NT=14521.3 SF=14519.8 AHP=14519.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=83 f=0.30 nDeg=64/214 | NT=14521.3 SF=14519.8 AHP=14519.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=83 f=0.50 nDeg=107/214 | NT=14521.3 SF=14519.8 AHP=14519.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=83 f=0.00 nDeg=0/214 | NT=14521.3 SF=14519.8 AHP=14519.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=83 f=0.10 nDeg=21/214 | NT=14690.9 SF=14557.1 AHP=14557.1 kJ | hit NT/SF/AHP=17/0/0
+[COV] mode=D seed=83 f=0.20 nDeg=43/214 | NT=14912.3 SF=14557.1 AHP=14557.1 kJ | hit NT/SF/AHP=39/0/0
+[COV] mode=D seed=83 f=0.30 nDeg=64/214 | NT=15118.3 SF=14557.1 AHP=14557.1 kJ | hit NT/SF/AHP=60/0/0
+[COV] mode=D seed=83 f=0.50 nDeg=107/214 | NT=15551.1 SF=14689.3 AHP=14659.1 kJ | hit NT/SF/AHP=103/13/6
+   [seed 17/50 = 83 done, elapsed 42.1 s]
+[COV] mode=A seed=89 f=0.00 nDeg=0/214 | NT=14354.2 SF=14352.8 AHP=14339.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=89 f=0.10 nDeg=21/214 | NT=14354.2 SF=14352.8 AHP=14339.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=89 f=0.20 nDeg=43/214 | NT=14354.2 SF=14352.8 AHP=14339.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=89 f=0.30 nDeg=64/214 | NT=14354.2 SF=14352.8 AHP=14339.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=89 f=0.50 nDeg=107/214 | NT=14354.2 SF=14352.8 AHP=14339.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=89 f=0.00 nDeg=0/214 | NT=14354.2 SF=14352.8 AHP=14339.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=89 f=0.10 nDeg=21/214 | NT=14354.2 SF=14352.8 AHP=14352.5 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=89 f=0.20 nDeg=43/214 | NT=14354.2 SF=14352.8 AHP=14352.5 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=89 f=0.30 nDeg=64/214 | NT=14354.2 SF=14352.8 AHP=14352.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=89 f=0.50 nDeg=107/214 | NT=14354.2 SF=14352.8 AHP=14352.8 kJ | hit NT/SF/AHP=0/0/0
+   [seed 18/50 = 89 done, elapsed 44.5 s]
+[COV] mode=A seed=97 f=0.00 nDeg=0/214 | NT=14010.7 SF=14000.8 AHP=14000.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=97 f=0.10 nDeg=21/214 | NT=14010.7 SF=14000.8 AHP=14000.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=97 f=0.20 nDeg=43/214 | NT=14010.7 SF=14000.8 AHP=14000.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=97 f=0.30 nDeg=64/214 | NT=14010.7 SF=14000.8 AHP=14000.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=97 f=0.50 nDeg=107/214 | NT=14010.7 SF=14000.8 AHP=14000.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=97 f=0.00 nDeg=0/214 | NT=14010.7 SF=14000.8 AHP=14000.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=97 f=0.10 nDeg=21/214 | NT=14064.3 SF=14015.4 AHP=14009.1 kJ | hit NT/SF/AHP=6/0/0
+[COV] mode=D seed=97 f=0.20 nDeg=43/214 | NT=14191.5 SF=14090.0 AHP=14071.4 kJ | hit NT/SF/AHP=19/8/0
+[COV] mode=D seed=97 f=0.30 nDeg=64/214 | NT=14393.8 SF=14071.7 AHP=14071.4 kJ | hit NT/SF/AHP=40/0/0
+[COV] mode=D seed=97 f=0.50 nDeg=107/214 | NT=14813.0 SF=14071.7 AHP=14071.4 kJ | hit NT/SF/AHP=83/0/0
+   [seed 19/50 = 97 done, elapsed 47.0 s]
+[COV] mode=A seed=101 f=0.00 nDeg=0/214 | NT=14831.6 SF=14831.6 AHP=14831.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=101 f=0.10 nDeg=21/214 | NT=14831.6 SF=14831.6 AHP=14831.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=101 f=0.20 nDeg=43/214 | NT=14831.6 SF=14831.6 AHP=14831.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=101 f=0.30 nDeg=64/214 | NT=14831.6 SF=14831.6 AHP=14831.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=101 f=0.50 nDeg=107/214 | NT=14831.6 SF=14831.6 AHP=14831.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=101 f=0.00 nDeg=0/214 | NT=14831.6 SF=14831.6 AHP=14831.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=101 f=0.10 nDeg=21/214 | NT=15039.0 SF=14867.4 AHP=14861.8 kJ | hit NT/SF/AHP=21/2/2
+[COV] mode=D seed=101 f=0.20 nDeg=43/214 | NT=15248.3 SF=14875.1 AHP=14869.5 kJ | hit NT/SF/AHP=43/0/0
+[COV] mode=D seed=101 f=0.30 nDeg=64/214 | NT=15448.6 SF=14884.4 AHP=14878.8 kJ | hit NT/SF/AHP=64/0/0
+[COV] mode=D seed=101 f=0.50 nDeg=107/214 | NT=15868.3 SF=14930.0 AHP=14917.0 kJ | hit NT/SF/AHP=106/4/0
+   [seed 20/50 = 101 done, elapsed 49.4 s]
+[COV] mode=A seed=103 f=0.00 nDeg=0/214 | NT=14787.9 SF=14778.9 AHP=14772.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=103 f=0.10 nDeg=21/214 | NT=14787.9 SF=14778.9 AHP=14772.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=103 f=0.20 nDeg=43/214 | NT=14787.9 SF=14778.9 AHP=14772.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=103 f=0.30 nDeg=64/214 | NT=14787.9 SF=14778.9 AHP=14772.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=103 f=0.50 nDeg=107/214 | NT=14787.9 SF=14778.9 AHP=14772.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=103 f=0.00 nDeg=0/214 | NT=14787.9 SF=14778.9 AHP=14772.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=103 f=0.10 nDeg=21/214 | NT=14787.9 SF=14787.7 AHP=14781.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=103 f=0.20 nDeg=43/214 | NT=14833.0 SF=14791.6 AHP=14785.1 kJ | hit NT/SF/AHP=5/0/0
+[COV] mode=D seed=103 f=0.30 nDeg=64/214 | NT=14945.3 SF=14874.2 AHP=14867.8 kJ | hit NT/SF/AHP=16/8/8
+[COV] mode=D seed=103 f=0.50 nDeg=107/214 | NT=15281.3 SF=15021.4 AHP=14951.1 kJ | hit NT/SF/AHP=50/22/0
+   [seed 21/50 = 103 done, elapsed 51.9 s]
+[COV] mode=A seed=107 f=0.00 nDeg=0/214 | NT=14605.9 SF=14606.0 AHP=14605.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=107 f=0.10 nDeg=21/214 | NT=14605.9 SF=14606.0 AHP=14605.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=107 f=0.20 nDeg=43/214 | NT=14605.9 SF=14606.0 AHP=14605.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=107 f=0.30 nDeg=64/214 | NT=14605.9 SF=14606.0 AHP=14605.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=107 f=0.50 nDeg=107/214 | NT=14605.9 SF=14606.0 AHP=14605.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=107 f=0.00 nDeg=0/214 | NT=14605.9 SF=14606.0 AHP=14605.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=107 f=0.10 nDeg=21/214 | NT=14804.6 SF=14619.2 AHP=14619.1 kJ | hit NT/SF/AHP=21/0/0
+[COV] mode=D seed=107 f=0.20 nDeg=43/214 | NT=15020.7 SF=14668.8 AHP=14654.4 kJ | hit NT/SF/AHP=43/3/0
+[COV] mode=D seed=107 f=0.30 nDeg=64/214 | NT=15224.4 SF=14719.4 AHP=14688.9 kJ | hit NT/SF/AHP=64/5/0
+[COV] mode=D seed=107 f=0.50 nDeg=107/214 | NT=15619.2 SF=14719.4 AHP=14695.0 kJ | hit NT/SF/AHP=106/5/0
+   [seed 22/50 = 107 done, elapsed 54.4 s]
+[COV] mode=A seed=109 f=0.00 nDeg=0/214 | NT=14157.3 SF=14158.1 AHP=14156.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=109 f=0.10 nDeg=21/214 | NT=14157.3 SF=14158.1 AHP=14156.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=109 f=0.20 nDeg=43/214 | NT=14157.3 SF=14158.1 AHP=14156.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=109 f=0.30 nDeg=64/214 | NT=14157.3 SF=14158.1 AHP=14156.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=109 f=0.50 nDeg=107/214 | NT=14157.3 SF=14158.1 AHP=14156.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=109 f=0.00 nDeg=0/214 | NT=14157.3 SF=14158.1 AHP=14156.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=109 f=0.10 nDeg=21/214 | NT=14357.5 SF=14173.9 AHP=14173.9 kJ | hit NT/SF/AHP=20/0/0
+[COV] mode=D seed=109 f=0.20 nDeg=43/214 | NT=14556.5 SF=14244.0 AHP=14187.8 kJ | hit NT/SF/AHP=40/7/0
+[COV] mode=D seed=109 f=0.30 nDeg=64/214 | NT=14751.6 SF=14191.3 AHP=14187.8 kJ | hit NT/SF/AHP=60/0/0
+[COV] mode=D seed=109 f=0.50 nDeg=107/214 | NT=15162.3 SF=14191.3 AHP=14187.8 kJ | hit NT/SF/AHP=103/0/0
+   [seed 23/50 = 109 done, elapsed 56.8 s]
+[COV] mode=A seed=113 f=0.00 nDeg=0/214 | NT=15394.1 SF=15394.0 AHP=15393.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=113 f=0.10 nDeg=21/214 | NT=15394.1 SF=15394.0 AHP=15393.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=113 f=0.20 nDeg=43/214 | NT=15394.1 SF=15394.0 AHP=15393.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=113 f=0.30 nDeg=64/214 | NT=15394.1 SF=15394.0 AHP=15393.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=113 f=0.50 nDeg=107/214 | NT=15394.1 SF=15394.0 AHP=15393.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=113 f=0.00 nDeg=0/214 | NT=15394.1 SF=15394.0 AHP=15393.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=113 f=0.10 nDeg=21/214 | NT=15594.3 SF=15408.8 AHP=15405.8 kJ | hit NT/SF/AHP=21/0/0
+[COV] mode=D seed=113 f=0.20 nDeg=43/214 | NT=15791.0 SF=15443.9 AHP=15426.6 kJ | hit NT/SF/AHP=42/0/0
+[COV] mode=D seed=113 f=0.30 nDeg=64/214 | NT=15991.0 SF=15467.6 AHP=15446.0 kJ | hit NT/SF/AHP=63/1/0
+[COV] mode=D seed=113 f=0.50 nDeg=107/214 | NT=16393.4 SF=15505.6 AHP=15490.6 kJ | hit NT/SF/AHP=104/3/0
+   [seed 24/50 = 113 done, elapsed 59.2 s]
+[COV] mode=A seed=127 f=0.00 nDeg=0/214 | NT=14526.8 SF=14520.6 AHP=14520.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=127 f=0.10 nDeg=21/214 | NT=14526.8 SF=14520.6 AHP=14520.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=127 f=0.20 nDeg=43/214 | NT=14526.8 SF=14520.6 AHP=14520.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=127 f=0.30 nDeg=64/214 | NT=14526.8 SF=14520.6 AHP=14520.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=127 f=0.50 nDeg=107/214 | NT=14526.8 SF=14520.6 AHP=14520.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=127 f=0.00 nDeg=0/214 | NT=14526.8 SF=14520.6 AHP=14520.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=127 f=0.10 nDeg=21/214 | NT=14526.8 SF=14525.7 AHP=14525.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=127 f=0.20 nDeg=43/214 | NT=14526.8 SF=14525.7 AHP=14525.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=127 f=0.30 nDeg=64/214 | NT=14526.8 SF=14525.7 AHP=14525.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=127 f=0.50 nDeg=107/214 | NT=14784.9 SF=14607.6 AHP=14589.8 kJ | hit NT/SF/AHP=27/3/2
+   [seed 25/50 = 127 done, elapsed 61.7 s]
+[COV] mode=A seed=131 f=0.00 nDeg=0/214 | NT=14481.7 SF=14481.7 AHP=14481.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=131 f=0.10 nDeg=21/214 | NT=14481.7 SF=14481.7 AHP=14481.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=131 f=0.20 nDeg=43/214 | NT=14481.7 SF=14481.7 AHP=14481.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=131 f=0.30 nDeg=64/214 | NT=14481.7 SF=14481.7 AHP=14481.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=131 f=0.50 nDeg=107/214 | NT=14481.7 SF=14481.7 AHP=14481.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=131 f=0.00 nDeg=0/214 | NT=14481.7 SF=14481.7 AHP=14481.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=131 f=0.10 nDeg=21/214 | NT=14680.6 SF=14560.8 AHP=14552.6 kJ | hit NT/SF/AHP=20/3/1
+[COV] mode=D seed=131 f=0.20 nDeg=43/214 | NT=14898.6 SF=14649.5 AHP=14640.3 kJ | hit NT/SF/AHP=42/11/8
+[COV] mode=D seed=131 f=0.30 nDeg=64/214 | NT=15102.7 SF=14764.0 AHP=14700.6 kJ | hit NT/SF/AHP=63/22/2
+[COV] mode=D seed=131 f=0.50 nDeg=107/214 | NT=15528.8 SF=14701.0 AHP=14701.0 kJ | hit NT/SF/AHP=106/0/0
+   [seed 26/50 = 131 done, elapsed 64.2 s]
+[COV] mode=A seed=137 f=0.00 nDeg=0/214 | NT=14358.4 SF=14358.1 AHP=14357.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=137 f=0.10 nDeg=21/214 | NT=14358.4 SF=14358.1 AHP=14357.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=137 f=0.20 nDeg=43/214 | NT=14358.4 SF=14358.1 AHP=14357.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=137 f=0.30 nDeg=64/214 | NT=14358.4 SF=14358.1 AHP=14357.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=137 f=0.50 nDeg=107/214 | NT=14358.4 SF=14358.1 AHP=14357.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=137 f=0.00 nDeg=0/214 | NT=14358.4 SF=14358.1 AHP=14357.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=137 f=0.10 nDeg=21/214 | NT=14554.1 SF=14492.6 AHP=14433.6 kJ | hit NT/SF/AHP=21/13/0
+[COV] mode=D seed=137 f=0.20 nDeg=43/214 | NT=14772.2 SF=14434.0 AHP=14433.6 kJ | hit NT/SF/AHP=43/0/0
+[COV] mode=D seed=137 f=0.30 nDeg=64/214 | NT=14983.2 SF=14493.1 AHP=14469.7 kJ | hit NT/SF/AHP=64/6/0
+[COV] mode=D seed=137 f=0.50 nDeg=107/214 | NT=15373.1 SF=14517.2 AHP=14511.1 kJ | hit NT/SF/AHP=106/0/0
+   [seed 27/50 = 137 done, elapsed 66.5 s]
+[COV] mode=A seed=139 f=0.00 nDeg=0/214 | NT=14472.4 SF=14471.8 AHP=14471.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=139 f=0.10 nDeg=21/214 | NT=14472.4 SF=14471.8 AHP=14471.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=139 f=0.20 nDeg=43/214 | NT=14472.4 SF=14471.8 AHP=14471.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=139 f=0.30 nDeg=64/214 | NT=14472.4 SF=14471.8 AHP=14471.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=139 f=0.50 nDeg=107/214 | NT=14472.4 SF=14471.8 AHP=14471.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=139 f=0.00 nDeg=0/214 | NT=14472.4 SF=14471.8 AHP=14471.8 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=139 f=0.10 nDeg=21/214 | NT=14673.3 SF=14614.4 AHP=14589.0 kJ | hit NT/SF/AHP=21/14/1
+[COV] mode=D seed=139 f=0.20 nDeg=43/214 | NT=14862.7 SF=14665.5 AHP=14644.0 kJ | hit NT/SF/AHP=41/13/3
+[COV] mode=D seed=139 f=0.30 nDeg=64/214 | NT=15055.7 SF=14805.4 AHP=14751.6 kJ | hit NT/SF/AHP=61/26/4
+[COV] mode=D seed=139 f=0.50 nDeg=107/214 | NT=15470.7 SF=14765.5 AHP=14765.1 kJ | hit NT/SF/AHP=104/0/0
+   [seed 28/50 = 139 done, elapsed 68.9 s]
+[COV] mode=A seed=149 f=0.00 nDeg=0/214 | NT=14350.0 SF=14349.8 AHP=14349.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=149 f=0.10 nDeg=21/214 | NT=14350.0 SF=14349.8 AHP=14349.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=149 f=0.20 nDeg=43/214 | NT=14350.0 SF=14349.8 AHP=14349.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=149 f=0.30 nDeg=64/214 | NT=14350.0 SF=14349.8 AHP=14349.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=149 f=0.50 nDeg=107/214 | NT=14350.0 SF=14349.8 AHP=14349.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=149 f=0.00 nDeg=0/214 | NT=14350.0 SF=14349.8 AHP=14349.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=149 f=0.10 nDeg=21/214 | NT=14546.7 SF=14363.9 AHP=14363.6 kJ | hit NT/SF/AHP=21/0/0
+[COV] mode=D seed=149 f=0.20 nDeg=43/214 | NT=14746.4 SF=14363.9 AHP=14363.6 kJ | hit NT/SF/AHP=41/0/0
+[COV] mode=D seed=149 f=0.30 nDeg=64/214 | NT=14952.9 SF=14363.9 AHP=14363.6 kJ | hit NT/SF/AHP=62/0/0
+[COV] mode=D seed=149 f=0.50 nDeg=107/214 | NT=15362.4 SF=14363.9 AHP=14363.6 kJ | hit NT/SF/AHP=104/0/0
+   [seed 29/50 = 149 done, elapsed 71.4 s]
+[COV] mode=A seed=151 f=0.00 nDeg=0/214 | NT=14529.9 SF=14529.9 AHP=14529.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=151 f=0.10 nDeg=21/214 | NT=14529.9 SF=14529.9 AHP=14529.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=151 f=0.20 nDeg=43/214 | NT=14529.9 SF=14529.9 AHP=14529.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=151 f=0.30 nDeg=64/214 | NT=14529.9 SF=14529.9 AHP=14529.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=151 f=0.50 nDeg=107/214 | NT=14529.9 SF=14529.9 AHP=14529.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=151 f=0.00 nDeg=0/214 | NT=14529.9 SF=14529.9 AHP=14529.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=151 f=0.10 nDeg=21/214 | NT=14707.4 SF=14597.5 AHP=14560.0 kJ | hit NT/SF/AHP=19/7/0
+[COV] mode=D seed=151 f=0.20 nDeg=43/214 | NT=14921.8 SF=14613.3 AHP=14606.4 kJ | hit NT/SF/AHP=41/0/0
+[COV] mode=D seed=151 f=0.30 nDeg=64/214 | NT=15123.5 SF=14613.3 AHP=14606.4 kJ | hit NT/SF/AHP=62/0/0
+[COV] mode=D seed=151 f=0.50 nDeg=107/214 | NT=15535.5 SF=14629.9 AHP=14615.7 kJ | hit NT/SF/AHP=105/1/0
+   [seed 30/50 = 151 done, elapsed 73.8 s]
+[COV] mode=A seed=157 f=0.00 nDeg=0/214 | NT=14245.1 SF=14245.8 AHP=14244.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=157 f=0.10 nDeg=21/214 | NT=14245.1 SF=14245.8 AHP=14244.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=157 f=0.20 nDeg=43/214 | NT=14245.1 SF=14245.8 AHP=14244.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=157 f=0.30 nDeg=64/214 | NT=14245.1 SF=14245.8 AHP=14244.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=157 f=0.50 nDeg=107/214 | NT=14245.1 SF=14245.8 AHP=14244.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=157 f=0.00 nDeg=0/214 | NT=14245.1 SF=14245.8 AHP=14244.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=157 f=0.10 nDeg=21/214 | NT=14435.3 SF=14280.7 AHP=14279.4 kJ | hit NT/SF/AHP=20/0/0
+[COV] mode=D seed=157 f=0.20 nDeg=43/214 | NT=14642.5 SF=14351.7 AHP=14329.4 kJ | hit NT/SF/AHP=42/7/1
+[COV] mode=D seed=157 f=0.30 nDeg=64/214 | NT=14840.5 SF=14330.8 AHP=14329.4 kJ | hit NT/SF/AHP=63/1/1
+[COV] mode=D seed=157 f=0.50 nDeg=107/214 | NT=15244.7 SF=14346.0 AHP=14344.7 kJ | hit NT/SF/AHP=105/1/1
+   [seed 31/50 = 157 done, elapsed 76.3 s]
+[COV] mode=A seed=163 f=0.00 nDeg=0/214 | NT=14611.6 SF=14611.1 AHP=14611.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=163 f=0.10 nDeg=21/214 | NT=14611.6 SF=14611.1 AHP=14611.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=163 f=0.20 nDeg=43/214 | NT=14611.6 SF=14611.1 AHP=14611.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=163 f=0.30 nDeg=64/214 | NT=14611.6 SF=14611.1 AHP=14611.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=163 f=0.50 nDeg=107/214 | NT=14611.6 SF=14611.1 AHP=14611.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=163 f=0.00 nDeg=0/214 | NT=14611.6 SF=14611.1 AHP=14611.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=163 f=0.10 nDeg=21/214 | NT=14820.7 SF=14653.1 AHP=14650.7 kJ | hit NT/SF/AHP=21/0/0
+[COV] mode=D seed=163 f=0.20 nDeg=43/214 | NT=15034.1 SF=14653.1 AHP=14650.7 kJ | hit NT/SF/AHP=43/0/0
+[COV] mode=D seed=163 f=0.30 nDeg=64/214 | NT=15238.0 SF=14746.4 AHP=14686.9 kJ | hit NT/SF/AHP=63/9/0
+[COV] mode=D seed=163 f=0.50 nDeg=107/214 | NT=15617.7 SF=14687.4 AHP=14686.9 kJ | hit NT/SF/AHP=103/0/0
+   [seed 32/50 = 163 done, elapsed 78.7 s]
+[COV] mode=A seed=167 f=0.00 nDeg=0/214 | NT=14479.4 SF=14480.3 AHP=14478.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=167 f=0.10 nDeg=21/214 | NT=14479.4 SF=14480.3 AHP=14478.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=167 f=0.20 nDeg=43/214 | NT=14479.4 SF=14480.3 AHP=14478.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=167 f=0.30 nDeg=64/214 | NT=14479.4 SF=14480.3 AHP=14478.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=167 f=0.50 nDeg=107/214 | NT=14479.4 SF=14480.3 AHP=14478.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=167 f=0.00 nDeg=0/214 | NT=14479.4 SF=14480.3 AHP=14478.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=167 f=0.10 nDeg=21/214 | NT=14685.6 SF=14498.5 AHP=14494.9 kJ | hit NT/SF/AHP=21/0/0
+[COV] mode=D seed=167 f=0.20 nDeg=43/214 | NT=14886.0 SF=14565.0 AHP=14544.6 kJ | hit NT/SF/AHP=42/7/0
+[COV] mode=D seed=167 f=0.30 nDeg=64/214 | NT=15048.8 SF=14577.0 AHP=14569.1 kJ | hit NT/SF/AHP=59/0/0
+[COV] mode=D seed=167 f=0.50 nDeg=107/214 | NT=15464.1 SF=14577.0 AHP=14569.1 kJ | hit NT/SF/AHP=101/0/0
+   [seed 33/50 = 167 done, elapsed 81.2 s]
+[COV] mode=A seed=173 f=0.00 nDeg=0/214 | NT=14380.0 SF=14371.8 AHP=14364.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=173 f=0.10 nDeg=21/214 | NT=14380.0 SF=14371.8 AHP=14364.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=173 f=0.20 nDeg=43/214 | NT=14380.0 SF=14371.8 AHP=14364.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=173 f=0.30 nDeg=64/214 | NT=14380.0 SF=14371.8 AHP=14364.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=173 f=0.50 nDeg=107/214 | NT=14380.0 SF=14371.8 AHP=14364.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=173 f=0.00 nDeg=0/214 | NT=14380.0 SF=14371.8 AHP=14364.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=173 f=0.10 nDeg=21/214 | NT=14389.8 SF=14389.6 AHP=14388.4 kJ | hit NT/SF/AHP=1/1/1
+[COV] mode=D seed=173 f=0.20 nDeg=43/214 | NT=14504.3 SF=14429.9 AHP=14423.0 kJ | hit NT/SF/AHP=12/0/0
+[COV] mode=D seed=173 f=0.30 nDeg=64/214 | NT=14583.5 SF=14429.9 AHP=14423.0 kJ | hit NT/SF/AHP=20/0/0
+[COV] mode=D seed=173 f=0.50 nDeg=107/214 | NT=14583.5 SF=14455.4 AHP=14455.4 kJ | hit NT/SF/AHP=20/3/3
+   [seed 34/50 = 173 done, elapsed 83.7 s]
+[COV] mode=A seed=179 f=0.00 nDeg=0/214 | NT=14488.5 SF=14488.1 AHP=14488.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=179 f=0.10 nDeg=21/214 | NT=14488.5 SF=14488.1 AHP=14488.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=179 f=0.20 nDeg=43/214 | NT=14488.5 SF=14488.1 AHP=14488.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=179 f=0.30 nDeg=64/214 | NT=14488.5 SF=14488.1 AHP=14488.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=179 f=0.50 nDeg=107/214 | NT=14488.5 SF=14488.1 AHP=14488.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=179 f=0.00 nDeg=0/214 | NT=14488.5 SF=14488.1 AHP=14488.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=179 f=0.10 nDeg=21/214 | NT=14685.9 SF=14516.5 AHP=14516.5 kJ | hit NT/SF/AHP=21/0/0
+[COV] mode=D seed=179 f=0.20 nDeg=43/214 | NT=14887.3 SF=14549.4 AHP=14549.2 kJ | hit NT/SF/AHP=42/0/0
+[COV] mode=D seed=179 f=0.30 nDeg=64/214 | NT=15079.0 SF=14549.4 AHP=14549.2 kJ | hit NT/SF/AHP=62/0/0
+[COV] mode=D seed=179 f=0.50 nDeg=107/214 | NT=15496.0 SF=14578.7 AHP=14578.7 kJ | hit NT/SF/AHP=104/1/1
+   [seed 35/50 = 179 done, elapsed 86.2 s]
+[COV] mode=A seed=181 f=0.00 nDeg=0/214 | NT=14522.0 SF=14511.1 AHP=14505.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=181 f=0.10 nDeg=21/214 | NT=14522.0 SF=14511.1 AHP=14505.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=181 f=0.20 nDeg=43/214 | NT=14522.0 SF=14511.1 AHP=14505.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=181 f=0.30 nDeg=64/214 | NT=14522.0 SF=14511.1 AHP=14505.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=181 f=0.50 nDeg=107/214 | NT=14522.0 SF=14511.1 AHP=14505.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=181 f=0.00 nDeg=0/214 | NT=14522.0 SF=14511.1 AHP=14505.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=181 f=0.10 nDeg=21/214 | NT=14710.7 SF=14520.1 AHP=14514.2 kJ | hit NT/SF/AHP=19/0/0
+[COV] mode=D seed=181 f=0.20 nDeg=43/214 | NT=14816.4 SF=14520.1 AHP=14514.2 kJ | hit NT/SF/AHP=30/0/0
+[COV] mode=D seed=181 f=0.30 nDeg=64/214 | NT=14924.5 SF=14520.1 AHP=14514.2 kJ | hit NT/SF/AHP=41/0/0
+[COV] mode=D seed=181 f=0.50 nDeg=107/214 | NT=15167.3 SF=14583.8 AHP=14576.9 kJ | hit NT/SF/AHP=66/5/0
+   [seed 36/50 = 181 done, elapsed 88.7 s]
+[COV] mode=A seed=191 f=0.00 nDeg=0/214 | NT=14126.5 SF=14126.2 AHP=14125.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=191 f=0.10 nDeg=21/214 | NT=14126.5 SF=14126.2 AHP=14125.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=191 f=0.20 nDeg=43/214 | NT=14126.5 SF=14126.2 AHP=14125.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=191 f=0.30 nDeg=64/214 | NT=14126.5 SF=14126.2 AHP=14125.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=191 f=0.50 nDeg=107/214 | NT=14126.5 SF=14126.2 AHP=14125.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=191 f=0.00 nDeg=0/214 | NT=14126.5 SF=14126.2 AHP=14125.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=191 f=0.10 nDeg=21/214 | NT=14336.2 SF=14150.6 AHP=14149.8 kJ | hit NT/SF/AHP=21/0/0
+[COV] mode=D seed=191 f=0.20 nDeg=43/214 | NT=14543.8 SF=14236.8 AHP=14209.4 kJ | hit NT/SF/AHP=42/7/0
+[COV] mode=D seed=191 f=0.30 nDeg=64/214 | NT=14753.2 SF=14248.2 AHP=14247.7 kJ | hit NT/SF/AHP=63/0/0
+[COV] mode=D seed=191 f=0.50 nDeg=107/214 | NT=15143.9 SF=14272.6 AHP=14271.6 kJ | hit NT/SF/AHP=104/0/0
+   [seed 37/50 = 191 done, elapsed 91.1 s]
+[COV] mode=A seed=193 f=0.00 nDeg=0/214 | NT=14663.3 SF=14662.1 AHP=14661.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=193 f=0.10 nDeg=21/214 | NT=14663.3 SF=14662.1 AHP=14661.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=193 f=0.20 nDeg=43/214 | NT=14663.3 SF=14662.1 AHP=14661.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=193 f=0.30 nDeg=64/214 | NT=14663.3 SF=14662.1 AHP=14661.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=193 f=0.50 nDeg=107/214 | NT=14663.3 SF=14662.1 AHP=14661.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=193 f=0.00 nDeg=0/214 | NT=14663.3 SF=14662.1 AHP=14661.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=193 f=0.10 nDeg=21/214 | NT=14862.0 SF=14682.5 AHP=14682.2 kJ | hit NT/SF/AHP=21/0/0
+[COV] mode=D seed=193 f=0.20 nDeg=43/214 | NT=15083.0 SF=14682.5 AHP=14682.2 kJ | hit NT/SF/AHP=43/0/0
+[COV] mode=D seed=193 f=0.30 nDeg=64/214 | NT=15281.8 SF=14682.5 AHP=14682.2 kJ | hit NT/SF/AHP=63/0/0
+[COV] mode=D seed=193 f=0.50 nDeg=107/214 | NT=15558.1 SF=14682.5 AHP=14682.2 kJ | hit NT/SF/AHP=91/0/0
+   [seed 38/50 = 193 done, elapsed 93.6 s]
+[COV] mode=A seed=197 f=0.00 nDeg=0/214 | NT=14557.0 SF=14549.4 AHP=14549.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=197 f=0.10 nDeg=21/214 | NT=14557.0 SF=14549.4 AHP=14549.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=197 f=0.20 nDeg=43/214 | NT=14557.0 SF=14549.4 AHP=14549.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=197 f=0.30 nDeg=64/214 | NT=14557.0 SF=14549.4 AHP=14549.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=197 f=0.50 nDeg=107/214 | NT=14557.0 SF=14549.4 AHP=14549.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=197 f=0.00 nDeg=0/214 | NT=14557.0 SF=14549.4 AHP=14549.1 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=197 f=0.10 nDeg=21/214 | NT=14763.6 SF=14573.8 AHP=14573.5 kJ | hit NT/SF/AHP=21/0/0
+[COV] mode=D seed=197 f=0.20 nDeg=43/214 | NT=14948.4 SF=14573.8 AHP=14573.5 kJ | hit NT/SF/AHP=40/0/0
+[COV] mode=D seed=197 f=0.30 nDeg=64/214 | NT=15157.7 SF=14612.5 AHP=14596.6 kJ | hit NT/SF/AHP=61/3/0
+[COV] mode=D seed=197 f=0.50 nDeg=107/214 | NT=15572.5 SF=14597.1 AHP=14596.6 kJ | hit NT/SF/AHP=103/0/0
+   [seed 39/50 = 197 done, elapsed 95.8 s]
+[COV] mode=A seed=199 f=0.00 nDeg=0/214 | NT=14471.8 SF=14471.6 AHP=14471.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=199 f=0.10 nDeg=21/214 | NT=14471.8 SF=14471.6 AHP=14471.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=199 f=0.20 nDeg=43/214 | NT=14471.8 SF=14471.6 AHP=14471.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=199 f=0.30 nDeg=64/214 | NT=14471.8 SF=14471.6 AHP=14471.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=199 f=0.50 nDeg=107/214 | NT=14471.8 SF=14471.6 AHP=14471.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=199 f=0.00 nDeg=0/214 | NT=14471.8 SF=14471.6 AHP=14471.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=199 f=0.10 nDeg=21/214 | NT=14659.2 SF=14520.8 AHP=14519.8 kJ | hit NT/SF/AHP=20/0/0
+[COV] mode=D seed=199 f=0.20 nDeg=43/214 | NT=14864.3 SF=14520.8 AHP=14519.8 kJ | hit NT/SF/AHP=42/0/0
+[COV] mode=D seed=199 f=0.30 nDeg=64/214 | NT=15062.2 SF=14551.8 AHP=14551.3 kJ | hit NT/SF/AHP=62/0/0
+[COV] mode=D seed=199 f=0.50 nDeg=107/214 | NT=15479.7 SF=14551.8 AHP=14551.3 kJ | hit NT/SF/AHP=105/0/0
+   [seed 40/50 = 199 done, elapsed 98.3 s]
+[COV] mode=A seed=211 f=0.00 nDeg=0/214 | NT=14412.5 SF=14412.9 AHP=14411.5 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=211 f=0.10 nDeg=21/214 | NT=14412.5 SF=14412.9 AHP=14411.5 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=211 f=0.20 nDeg=43/214 | NT=14412.5 SF=14412.9 AHP=14411.5 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=211 f=0.30 nDeg=64/214 | NT=14412.5 SF=14412.9 AHP=14411.5 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=211 f=0.50 nDeg=107/214 | NT=14412.5 SF=14412.9 AHP=14411.5 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=211 f=0.00 nDeg=0/214 | NT=14412.5 SF=14412.9 AHP=14411.5 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=211 f=0.10 nDeg=21/214 | NT=14622.8 SF=14456.3 AHP=14451.2 kJ | hit NT/SF/AHP=21/3/1
+[COV] mode=D seed=211 f=0.20 nDeg=43/214 | NT=14828.8 SF=14451.5 AHP=14451.2 kJ | hit NT/SF/AHP=42/1/1
+[COV] mode=D seed=211 f=0.30 nDeg=64/214 | NT=14980.8 SF=14490.4 AHP=14489.5 kJ | hit NT/SF/AHP=58/4/2
+[COV] mode=D seed=211 f=0.50 nDeg=107/214 | NT=15219.9 SF=14524.6 AHP=14508.7 kJ | hit NT/SF/AHP=83/6/1
+   [seed 41/50 = 211 done, elapsed 100.8 s]
+[COV] mode=A seed=223 f=0.00 nDeg=0/214 | NT=14552.2 SF=14541.9 AHP=14541.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=223 f=0.10 nDeg=21/214 | NT=14552.2 SF=14541.9 AHP=14541.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=223 f=0.20 nDeg=43/214 | NT=14552.2 SF=14541.9 AHP=14541.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=223 f=0.30 nDeg=64/214 | NT=14552.2 SF=14541.9 AHP=14541.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=223 f=0.50 nDeg=107/214 | NT=14552.2 SF=14541.9 AHP=14541.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=223 f=0.00 nDeg=0/214 | NT=14552.2 SF=14541.9 AHP=14541.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=223 f=0.10 nDeg=21/214 | NT=14572.0 SF=14572.0 AHP=14571.5 kJ | hit NT/SF/AHP=2/2/2
+[COV] mode=D seed=223 f=0.20 nDeg=43/214 | NT=14671.9 SF=14651.5 AHP=14616.7 kJ | hit NT/SF/AHP=12/9/0
+[COV] mode=D seed=223 f=0.30 nDeg=64/214 | NT=14833.5 SF=14616.9 AHP=14616.7 kJ | hit NT/SF/AHP=29/0/0
+[COV] mode=D seed=223 f=0.50 nDeg=107/214 | NT=15236.7 SF=14616.9 AHP=14616.7 kJ | hit NT/SF/AHP=71/0/0
+   [seed 42/50 = 223 done, elapsed 103.3 s]
+[COV] mode=A seed=227 f=0.00 nDeg=0/214 | NT=14697.3 SF=14697.2 AHP=14697.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=227 f=0.10 nDeg=21/214 | NT=14697.3 SF=14697.2 AHP=14697.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=227 f=0.20 nDeg=43/214 | NT=14697.3 SF=14697.2 AHP=14697.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=227 f=0.30 nDeg=64/214 | NT=14697.3 SF=14697.2 AHP=14697.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=227 f=0.50 nDeg=107/214 | NT=14697.3 SF=14697.2 AHP=14697.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=227 f=0.00 nDeg=0/214 | NT=14697.3 SF=14697.2 AHP=14697.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=227 f=0.10 nDeg=21/214 | NT=14865.9 SF=14703.2 AHP=14703.0 kJ | hit NT/SF/AHP=17/0/0
+[COV] mode=D seed=227 f=0.20 nDeg=43/214 | NT=15037.6 SF=14703.2 AHP=14703.0 kJ | hit NT/SF/AHP=35/0/0
+[COV] mode=D seed=227 f=0.30 nDeg=64/214 | NT=15241.3 SF=14703.2 AHP=14703.0 kJ | hit NT/SF/AHP=56/0/0
+[COV] mode=D seed=227 f=0.50 nDeg=107/214 | NT=15646.9 SF=14736.7 AHP=14724.0 kJ | hit NT/SF/AHP=99/0/0
+   [seed 43/50 = 227 done, elapsed 105.8 s]
+[COV] mode=A seed=229 f=0.00 nDeg=0/214 | NT=14503.8 SF=14503.0 AHP=14502.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=229 f=0.10 nDeg=21/214 | NT=14503.8 SF=14503.0 AHP=14502.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=229 f=0.20 nDeg=43/214 | NT=14503.8 SF=14503.0 AHP=14502.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=229 f=0.30 nDeg=64/214 | NT=14503.8 SF=14503.0 AHP=14502.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=229 f=0.50 nDeg=107/214 | NT=14503.8 SF=14503.0 AHP=14502.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=229 f=0.00 nDeg=0/214 | NT=14503.8 SF=14503.0 AHP=14502.6 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=229 f=0.10 nDeg=21/214 | NT=14717.1 SF=14574.9 AHP=14574.5 kJ | hit NT/SF/AHP=21/0/0
+[COV] mode=D seed=229 f=0.20 nDeg=43/214 | NT=14910.3 SF=14594.9 AHP=14594.5 kJ | hit NT/SF/AHP=41/1/1
+[COV] mode=D seed=229 f=0.30 nDeg=64/214 | NT=15109.8 SF=14624.2 AHP=14623.8 kJ | hit NT/SF/AHP=62/2/2
+[COV] mode=D seed=229 f=0.50 nDeg=107/214 | NT=15503.4 SF=14846.3 AHP=14755.7 kJ | hit NT/SF/AHP=101/21/3
+   [seed 44/50 = 229 done, elapsed 108.2 s]
+[COV] mode=A seed=233 f=0.00 nDeg=0/214 | NT=14458.6 SF=14458.6 AHP=14456.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=233 f=0.10 nDeg=21/214 | NT=14458.6 SF=14458.6 AHP=14456.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=233 f=0.20 nDeg=43/214 | NT=14458.6 SF=14458.6 AHP=14456.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=233 f=0.30 nDeg=64/214 | NT=14458.6 SF=14458.6 AHP=14456.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=233 f=0.50 nDeg=107/214 | NT=14458.6 SF=14458.6 AHP=14456.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=233 f=0.00 nDeg=0/214 | NT=14458.6 SF=14458.6 AHP=14456.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=233 f=0.10 nDeg=21/214 | NT=14638.1 SF=14513.0 AHP=14505.2 kJ | hit NT/SF/AHP=18/2/0
+[COV] mode=D seed=233 f=0.20 nDeg=43/214 | NT=14744.5 SF=14513.0 AHP=14505.2 kJ | hit NT/SF/AHP=29/2/0
+[COV] mode=D seed=233 f=0.30 nDeg=64/214 | NT=14901.8 SF=14507.1 AHP=14505.2 kJ | hit NT/SF/AHP=45/0/0
+[COV] mode=D seed=233 f=0.50 nDeg=107/214 | NT=15335.6 SF=14563.9 AHP=14560.2 kJ | hit NT/SF/AHP=88/0/0
+   [seed 45/50 = 233 done, elapsed 110.8 s]
+[COV] mode=A seed=239 f=0.00 nDeg=0/214 | NT=14010.1 SF=13999.4 AHP=13999.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=239 f=0.10 nDeg=21/214 | NT=14010.1 SF=13999.4 AHP=13999.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=239 f=0.20 nDeg=43/214 | NT=14010.1 SF=13999.4 AHP=13999.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=239 f=0.30 nDeg=64/214 | NT=14010.1 SF=13999.4 AHP=13999.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=239 f=0.50 nDeg=107/214 | NT=14010.1 SF=13999.4 AHP=13999.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=239 f=0.00 nDeg=0/214 | NT=14010.1 SF=13999.4 AHP=13999.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=239 f=0.10 nDeg=21/214 | NT=14010.1 SF=14009.5 AHP=14009.3 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=239 f=0.20 nDeg=43/214 | NT=14019.7 SF=14019.1 AHP=14018.7 kJ | hit NT/SF/AHP=1/1/0
+[COV] mode=D seed=239 f=0.30 nDeg=64/214 | NT=14117.8 SF=14073.5 AHP=14073.3 kJ | hit NT/SF/AHP=11/5/5
+[COV] mode=D seed=239 f=0.50 nDeg=107/214 | NT=14330.5 SF=14113.7 AHP=14112.6 kJ | hit NT/SF/AHP=33/0/0
+   [seed 46/50 = 239 done, elapsed 113.2 s]
+[COV] mode=A seed=241 f=0.00 nDeg=0/214 | NT=14206.8 SF=14202.3 AHP=14201.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=241 f=0.10 nDeg=21/214 | NT=14206.8 SF=14202.3 AHP=14201.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=241 f=0.20 nDeg=43/214 | NT=14206.8 SF=14202.3 AHP=14201.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=241 f=0.30 nDeg=64/214 | NT=14206.8 SF=14202.3 AHP=14201.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=241 f=0.50 nDeg=107/214 | NT=14206.8 SF=14202.3 AHP=14201.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=241 f=0.00 nDeg=0/214 | NT=14206.8 SF=14202.3 AHP=14201.9 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=241 f=0.10 nDeg=21/214 | NT=14391.7 SF=14291.0 AHP=14271.7 kJ | hit NT/SF/AHP=19/7/1
+[COV] mode=D seed=241 f=0.20 nDeg=43/214 | NT=14608.2 SF=14392.7 AHP=14334.5 kJ | hit NT/SF/AHP=41/17/0
+[COV] mode=D seed=241 f=0.30 nDeg=64/214 | NT=14809.5 SF=14369.9 AHP=14355.5 kJ | hit NT/SF/AHP=62/8/3
+[COV] mode=D seed=241 f=0.50 nDeg=107/214 | NT=15229.6 SF=14364.5 AHP=14360.8 kJ | hit NT/SF/AHP=105/0/0
+   [seed 47/50 = 241 done, elapsed 115.7 s]
+[COV] mode=A seed=251 f=0.00 nDeg=0/214 | NT=14649.3 SF=14648.3 AHP=14648.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=251 f=0.10 nDeg=21/214 | NT=14649.3 SF=14648.3 AHP=14648.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=251 f=0.20 nDeg=43/214 | NT=14649.3 SF=14648.3 AHP=14648.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=251 f=0.30 nDeg=64/214 | NT=14649.3 SF=14648.3 AHP=14648.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=251 f=0.50 nDeg=107/214 | NT=14649.3 SF=14648.3 AHP=14648.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=251 f=0.00 nDeg=0/214 | NT=14649.3 SF=14648.3 AHP=14648.2 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=251 f=0.10 nDeg=21/214 | NT=14847.6 SF=14653.1 AHP=14649.6 kJ | hit NT/SF/AHP=20/0/0
+[COV] mode=D seed=251 f=0.20 nDeg=43/214 | NT=15061.4 SF=14730.4 AHP=14695.1 kJ | hit NT/SF/AHP=42/8/0
+[COV] mode=D seed=251 f=0.30 nDeg=64/214 | NT=15269.6 SF=14720.5 AHP=14720.3 kJ | hit NT/SF/AHP=63/0/0
+[COV] mode=D seed=251 f=0.50 nDeg=107/214 | NT=15685.4 SF=14720.5 AHP=14720.3 kJ | hit NT/SF/AHP=106/0/0
+   [seed 48/50 = 251 done, elapsed 118.1 s]
+[COV] mode=A seed=257 f=0.00 nDeg=0/214 | NT=14505.6 SF=14493.5 AHP=14492.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=257 f=0.10 nDeg=21/214 | NT=14505.6 SF=14493.5 AHP=14492.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=257 f=0.20 nDeg=43/214 | NT=14505.6 SF=14493.5 AHP=14492.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=257 f=0.30 nDeg=64/214 | NT=14505.6 SF=14493.5 AHP=14492.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=257 f=0.50 nDeg=107/214 | NT=14505.6 SF=14493.5 AHP=14492.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=257 f=0.00 nDeg=0/214 | NT=14505.6 SF=14493.5 AHP=14492.4 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=257 f=0.10 nDeg=21/214 | NT=14505.6 SF=14500.8 AHP=14500.7 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=257 f=0.20 nDeg=43/214 | NT=14604.8 SF=14528.4 AHP=14521.5 kJ | hit NT/SF/AHP=10/0/0
+[COV] mode=D seed=257 f=0.30 nDeg=64/214 | NT=14751.1 SF=14560.2 AHP=14555.0 kJ | hit NT/SF/AHP=25/0/0
+[COV] mode=D seed=257 f=0.50 nDeg=107/214 | NT=15015.0 SF=14560.2 AHP=14555.0 kJ | hit NT/SF/AHP=51/0/0
+   [seed 49/50 = 257 done, elapsed 120.6 s]
+[COV] mode=A seed=263 f=0.00 nDeg=0/214 | NT=14125.6 SF=14127.8 AHP=14125.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=263 f=0.10 nDeg=21/214 | NT=14125.6 SF=14127.8 AHP=14125.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=263 f=0.20 nDeg=43/214 | NT=14125.6 SF=14127.8 AHP=14125.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=263 f=0.30 nDeg=64/214 | NT=14125.6 SF=14127.8 AHP=14125.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=A seed=263 f=0.50 nDeg=107/214 | NT=14125.6 SF=14127.8 AHP=14125.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=263 f=0.00 nDeg=0/214 | NT=14125.6 SF=14127.8 AHP=14125.0 kJ | hit NT/SF/AHP=0/0/0
+[COV] mode=D seed=263 f=0.10 nDeg=21/214 | NT=14322.2 SF=14127.8 AHP=14127.2 kJ | hit NT/SF/AHP=20/0/0
+[COV] mode=D seed=263 f=0.20 nDeg=43/214 | NT=14537.9 SF=14158.9 AHP=14158.4 kJ | hit NT/SF/AHP=42/0/0
+[COV] mode=D seed=263 f=0.30 nDeg=64/214 | NT=14728.7 SF=14158.9 AHP=14158.4 kJ | hit NT/SF/AHP=62/0/0
+[COV] mode=D seed=263 f=0.50 nDeg=107/214 | NT=15137.8 SF=14161.2 AHP=14160.5 kJ | hit NT/SF/AHP=104/0/0
+   [seed 50/50 = 263 done, elapsed 123.0 s]
+
+[COV-SUM] mode=A overlapNom(mean)=23.6
+[COV-SUM] mode=A f=0.00 | dE=-1.66+-3.06 kJ (t=-3.85, AHP better 44/50) | saving=+0.012+-0.021% | AHP vs NT=+0.026+-0.035% | E_NT=14478.6 kJ
+[COV-SUM] mode=A f=0.10 | dE=-1.66+-3.06 kJ (t=-3.85, AHP better 44/50) | saving=+0.012+-0.021% | AHP vs NT=+0.026+-0.035% | E_NT=14478.6 kJ
+[COV-SUM] mode=A f=0.20 | dE=-1.66+-3.06 kJ (t=-3.85, AHP better 44/50) | saving=+0.012+-0.021% | AHP vs NT=+0.026+-0.035% | E_NT=14478.6 kJ
+[COV-SUM] mode=A f=0.30 | dE=-1.66+-3.06 kJ (t=-3.85, AHP better 44/50) | saving=+0.012+-0.021% | AHP vs NT=+0.026+-0.035% | E_NT=14478.6 kJ
+[COV-SUM] mode=A f=0.50 | dE=-1.66+-3.06 kJ (t=-3.85, AHP better 44/50) | saving=+0.012+-0.021% | AHP vs NT=+0.026+-0.035% | E_NT=14478.6 kJ
+
+[COV-SUM] mode=D overlapNom(mean)=23.6
+[COV-SUM] mode=D f=0.00 | dE=-1.66+-3.06 kJ (t=-3.85, AHP better 44/50) | saving=+0.012+-0.021% | AHP vs NT=+0.026+-0.035% | E_NT=14478.6 kJ
+[COV-SUM] mode=D f=0.10 | dE=-5.28+-10.71 kJ (t=-3.49, AHP better 45/50) | saving=+0.036+-0.074% | AHP vs NT=+0.886+-0.474% | E_NT=14635.2 kJ
+[COV-SUM] mode=D f=0.20 | dE=-10.27+-17.02 kJ (t=-4.27, AHP better 47/50) | saving=+0.071+-0.117% | AHP vs NT=+1.873+-0.848% | E_NT=14809.1 kJ
+[COV-SUM] mode=D f=0.30 | dE=-8.49+-15.54 kJ (t=-3.86, AHP better 47/50) | saving=+0.058+-0.105% | AHP vs NT=+2.893+-1.158% | E_NT=14985.2 kJ
+[COV-SUM] mode=D f=0.50 | dE=-8.34+-16.84 kJ (t=-3.50, AHP better 46/50) | saving=+0.056+-0.113% | AHP vs NT=+5.051+-1.621% | E_NT=15350.5 kJ
+
+# finished : 2026-11-18 05:34:29  (total 123.1 s)

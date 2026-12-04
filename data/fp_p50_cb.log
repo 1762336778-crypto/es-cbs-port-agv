@@ -1,0 +1,16 @@
+=== fp_paths50 tag=cb  idx 31..50 (20 种子)  methods=cbs icbs  ===
+seed=157  low   N=4   cbs    ok=0 E=       Inf nd= 1360 to=1 t= 120.42 np=0
+seed=157  low   N=4   icbs   ok=0 E=       Inf nd= 1388 to=1 t= 120.17 np=0
+seed=157  mid   N=8   cbs    ok=0 E=       Inf nd= 1188 to=1 t= 120.33 np=0
+seed=157  mid   N=8   icbs   ok=0 E=       Inf nd= 1300 to=1 t= 120.31 np=0
+   [seed 157 done, elapsed 482 s]
+seed=163  low   N=4   cbs    ok=0 E=       Inf nd= 1580 to=1 t= 120.21 np=0
+seed=163  low   N=4   icbs   ok=0 E=       Inf nd= 1626 to=1 t= 120.19 np=0
+seed=163  mid   N=8   cbs    ok=0 E=       Inf nd= 1301 to=1 t= 120.34 np=0
+seed=163  mid   N=8   icbs   ok=0 E=       Inf nd= 1423 to=1 t= 120.24 np=0
+   [seed 163 done, elapsed 963 s]
+seed=167  low   N=4   cbs    ok=0 E=       Inf nd= 1444 to=1 t= 120.12 np=0
+seed=167  low   N=4   icbs   ok=0 E=       Inf nd= 1466 to=1 t= 120.20 np=0
+seed=167  mid   N=8   cbs    ok=0 E=       Inf nd= 1211 to=1 t= 120.25 np=0
+seed=167  mid   N=8   icbs   ok=0 E=       Inf nd= 1319 to=1 t= 120.33 np=0
+   [seed 167 done, elapsed 1444 s]

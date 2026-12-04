@@ -1,0 +1,11 @@
+=== dpcr_wT worker w2 (2/3) | seeds 30 | d_cross=9.0 | max_time=120 ===
+seed=11   mid  N=8   wT=0      dpcr   ok=1 E=   16.892 T=   647.00 mk=  132.00 nd=   7 nc=  6 yl=  4 wait=     0.00 maxW=   0.00 dL=   228.00 to=0 t=   2.14
+seed=11   mid  N=8   wT=0      fixed  ok=1 E=   16.539 T=   665.30 mk=  132.00 nd=   7 nc=  6 yl=  4 wait=    32.30 maxW=  32.30 dL=   144.00 to=0 t=   2.00
+seed=11   mid  N=8   wT=0      random ok=1 E=   16.539 T=   665.30 mk=  132.00 nd=   7 nc=  6 yl=  4 wait=    32.30 maxW=  32.30 dL=   144.00 to=0 t=   1.92
+seed=11   mid  N=8   wT=1000   dpcr   ok=1 E=   16.892 T=   647.00 mk=  132.00 nd=   7 nc=  6 yl=  4 wait=     0.00 maxW=   0.00 dL=   228.00 to=0 t=   1.93
+seed=11   mid  N=8   wT=1000   fixed  ok=1 E=   16.539 T=   665.30 mk=  132.00 nd=   7 nc=  6 yl=  4 wait=    32.30 maxW=  32.30 dL=   144.00 to=0 t=   1.85
+seed=11   mid  N=8   wT=1000   random ok=1 E=   16.539 T=   665.30 mk=  132.00 nd=   7 nc=  6 yl=  4 wait=    32.30 maxW=  32.30 dL=   144.00 to=0 t=   1.93
+seed=11   mid  N=8   wT=10000  dpcr   ok=1 E=   16.892 T=   647.00 mk=  132.00 nd=   7 nc=  6 yl=  4 wait=     0.00 maxW=   0.00 dL=   228.00 to=0 t=   1.84
+seed=11   mid  N=8   wT=10000  fixed  ok=1 E=   16.539 T=   665.30 mk=  132.00 nd=   7 nc=  6 yl=  4 wait=    32.30 maxW=  32.30 dL=   144.00 to=0 t=   1.85
+seed=11   mid  N=8   wT=10000  random ok=1 E=   16.539 T=   665.30 mk=  132.00 nd=   7 nc=  6 yl=  4 wait=    32.30 maxW=  32.30 dL=   144.00 to=0 t=   1.83
+seed=11   low  N=12  wT=0      dpcr   ok=1 E=   38.051 T=  1981.30 mk=  476.80 nd=   5 nc=  4 yl=  3 wait=   194.30 maxW= 194.30 dL=     6.00 to=0 t=   2.17

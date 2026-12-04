@@ -1,0 +1,34 @@
+dir50_v1 : SEEDS, CELLS, METHODS, META, PS, PXY, PTT
+    SEEDS  class=double  size=[1 19]
+    CELLS  class=cell  size=[3 2]
+    METHODS  class=cell  size=[1 4]
+    META  class=struct  size=[1 1]
+        fields: d_cross, d_safe, d_follow, max_time, max_nodes, conflict_fn, planner, nSeeds
+    PS  class=struct  size=[1 199]
+        fields: seed, level, N, mode, success, E_phys, T_total, makespan, nodes, n_conf, n_yield, time, timeout, nPaths
+    PXY  class=cell  size=[1 199]
+    PTT  class=cell  size=[1 199]
+abf_ecbs50 : SEEDS, CELLS, ARMS, META, PS
+    SEEDS  class=double  size=[1 50]
+    CELLS  class=cell  size=[3 2]
+    ARMS  class=cell  size=[1 1]
+    META  class=struct  size=[1 1]
+        fields: d_cross, d_safe, d_follow, max_time, max_nodes, conflict_fn, planner, lowlevel, w_T, beta0, w_h, dE_ref
+    PS  class=struct  size=[1 150]
+        fields: seed, level, N, arm, mode, allowYld, useBias, success, E_phys, E_obj, T_total, makespan, nodes, n_conf, n_yield, n_low, time, timeout
+abf_a : SEEDS, CELLS, ARMS, META, PS
+    SEEDS  class=double  size=[1 10]
+    CELLS  class=cell  size=[3 2]
+    ARMS  class=cell  size=[1 4]
+    META  class=struct  size=[1 1]
+        fields: d_cross, d_safe, d_follow, max_time, max_nodes, conflict_fn, planner, lowlevel, w_T, beta0, w_h, dE_ref
+    PS  class=struct  size=[1 120]
+        fields: seed, level, N, arm, mode, allowYld, useBias, success, E_phys, E_obj, T_total, makespan, nodes, n_conf, n_yield, n_low, time, timeout
+abf_x1 : SEEDS, CELLS, ARMS, META, PS
+    SEEDS  class=double  size=[1 15]
+    CELLS  class=cell  size=[3 2]
+    ARMS  class=cell  size=[1 1]
+    META  class=struct  size=[1 1]
+        fields: d_cross, d_safe, d_follow, max_time, max_nodes, conflict_fn, planner, lowlevel, w_T, beta0, w_h, dE_ref
+    PS  class=struct  size=[1 45]
+        fields: seed, level, N, arm, mode, allowYld, useBias, success, E_phys, E_obj, T_total, makespan, nodes, n_conf, n_yield, n_low, time, timeout

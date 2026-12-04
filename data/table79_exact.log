@@ -1,0 +1,764 @@
+# exact (no-clipping) low level — run_exact.m / th_astar_grid_exact.m
+# matlab=24.1.0.2537033 (R2024a) | seeds=30 | K=5.0 | S1->D6 | tier D unless noted
+# started 2026-11-16 05:39:30
+
+[VAL-FLAT] seed=7 | path_identical=1 | E_trunc=12207.078421 E_exact=12207.078421 | dL=0.000000
+[VAL-FLAT] seed=11 | path_identical=1 | E_trunc=12209.215841 E_exact=12209.215841 | dL=0.000000
+[VAL-FLAT] seed=19 | path_identical=1 | E_trunc=12197.979321 E_exact=12197.979321 | dL=0.000000
+[VAL-FLAT] seed=23 | path_identical=1 | E_trunc=12227.892949 E_exact=12227.892949 | dL=0.000000
+[VAL-FLAT] seed=31 | path_identical=1 | E_trunc=12238.418997 E_exact=12238.418997 | dL=0.000000
+[VAL-FLAT] seed=37 | path_identical=1 | E_trunc=12205.016867 E_exact=12205.016867 | dL=0.000000
+[VAL-FLAT] seed=41 | path_identical=1 | E_trunc=12234.629227 E_exact=12234.629227 | dL=0.000000
+[VAL-FLAT] seed=43 | path_identical=1 | E_trunc=12215.903144 E_exact=12215.903144 | dL=0.000000
+[VAL-FLAT] seed=47 | path_identical=1 | E_trunc=12210.956785 E_exact=12210.956785 | dL=0.000000
+[VAL-FLAT] seed=53 | path_identical=1 | E_trunc=12225.596615 E_exact=12225.596615 | dL=0.000000
+[VAL-FLAT] seed=59 | path_identical=1 | E_trunc=12204.187383 E_exact=12204.187383 | dL=0.000000
+[VAL-FLAT] seed=61 | path_identical=1 | E_trunc=12214.794927 E_exact=12214.794927 | dL=0.000000
+[VAL-FLAT] seed=67 | path_identical=1 | E_trunc=12215.456346 E_exact=12215.456346 | dL=0.000000
+[VAL-FLAT] seed=71 | path_identical=1 | E_trunc=12207.645051 E_exact=12207.645051 | dL=0.000000
+[VAL-FLAT] seed=73 | path_identical=1 | E_trunc=12219.567498 E_exact=12219.567498 | dL=0.000000
+[VAL-FLAT] seed=79 | path_identical=1 | E_trunc=12235.595462 E_exact=12235.595462 | dL=0.000000
+[VAL-FLAT] seed=83 | path_identical=1 | E_trunc=12226.406536 E_exact=12226.406536 | dL=0.000000
+[VAL-FLAT] seed=89 | path_identical=1 | E_trunc=12199.200000 E_exact=12199.200000 | dL=0.000000
+[VAL-FLAT] seed=97 | path_identical=1 | E_trunc=12225.382274 E_exact=12225.382274 | dL=0.000000
+[VAL-FLAT] seed=101 | path_identical=1 | E_trunc=12225.388399 E_exact=12225.388399 | dL=0.000000
+[VAL-FLAT] seed=103 | path_identical=1 | E_trunc=12216.820194 E_exact=12216.820194 | dL=0.000000
+[VAL-FLAT] seed=107 | path_identical=1 | E_trunc=12219.510211 E_exact=12219.510211 | dL=0.000000
+[VAL-FLAT] seed=109 | path_identical=1 | E_trunc=12184.963414 E_exact=12184.963414 | dL=0.000000
+[VAL-FLAT] seed=113 | path_identical=1 | E_trunc=12220.736765 E_exact=12220.736765 | dL=0.000000
+[VAL-FLAT] seed=127 | path_identical=1 | E_trunc=12231.578322 E_exact=12231.578322 | dL=0.000000
+[VAL-FLAT] seed=131 | path_identical=1 | E_trunc=12221.415064 E_exact=12221.415064 | dL=0.000000
+[VAL-FLAT] seed=137 | path_identical=1 | E_trunc=12227.859137 E_exact=12227.859137 | dL=0.000000
+[VAL-FLAT] seed=139 | path_identical=1 | E_trunc=12212.429581 E_exact=12212.429581 | dL=0.000000
+[VAL-FLAT] seed=149 | path_identical=1 | E_trunc=12222.734853 E_exact=12222.734853 | dL=0.000000
+[VAL-FLAT] seed=151 | path_identical=1 | E_trunc=12214.401339 E_exact=12214.401339 | dL=0.000000
+
+[VAL-REAL] dE grade1=-559.62±113.01 kJ, grade4=-534.08±116.39 kJ ; dL grade1=0.00, grade4=0.00 m
+[EX7] seed=7 S=0 tier=A | L=639.0 | E=2956.048 kJ | J_exact=0.213 kJ | margin=2.74 | t=0.028 s
+[EX7] seed=7 S=0 tier=B | L=639.0 | E=2956.048 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=7 S=0 tier=C | L=639.0 | E=2604.451 kJ | J_exact=2452.035 kJ | margin=1.76e+04 | t=0.038 s
+[EX7] seed=7 S=0 tier=D | L=639.0 | E=2604.391 kJ | J_exact=2604.391 kJ | margin=1.87e+04 | t=0.032 s
+[EX7] seed=7 S=1 tier=A | L=639.0 | E=8518.076 kJ | J_exact=0.213 kJ | margin=3.77 | t=0.028 s
+[EX7] seed=7 S=1 tier=B | L=639.0 | E=8518.076 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.027 s
+[EX7] seed=7 S=1 tier=C | L=639.0 | E=7678.465 kJ | J_exact=7205.131 kJ | margin=5.48e+04 | t=0.034 s
+[EX7] seed=7 S=1 tier=D | L=639.0 | E=7678.279 kJ | J_exact=7678.279 kJ | margin=5.82e+04 | t=0.032 s
+[EX7] seed=7 S=2 tier=A | L=639.0 | E=15773.599 kJ | J_exact=0.213 kJ | margin=4.81 | t=0.029 s
+[EX7] seed=7 S=2 tier=B | L=639.0 | E=15773.599 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.029 s
+[EX7] seed=7 S=2 tier=C | L=639.0 | E=14446.342 kJ | J_exact=13525.077 kJ | margin=1.07e+05 | t=0.034 s
+[EX7] seed=7 S=2 tier=D | L=639.0 | E=14445.979 kJ | J_exact=14445.979 kJ | margin=1.13e+05 | t=0.032 s
+[EX7] seed=11 S=0 tier=A | L=639.0 | E=2776.370 kJ | J_exact=0.213 kJ | margin=2 | t=0.030 s
+[EX7] seed=11 S=0 tier=B | L=639.0 | E=2776.370 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.029 s
+[EX7] seed=11 S=0 tier=C | L=639.0 | E=2501.306 kJ | J_exact=2350.171 kJ | margin=1.76e+04 | t=0.040 s
+[EX7] seed=11 S=0 tier=D | L=639.0 | E=2501.228 kJ | J_exact=2501.228 kJ | margin=1.86e+04 | t=0.034 s
+[EX7] seed=11 S=1 tier=A | L=639.0 | E=8090.626 kJ | J_exact=0.213 kJ | margin=2.01 | t=0.029 s
+[EX7] seed=11 S=1 tier=B | L=639.0 | E=8090.626 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.027 s
+[EX7] seed=11 S=1 tier=C | L=639.0 | E=7431.328 kJ | J_exact=6961.970 kJ | margin=5.48e+04 | t=0.033 s
+[EX7] seed=11 S=1 tier=D | L=639.0 | E=7431.089 kJ | J_exact=7431.089 kJ | margin=5.78e+04 | t=0.032 s
+[EX7] seed=11 S=2 tier=A | L=639.0 | E=15100.449 kJ | J_exact=0.213 kJ | margin=2.02 | t=0.028 s
+[EX7] seed=11 S=2 tier=B | L=639.0 | E=15100.449 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.031 s
+[EX7] seed=11 S=2 tier=C | L=639.0 | E=14054.359 kJ | J_exact=13140.832 kJ | margin=1.07e+05 | t=0.032 s
+[EX7] seed=11 S=2 tier=D | L=639.0 | E=14053.893 kJ | J_exact=14053.893 kJ | margin=1.12e+05 | t=0.031 s
+[EX7] seed=19 S=0 tier=A | L=639.0 | E=3003.344 kJ | J_exact=0.213 kJ | margin=2.26 | t=0.027 s
+[EX7] seed=19 S=0 tier=B | L=639.0 | E=3003.344 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=19 S=0 tier=C | L=639.0 | E=2602.442 kJ | J_exact=2453.242 kJ | margin=1.77e+04 | t=0.034 s
+[EX7] seed=19 S=0 tier=D | L=639.0 | E=2602.226 kJ | J_exact=2602.226 kJ | margin=1.87e+04 | t=0.033 s
+[EX7] seed=19 S=1 tier=A | L=639.0 | E=8628.571 kJ | J_exact=0.213 kJ | margin=2.62 | t=0.027 s
+[EX7] seed=19 S=1 tier=B | L=639.0 | E=8628.571 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.027 s
+[EX7] seed=19 S=1 tier=C | L=639.0 | E=7671.132 kJ | J_exact=7207.783 kJ | margin=5.48e+04 | t=0.033 s
+[EX7] seed=19 S=1 tier=D | L=639.0 | E=7670.463 kJ | J_exact=7670.463 kJ | margin=5.82e+04 | t=0.033 s
+[EX7] seed=19 S=2 tier=A | L=639.0 | E=15944.400 kJ | J_exact=0.213 kJ | margin=2.97 | t=0.030 s
+[EX7] seed=19 S=2 tier=B | L=639.0 | E=15944.400 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.027 s
+[EX7] seed=19 S=2 tier=C | L=639.0 | E=14430.740 kJ | J_exact=13528.909 kJ | margin=1.07e+05 | t=0.033 s
+[EX7] seed=19 S=2 tier=D | L=639.0 | E=14429.437 kJ | J_exact=14429.437 kJ | margin=1.13e+05 | t=0.033 s
+[EX7] seed=23 S=0 tier=A | L=639.0 | E=2845.872 kJ | J_exact=0.213 kJ | margin=2.22 | t=0.027 s
+[EX7] seed=23 S=0 tier=B | L=639.0 | E=2845.872 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=23 S=0 tier=C | L=639.0 | E=2504.683 kJ | J_exact=2347.132 kJ | margin=1.76e+04 | t=0.033 s
+[EX7] seed=23 S=0 tier=D | L=639.0 | E=2504.483 kJ | J_exact=2504.483 kJ | margin=1.88e+04 | t=0.033 s
+[EX7] seed=23 S=1 tier=A | L=639.0 | E=8251.517 kJ | J_exact=0.213 kJ | margin=2.54 | t=0.028 s
+[EX7] seed=23 S=1 tier=B | L=639.0 | E=8251.517 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.029 s
+[EX7] seed=23 S=1 tier=C | L=639.0 | E=7443.789 kJ | J_exact=6954.509 kJ | margin=5.47e+04 | t=0.032 s
+[EX7] seed=23 S=1 tier=D | L=639.0 | E=7443.165 kJ | J_exact=7443.165 kJ | margin=5.84e+04 | t=0.037 s
+[EX7] seed=23 S=2 tier=A | L=639.0 | E=15346.748 kJ | J_exact=0.213 kJ | margin=2.85 | t=0.029 s
+[EX7] seed=23 S=2 tier=B | L=639.0 | E=15346.748 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.030 s
+[EX7] seed=23 S=2 tier=C | L=639.0 | E=14081.013 kJ | J_exact=13128.710 kJ | margin=1.07e+05 | t=0.036 s
+[EX7] seed=23 S=2 tier=D | L=639.0 | E=14079.736 kJ | J_exact=14079.736 kJ | margin=1.14e+05 | t=0.033 s
+[EX7] seed=31 S=0 tier=A | L=639.0 | E=2812.880 kJ | J_exact=0.213 kJ | margin=2.27 | t=0.030 s
+[EX7] seed=31 S=0 tier=B | L=639.0 | E=2812.880 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.029 s
+[EX7] seed=31 S=0 tier=C | L=639.0 | E=2569.099 kJ | J_exact=2413.109 kJ | margin=1.77e+04 | t=0.036 s
+[EX7] seed=31 S=0 tier=D | L=639.0 | E=2568.418 kJ | J_exact=2568.418 kJ | margin=1.88e+04 | t=0.034 s
+[EX7] seed=31 S=1 tier=A | L=639.0 | E=8177.377 kJ | J_exact=0.213 kJ | margin=2.66 | t=0.028 s
+[EX7] seed=31 S=1 tier=B | L=639.0 | E=8177.377 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.027 s
+[EX7] seed=31 S=1 tier=C | L=639.0 | E=7596.558 kJ | J_exact=7112.119 kJ | margin=5.48e+04 | t=0.034 s
+[EX7] seed=31 S=1 tier=D | L=639.0 | E=7594.386 kJ | J_exact=7594.386 kJ | margin=5.84e+04 | t=0.040 s
+[EX7] seed=31 S=2 tier=A | L=639.0 | E=15236.896 kJ | J_exact=0.213 kJ | margin=3.04 | t=0.030 s
+[EX7] seed=31 S=2 tier=B | L=639.0 | E=15236.896 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.029 s
+[EX7] seed=31 S=2 tier=C | L=639.0 | E=14320.835 kJ | J_exact=13377.957 kJ | margin=1.07e+05 | t=0.034 s
+[EX7] seed=31 S=2 tier=D | L=639.0 | E=14315.858 kJ | J_exact=14315.858 kJ | margin=1.14e+05 | t=0.034 s
+[EX7] seed=37 S=0 tier=A | L=639.0 | E=3165.170 kJ | J_exact=0.213 kJ | margin=2.18 | t=0.028 s
+[EX7] seed=37 S=0 tier=B | L=639.0 | E=3165.170 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=37 S=0 tier=C | L=639.0 | E=2666.062 kJ | J_exact=2516.204 kJ | margin=1.76e+04 | t=0.037 s
+[EX7] seed=37 S=0 tier=D | L=639.0 | E=2666.062 kJ | J_exact=2666.062 kJ | margin=1.87e+04 | t=0.042 s
+[EX7] seed=37 S=1 tier=A | L=639.0 | E=9014.809 kJ | J_exact=0.213 kJ | margin=2.44 | t=0.030 s
+[EX7] seed=37 S=1 tier=B | L=639.0 | E=9014.809 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.040 s
+[EX7] seed=37 S=1 tier=C | L=639.0 | E=7823.553 kJ | J_exact=7358.158 kJ | margin=5.48e+04 | t=0.034 s
+[EX7] seed=37 S=1 tier=D | L=639.0 | E=7823.553 kJ | J_exact=7823.553 kJ | margin=5.8e+04 | t=0.033 s
+[EX7] seed=37 S=2 tier=A | L=639.0 | E=16554.645 kJ | J_exact=0.213 kJ | margin=2.69 | t=0.026 s
+[EX7] seed=37 S=2 tier=B | L=639.0 | E=16554.645 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.027 s
+[EX7] seed=37 S=2 tier=C | L=639.0 | E=14672.468 kJ | J_exact=13766.656 kJ | margin=1.07e+05 | t=0.033 s
+[EX7] seed=37 S=2 tier=D | L=639.0 | E=14672.468 kJ | J_exact=14672.468 kJ | margin=1.13e+05 | t=0.034 s
+[EX7] seed=41 S=0 tier=A | L=639.0 | E=3132.000 kJ | J_exact=0.213 kJ | margin=2.16 | t=0.028 s
+[EX7] seed=41 S=0 tier=B | L=639.0 | E=3132.000 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.029 s
+[EX7] seed=41 S=0 tier=C | L=639.0 | E=2686.730 kJ | J_exact=2532.509 kJ | margin=1.76e+04 | t=0.038 s
+[EX7] seed=41 S=0 tier=D | L=639.0 | E=2686.730 kJ | J_exact=2686.730 kJ | margin=1.88e+04 | t=0.034 s
+[EX7] seed=41 S=1 tier=A | L=639.0 | E=8941.252 kJ | J_exact=0.213 kJ | margin=2.39 | t=0.027 s
+[EX7] seed=41 S=1 tier=B | L=639.0 | E=8941.252 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.027 s
+[EX7] seed=41 S=1 tier=C | L=639.0 | E=7876.095 kJ | J_exact=7397.154 kJ | margin=5.48e+04 | t=0.034 s
+[EX7] seed=41 S=1 tier=D | L=639.0 | E=7875.674 kJ | J_exact=7875.674 kJ | margin=5.8e+04 | t=0.035 s
+[EX7] seed=41 S=2 tier=A | L=639.0 | E=16447.308 kJ | J_exact=0.213 kJ | margin=2.61 | t=0.029 s
+[EX7] seed=41 S=2 tier=B | L=639.0 | E=16447.308 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.028 s
+[EX7] seed=41 S=2 tier=C | L=639.0 | E=14760.572 kJ | J_exact=13828.393 kJ | margin=1.07e+05 | t=0.035 s
+[EX7] seed=41 S=2 tier=D | L=639.0 | E=14758.442 kJ | J_exact=14758.442 kJ | margin=1.13e+05 | t=0.034 s
+[EX7] seed=43 S=0 tier=A | L=639.0 | E=2827.386 kJ | J_exact=0.213 kJ | margin=2.55 | t=0.027 s
+[EX7] seed=43 S=0 tier=B | L=639.0 | E=2827.386 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=43 S=0 tier=C | L=639.0 | E=2589.202 kJ | J_exact=2438.969 kJ | margin=1.77e+04 | t=0.033 s
+[EX7] seed=43 S=0 tier=D | L=639.0 | E=2588.838 kJ | J_exact=2588.838 kJ | margin=1.88e+04 | t=0.032 s
+[EX7] seed=43 S=1 tier=A | L=639.0 | E=8206.588 kJ | J_exact=0.213 kJ | margin=3.32 | t=0.028 s
+[EX7] seed=43 S=1 tier=B | L=639.0 | E=8206.588 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.029 s
+[EX7] seed=43 S=1 tier=C | L=639.0 | E=7640.485 kJ | J_exact=7173.928 kJ | margin=5.48e+04 | t=0.032 s
+[EX7] seed=43 S=1 tier=D | L=639.0 | E=7639.244 kJ | J_exact=7639.244 kJ | margin=5.83e+04 | t=0.032 s
+[EX7] seed=43 S=2 tier=A | L=639.0 | E=15274.485 kJ | J_exact=0.213 kJ | margin=4.08 | t=0.028 s
+[EX7] seed=43 S=2 tier=B | L=639.0 | E=15274.485 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.027 s
+[EX7] seed=43 S=2 tier=C | L=639.0 | E=14383.823 kJ | J_exact=13475.748 kJ | margin=1.07e+05 | t=0.034 s
+[EX7] seed=43 S=2 tier=D | L=639.0 | E=14380.783 kJ | J_exact=14380.783 kJ | margin=1.13e+05 | t=0.032 s
+[EX7] seed=47 S=0 tier=A | L=639.0 | E=2888.223 kJ | J_exact=0.213 kJ | margin=2.41 | t=0.030 s
+[EX7] seed=47 S=0 tier=B | L=639.0 | E=2888.223 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=47 S=0 tier=C | L=639.0 | E=2611.203 kJ | J_exact=2459.911 kJ | margin=1.76e+04 | t=0.034 s
+[EX7] seed=47 S=0 tier=D | L=639.0 | E=2609.202 kJ | J_exact=2609.202 kJ | margin=1.88e+04 | t=0.032 s
+[EX7] seed=47 S=1 tier=A | L=639.0 | E=8358.059 kJ | J_exact=0.213 kJ | margin=2.97 | t=0.027 s
+[EX7] seed=47 S=1 tier=B | L=639.0 | E=8358.059 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.028 s
+[EX7] seed=47 S=1 tier=C | L=639.0 | E=7693.592 kJ | J_exact=7223.746 kJ | margin=5.47e+04 | t=0.033 s
+[EX7] seed=47 S=1 tier=D | L=639.0 | E=7686.621 kJ | J_exact=7686.621 kJ | margin=5.83e+04 | t=0.032 s
+[EX7] seed=47 S=2 tier=A | L=639.0 | E=15523.725 kJ | J_exact=0.213 kJ | margin=3.54 | t=0.027 s
+[EX7] seed=47 S=2 tier=B | L=639.0 | E=15523.725 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.027 s
+[EX7] seed=47 S=2 tier=C | L=639.0 | E=14468.675 kJ | J_exact=13554.199 kJ | margin=1.07e+05 | t=0.033 s
+[EX7] seed=47 S=2 tier=D | L=639.0 | E=14454.188 kJ | J_exact=14454.188 kJ | margin=1.13e+05 | t=0.032 s
+[EX7] seed=53 S=0 tier=A | L=639.0 | E=3115.760 kJ | J_exact=0.213 kJ | margin=2.05 | t=0.027 s
+[EX7] seed=53 S=0 tier=B | L=639.0 | E=3115.760 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=53 S=0 tier=C | L=639.0 | E=2659.751 kJ | J_exact=2509.616 kJ | margin=1.76e+04 | t=0.034 s
+[EX7] seed=53 S=0 tier=D | L=639.0 | E=2659.726 kJ | J_exact=2659.726 kJ | margin=1.88e+04 | t=0.033 s
+[EX7] seed=53 S=1 tier=A | L=639.0 | E=8898.211 kJ | J_exact=0.213 kJ | margin=2.13 | t=0.030 s
+[EX7] seed=53 S=1 tier=B | L=639.0 | E=8898.211 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.034 s
+[EX7] seed=53 S=1 tier=C | L=639.0 | E=7808.782 kJ | J_exact=7342.529 kJ | margin=5.48e+04 | t=0.033 s
+[EX7] seed=53 S=1 tier=D | L=639.0 | E=7808.703 kJ | J_exact=7808.703 kJ | margin=5.84e+04 | t=0.032 s
+[EX7] seed=53 S=2 tier=A | L=639.0 | E=16372.531 kJ | J_exact=0.213 kJ | margin=2.2 | t=0.027 s
+[EX7] seed=53 S=2 tier=B | L=639.0 | E=16372.531 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.027 s
+[EX7] seed=53 S=2 tier=C | L=639.0 | E=14649.594 kJ | J_exact=13742.111 kJ | margin=1.07e+05 | t=0.032 s
+[EX7] seed=53 S=2 tier=D | L=639.0 | E=14649.441 kJ | J_exact=14649.441 kJ | margin=1.14e+05 | t=0.032 s
+[EX7] seed=59 S=0 tier=A | L=639.0 | E=3017.718 kJ | J_exact=0.213 kJ | margin=2.45 | t=0.027 s
+[EX7] seed=59 S=0 tier=B | L=639.0 | E=3017.718 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=59 S=0 tier=C | L=639.0 | E=2614.155 kJ | J_exact=2460.136 kJ | margin=1.76e+04 | t=0.034 s
+[EX7] seed=59 S=0 tier=D | L=639.0 | E=2613.673 kJ | J_exact=2613.673 kJ | margin=1.84e+04 | t=0.032 s
+[EX7] seed=59 S=1 tier=A | L=639.0 | E=8666.443 kJ | J_exact=0.213 kJ | margin=3.08 | t=0.028 s
+[EX7] seed=59 S=1 tier=B | L=639.0 | E=8666.443 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.027 s
+[EX7] seed=59 S=1 tier=C | L=639.0 | E=7702.685 kJ | J_exact=7224.372 kJ | margin=5.48e+04 | t=0.033 s
+[EX7] seed=59 S=1 tier=D | L=639.0 | E=7701.105 kJ | J_exact=7701.105 kJ | margin=5.7e+04 | t=0.031 s
+[EX7] seed=59 S=2 tier=A | L=639.0 | E=16009.875 kJ | J_exact=0.213 kJ | margin=3.7 | t=0.027 s
+[EX7] seed=59 S=2 tier=B | L=639.0 | E=16009.875 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.027 s
+[EX7] seed=59 S=2 tier=C | L=639.0 | E=14486.286 kJ | J_exact=13555.329 kJ | margin=1.07e+05 | t=0.032 s
+[EX7] seed=59 S=2 tier=D | L=639.0 | E=14483.108 kJ | J_exact=14483.108 kJ | margin=1.11e+05 | t=0.031 s
+[EX7] seed=61 S=0 tier=A | L=639.0 | E=3085.631 kJ | J_exact=0.213 kJ | margin=2.38 | t=0.027 s
+[EX7] seed=61 S=0 tier=B | L=639.0 | E=3085.631 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.029 s
+[EX7] seed=61 S=0 tier=C | L=639.0 | E=2683.564 kJ | J_exact=2533.594 kJ | margin=1.76e+04 | t=0.034 s
+[EX7] seed=61 S=0 tier=D | L=639.0 | E=2683.418 kJ | J_exact=2683.418 kJ | margin=1.87e+04 | t=0.033 s
+[EX7] seed=61 S=1 tier=A | L=639.0 | E=8827.826 kJ | J_exact=0.213 kJ | margin=2.91 | t=0.028 s
+[EX7] seed=61 S=1 tier=B | L=639.0 | E=8827.826 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.029 s
+[EX7] seed=61 S=1 tier=C | L=639.0 | E=7865.535 kJ | J_exact=7399.795 kJ | margin=5.48e+04 | t=0.033 s
+[EX7] seed=61 S=1 tier=D | L=639.0 | E=7865.068 kJ | J_exact=7865.068 kJ | margin=5.8e+04 | t=0.034 s
+[EX7] seed=61 S=2 tier=A | L=639.0 | E=16263.740 kJ | J_exact=0.213 kJ | margin=3.44 | t=0.027 s
+[EX7] seed=61 S=2 tier=B | L=639.0 | E=16263.740 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.029 s
+[EX7] seed=61 S=2 tier=C | L=639.0 | E=14739.133 kJ | J_exact=13832.647 kJ | margin=1.07e+05 | t=0.034 s
+[EX7] seed=61 S=2 tier=D | L=639.0 | E=14738.206 kJ | J_exact=14738.206 kJ | margin=1.13e+05 | t=0.032 s
+[EX7] seed=67 S=0 tier=A | L=639.0 | E=3082.478 kJ | J_exact=0.213 kJ | margin=2.34 | t=0.029 s
+[EX7] seed=67 S=0 tier=B | L=639.0 | E=3082.478 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=67 S=0 tier=C | L=639.0 | E=2677.549 kJ | J_exact=2523.319 kJ | margin=1.76e+04 | t=0.034 s
+[EX7] seed=67 S=0 tier=D | L=639.0 | E=2675.943 kJ | J_exact=2675.943 kJ | margin=1.87e+04 | t=0.038 s
+[EX7] seed=67 S=1 tier=A | L=639.0 | E=8821.872 kJ | J_exact=0.213 kJ | margin=2.82 | t=0.035 s
+[EX7] seed=67 S=1 tier=B | L=639.0 | E=8821.872 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.027 s
+[EX7] seed=67 S=1 tier=C | L=639.0 | E=7854.153 kJ | J_exact=7375.186 kJ | margin=5.48e+04 | t=0.034 s
+[EX7] seed=67 S=1 tier=D | L=639.0 | E=7846.653 kJ | J_exact=7846.653 kJ | margin=5.81e+04 | t=0.033 s
+[EX7] seed=67 S=2 tier=A | L=639.0 | E=16256.818 kJ | J_exact=0.213 kJ | margin=3.3 | t=0.027 s
+[EX7] seed=67 S=2 tier=B | L=639.0 | E=16256.818 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.028 s
+[EX7] seed=67 S=2 tier=C | L=639.0 | E=14725.860 kJ | J_exact=13793.631 kJ | margin=1.07e+05 | t=0.034 s
+[EX7] seed=67 S=2 tier=D | L=639.0 | E=14708.205 kJ | J_exact=14708.205 kJ | margin=1.13e+05 | t=0.032 s
+[EX7] seed=71 S=0 tier=A | L=639.0 | E=2944.481 kJ | J_exact=0.213 kJ | margin=2.77 | t=0.027 s
+[EX7] seed=71 S=0 tier=B | L=639.0 | E=2944.481 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=71 S=0 tier=C | L=639.0 | E=2646.684 kJ | J_exact=2495.378 kJ | margin=1.76e+04 | t=0.033 s
+[EX7] seed=71 S=0 tier=D | L=639.0 | E=2646.683 kJ | J_exact=2646.683 kJ | margin=1.85e+04 | t=0.033 s
+[EX7] seed=71 S=1 tier=A | L=639.0 | E=8486.132 kJ | J_exact=0.213 kJ | margin=3.84 | t=0.028 s
+[EX7] seed=71 S=1 tier=B | L=639.0 | E=8486.132 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.027 s
+[EX7] seed=71 S=1 tier=C | L=639.0 | E=7778.531 kJ | J_exact=7308.642 kJ | margin=5.48e+04 | t=0.033 s
+[EX7] seed=71 S=1 tier=D | L=639.0 | E=7778.256 kJ | J_exact=7778.256 kJ | margin=5.74e+04 | t=0.032 s
+[EX7] seed=71 S=2 tier=A | L=639.0 | E=15716.263 kJ | J_exact=0.213 kJ | margin=4.91 | t=0.028 s
+[EX7] seed=71 S=2 tier=B | L=639.0 | E=15716.263 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.027 s
+[EX7] seed=71 S=2 tier=C | L=639.0 | E=14603.281 kJ | J_exact=13688.722 kJ | margin=1.07e+05 | t=0.035 s
+[EX7] seed=71 S=2 tier=D | L=639.0 | E=14601.131 kJ | J_exact=14601.131 kJ | margin=1.12e+05 | t=0.035 s
+[EX7] seed=73 S=0 tier=A | L=639.0 | E=3048.360 kJ | J_exact=0.213 kJ | margin=2.04 | t=0.027 s
+[EX7] seed=73 S=0 tier=B | L=639.0 | E=3048.360 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=73 S=0 tier=C | L=639.0 | E=2681.982 kJ | J_exact=2532.969 kJ | margin=1.76e+04 | t=0.034 s
+[EX7] seed=73 S=0 tier=D | L=639.0 | E=2681.904 kJ | J_exact=2681.904 kJ | margin=1.88e+04 | t=0.033 s
+[EX7] seed=73 S=1 tier=A | L=639.0 | E=8738.922 kJ | J_exact=0.213 kJ | margin=2.09 | t=0.027 s
+[EX7] seed=73 S=1 tier=B | L=639.0 | E=8738.922 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.027 s
+[EX7] seed=73 S=1 tier=C | L=639.0 | E=7860.970 kJ | J_exact=7398.203 kJ | margin=5.48e+04 | t=0.033 s
+[EX7] seed=73 S=1 tier=D | L=639.0 | E=7860.730 kJ | J_exact=7860.730 kJ | margin=5.83e+04 | t=0.032 s
+[EX7] seed=73 S=2 tier=A | L=639.0 | E=16123.356 kJ | J_exact=0.213 kJ | margin=2.14 | t=0.027 s
+[EX7] seed=73 S=2 tier=B | L=639.0 | E=16123.356 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.027 s
+[EX7] seed=73 S=2 tier=C | L=639.0 | E=14730.671 kJ | J_exact=13829.973 kJ | margin=1.07e+05 | t=0.032 s
+[EX7] seed=73 S=2 tier=D | L=639.0 | E=14730.204 kJ | J_exact=14730.204 kJ | margin=1.13e+05 | t=0.032 s
+[EX7] seed=79 S=0 tier=A | L=639.0 | E=2969.391 kJ | J_exact=0.213 kJ | margin=2.44 | t=0.027 s
+[EX7] seed=79 S=0 tier=B | L=639.0 | E=2969.391 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=79 S=0 tier=C | L=639.0 | E=2580.938 kJ | J_exact=2424.036 kJ | margin=1.76e+04 | t=0.034 s
+[EX7] seed=79 S=0 tier=D | L=639.0 | E=2580.780 kJ | J_exact=2580.780 kJ | margin=1.87e+04 | t=0.033 s
+[EX7] seed=79 S=1 tier=A | L=639.0 | E=8552.265 kJ | J_exact=0.213 kJ | margin=3.05 | t=0.028 s
+[EX7] seed=79 S=1 tier=B | L=639.0 | E=8552.265 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.027 s
+[EX7] seed=79 S=1 tier=C | L=639.0 | E=7625.448 kJ | J_exact=7138.182 kJ | margin=5.48e+04 | t=0.033 s
+[EX7] seed=79 S=1 tier=D | L=639.0 | E=7624.957 kJ | J_exact=7624.957 kJ | margin=5.79e+04 | t=0.032 s
+[EX7] seed=79 S=2 tier=A | L=639.0 | E=15831.327 kJ | J_exact=0.213 kJ | margin=3.65 | t=0.027 s
+[EX7] seed=79 S=2 tier=B | L=639.0 | E=15831.327 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.027 s
+[EX7] seed=79 S=2 tier=C | L=639.0 | E=14367.584 kJ | J_exact=13419.102 kJ | margin=1.07e+05 | t=0.033 s
+[EX7] seed=79 S=2 tier=D | L=639.0 | E=14366.530 kJ | J_exact=14366.530 kJ | margin=1.12e+05 | t=0.035 s
+[EX7] seed=83 S=0 tier=A | L=639.0 | E=3004.398 kJ | J_exact=0.213 kJ | margin=2.54 | t=0.027 s
+[EX7] seed=83 S=0 tier=B | L=639.0 | E=3004.398 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=83 S=0 tier=C | L=639.0 | E=2626.067 kJ | J_exact=2476.443 kJ | margin=1.76e+04 | t=0.033 s
+[EX7] seed=83 S=0 tier=D | L=639.0 | E=2625.887 kJ | J_exact=2625.887 kJ | margin=1.88e+04 | t=0.033 s
+[EX7] seed=83 S=1 tier=A | L=639.0 | E=8632.636 kJ | J_exact=0.213 kJ | margin=3.3 | t=0.028 s
+[EX7] seed=83 S=1 tier=B | L=639.0 | E=8632.636 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.027 s
+[EX7] seed=83 S=1 tier=C | L=639.0 | E=7727.996 kJ | J_exact=7263.330 kJ | margin=5.48e+04 | t=0.034 s
+[EX7] seed=83 S=1 tier=D | L=639.0 | E=7727.404 kJ | J_exact=7727.404 kJ | margin=5.84e+04 | t=0.033 s
+[EX7] seed=83 S=2 tier=A | L=639.0 | E=15953.272 kJ | J_exact=0.213 kJ | margin=4.05 | t=0.027 s
+[EX7] seed=83 S=2 tier=B | L=639.0 | E=15953.272 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.028 s
+[EX7] seed=83 S=2 tier=C | L=639.0 | E=14521.336 kJ | J_exact=13616.943 kJ | margin=1.07e+05 | t=0.034 s
+[EX7] seed=83 S=2 tier=D | L=639.0 | E=14519.785 kJ | J_exact=14519.785 kJ | margin=1.14e+05 | t=0.034 s
+[EX7] seed=89 S=0 tier=A | L=639.0 | E=2941.542 kJ | J_exact=0.213 kJ | margin=3.23 | t=0.027 s
+[EX7] seed=89 S=0 tier=B | L=639.0 | E=2941.542 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=89 S=0 tier=C | L=639.0 | E=2579.023 kJ | J_exact=2424.795 kJ | margin=1.77e+04 | t=0.033 s
+[EX7] seed=89 S=0 tier=D | L=639.0 | E=2577.655 kJ | J_exact=2577.655 kJ | margin=1.87e+04 | t=0.035 s
+[EX7] seed=89 S=1 tier=A | L=639.0 | E=8482.969 kJ | J_exact=0.213 kJ | margin=4.94 | t=0.028 s
+[EX7] seed=89 S=1 tier=B | L=639.0 | E=8482.969 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.027 s
+[EX7] seed=89 S=1 tier=C | L=639.0 | E=7618.972 kJ | J_exact=7140.008 kJ | margin=5.48e+04 | t=0.032 s
+[EX7] seed=89 S=1 tier=D | L=639.0 | E=7612.718 kJ | J_exact=7612.718 kJ | margin=5.8e+04 | t=0.031 s
+[EX7] seed=89 S=2 tier=A | L=639.0 | E=15717.363 kJ | J_exact=0.213 kJ | margin=6.64 | t=0.030 s
+[EX7] seed=89 S=2 tier=B | L=639.0 | E=15717.363 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.027 s
+[EX7] seed=89 S=2 tier=C | L=639.0 | E=14354.237 kJ | J_exact=13422.012 kJ | margin=1.07e+05 | t=0.032 s
+[EX7] seed=89 S=2 tier=D | L=639.0 | E=14339.623 kJ | J_exact=14339.623 kJ | margin=1.13e+05 | t=0.032 s
+[EX7] seed=97 S=0 tier=A | L=639.0 | E=2747.094 kJ | J_exact=0.213 kJ | margin=2.33 | t=0.027 s
+[EX7] seed=97 S=0 tier=B | L=639.0 | E=2747.094 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.028 s
+[EX7] seed=97 S=0 tier=C | L=639.0 | E=2489.313 kJ | J_exact=2337.309 kJ | margin=1.77e+04 | t=0.033 s
+[EX7] seed=97 S=0 tier=D | L=639.0 | E=2487.874 kJ | J_exact=2487.874 kJ | margin=1.88e+04 | t=0.034 s
+[EX7] seed=97 S=1 tier=A | L=639.0 | E=8020.278 kJ | J_exact=0.213 kJ | margin=2.78 | t=0.029 s
+[EX7] seed=97 S=1 tier=B | L=639.0 | E=8020.278 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.037 s
+[EX7] seed=97 S=1 tier=C | L=639.0 | E=7403.145 kJ | J_exact=6931.087 kJ | margin=5.48e+04 | t=0.035 s
+[EX7] seed=97 S=1 tier=D | L=639.0 | E=7398.642 kJ | J_exact=7398.642 kJ | margin=5.84e+04 | t=0.035 s
+[EX7] seed=97 S=2 tier=A | L=639.0 | E=14988.548 kJ | J_exact=0.213 kJ | margin=3.23 | t=0.028 s
+[EX7] seed=97 S=2 tier=B | L=639.0 | E=14988.548 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.027 s
+[EX7] seed=97 S=2 tier=C | L=639.0 | E=14010.525 kJ | J_exact=13091.744 kJ | margin=1.07e+05 | t=0.033 s
+[EX7] seed=97 S=2 tier=D | L=639.0 | E=14001.723 kJ | J_exact=14001.723 kJ | margin=1.14e+05 | t=0.032 s
+[EX7] seed=101 S=0 tier=A | L=639.0 | E=2950.943 kJ | J_exact=0.213 kJ | margin=2.9 | t=0.028 s
+[EX7] seed=101 S=0 tier=B | L=639.0 | E=2950.943 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=101 S=0 tier=C | L=639.0 | E=2708.149 kJ | J_exact=2558.240 kJ | margin=1.76e+04 | t=0.035 s
+[EX7] seed=101 S=0 tier=D | L=639.0 | E=2708.093 kJ | J_exact=2708.093 kJ | margin=1.88e+04 | t=0.032 s
+[EX7] seed=101 S=1 tier=A | L=639.0 | E=8507.527 kJ | J_exact=0.213 kJ | margin=4.14 | t=0.027 s
+[EX7] seed=101 S=1 tier=B | L=639.0 | E=8507.527 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.027 s
+[EX7] seed=101 S=1 tier=C | L=639.0 | E=7924.133 kJ | J_exact=7458.584 kJ | margin=5.47e+04 | t=0.033 s
+[EX7] seed=101 S=1 tier=D | L=639.0 | E=7923.960 kJ | J_exact=7923.960 kJ | margin=5.83e+04 | t=0.034 s
+[EX7] seed=101 S=2 tier=A | L=639.0 | E=15759.521 kJ | J_exact=0.213 kJ | margin=5.38 | t=0.028 s
+[EX7] seed=101 S=2 tier=B | L=639.0 | E=15759.521 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.027 s
+[EX7] seed=101 S=2 tier=C | L=639.0 | E=14831.589 kJ | J_exact=13925.476 kJ | margin=1.06e+05 | t=0.033 s
+[EX7] seed=101 S=2 tier=D | L=639.0 | E=14831.253 kJ | J_exact=14831.253 kJ | margin=1.14e+05 | t=0.033 s
+[EX7] seed=103 S=0 tier=A | L=639.0 | E=3115.161 kJ | J_exact=0.213 kJ | margin=2.57 | t=0.028 s
+[EX7] seed=103 S=0 tier=B | L=639.0 | E=3115.161 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.028 s
+[EX7] seed=103 S=0 tier=C | L=639.0 | E=2693.890 kJ | J_exact=2539.497 kJ | margin=1.76e+04 | t=0.034 s
+[EX7] seed=103 S=0 tier=D | L=639.0 | E=2691.601 kJ | J_exact=2691.601 kJ | margin=1.88e+04 | t=0.033 s
+[EX7] seed=103 S=1 tier=A | L=639.0 | E=8896.903 kJ | J_exact=0.213 kJ | margin=3.36 | t=0.028 s
+[EX7] seed=103 S=1 tier=B | L=639.0 | E=8896.903 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.028 s
+[EX7] seed=103 S=1 tier=C | L=639.0 | E=7893.280 kJ | J_exact=7413.803 kJ | margin=5.47e+04 | t=0.033 s
+[EX7] seed=103 S=1 tier=D | L=639.0 | E=7885.665 kJ | J_exact=7885.665 kJ | margin=5.82e+04 | t=0.033 s
+[EX7] seed=103 S=2 tier=A | L=639.0 | E=16370.658 kJ | J_exact=0.213 kJ | margin=4.15 | t=0.028 s
+[EX7] seed=103 S=2 tier=B | L=639.0 | E=16370.658 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.028 s
+[EX7] seed=103 S=2 tier=C | L=639.0 | E=14787.873 kJ | J_exact=13854.652 kJ | margin=1.06e+05 | t=0.033 s
+[EX7] seed=103 S=2 tier=D | L=639.0 | E=14772.296 kJ | J_exact=14772.296 kJ | margin=1.13e+05 | t=0.032 s
+[EX7] seed=107 S=0 tier=A | L=639.0 | E=2902.458 kJ | J_exact=0.213 kJ | margin=2.18 | t=0.028 s
+[EX7] seed=107 S=0 tier=B | L=639.0 | E=2902.458 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=107 S=0 tier=C | L=639.0 | E=2646.183 kJ | J_exact=2492.588 kJ | margin=1.76e+04 | t=0.035 s
+[EX7] seed=107 S=0 tier=D | L=639.0 | E=2646.182 kJ | J_exact=2646.182 kJ | margin=1.88e+04 | t=0.033 s
+[EX7] seed=107 S=1 tier=A | L=639.0 | E=8390.974 kJ | J_exact=0.213 kJ | margin=2.42 | t=0.028 s
+[EX7] seed=107 S=1 tier=B | L=639.0 | E=8390.974 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.028 s
+[EX7] seed=107 S=1 tier=C | L=639.0 | E=7778.758 kJ | J_exact=7301.760 kJ | margin=5.48e+04 | t=0.034 s
+[EX7] seed=107 S=1 tier=D | L=639.0 | E=7778.755 kJ | J_exact=7778.755 kJ | margin=5.83e+04 | t=0.033 s
+[EX7] seed=107 S=2 tier=A | L=639.0 | E=15574.051 kJ | J_exact=0.213 kJ | margin=2.67 | t=0.027 s
+[EX7] seed=107 S=2 tier=B | L=639.0 | E=15574.051 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.027 s
+[EX7] seed=107 S=2 tier=C | L=639.0 | E=14605.892 kJ | J_exact=13677.496 kJ | margin=1.07e+05 | t=0.032 s
+[EX7] seed=107 S=2 tier=D | L=639.0 | E=14605.887 kJ | J_exact=14605.887 kJ | margin=1.13e+05 | t=0.032 s
+[EX7] seed=109 S=0 tier=A | L=639.0 | E=2790.710 kJ | J_exact=0.213 kJ | margin=2.24 | t=0.027 s
+[EX7] seed=109 S=0 tier=B | L=639.0 | E=2790.710 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.028 s
+[EX7] seed=109 S=0 tier=C | L=639.0 | E=2528.118 kJ | J_exact=2375.943 kJ | margin=1.77e+04 | t=0.033 s
+[EX7] seed=109 S=0 tier=D | L=639.0 | E=2527.909 kJ | J_exact=2527.909 kJ | margin=1.88e+04 | t=0.034 s
+[EX7] seed=109 S=1 tier=A | L=639.0 | E=8121.341 kJ | J_exact=0.213 kJ | margin=2.58 | t=0.028 s
+[EX7] seed=109 S=1 tier=B | L=639.0 | E=8121.341 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.028 s
+[EX7] seed=109 S=1 tier=C | L=639.0 | E=7495.886 kJ | J_exact=7023.298 kJ | margin=5.48e+04 | t=0.033 s
+[EX7] seed=109 S=1 tier=D | L=639.0 | E=7495.236 kJ | J_exact=7495.236 kJ | margin=5.82e+04 | t=0.032 s
+[EX7] seed=109 S=2 tier=A | L=639.0 | E=15143.420 kJ | J_exact=0.213 kJ | margin=2.92 | t=0.027 s
+[EX7] seed=109 S=2 tier=B | L=639.0 | E=15143.420 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.027 s
+[EX7] seed=109 S=2 tier=C | L=639.0 | E=14157.251 kJ | J_exact=13237.437 kJ | margin=1.07e+05 | t=0.032 s
+[EX7] seed=109 S=2 tier=D | L=639.0 | E=14155.985 kJ | J_exact=14155.985 kJ | margin=1.13e+05 | t=0.032 s
+[EX7] seed=113 S=0 tier=A | L=639.0 | E=3079.608 kJ | J_exact=0.213 kJ | margin=2.16 | t=0.028 s
+[EX7] seed=113 S=0 tier=B | L=639.0 | E=3079.608 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=113 S=0 tier=C | L=639.0 | E=2854.609 kJ | J_exact=2700.799 kJ | margin=1.77e+04 | t=0.032 s
+[EX7] seed=113 S=0 tier=D | L=639.0 | E=2854.476 kJ | J_exact=2854.476 kJ | margin=1.88e+04 | t=0.031 s
+[EX7] seed=113 S=1 tier=A | L=639.0 | E=8814.185 kJ | J_exact=0.213 kJ | margin=2.39 | t=0.027 s
+[EX7] seed=113 S=1 tier=B | L=639.0 | E=8814.185 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.027 s
+[EX7] seed=113 S=1 tier=C | L=639.0 | E=8276.935 kJ | J_exact=7799.270 kJ | margin=5.48e+04 | t=0.033 s
+[EX7] seed=113 S=1 tier=D | L=639.0 | E=8276.524 kJ | J_exact=8276.524 kJ | margin=5.83e+04 | t=0.032 s
+[EX7] seed=113 S=2 tier=A | L=639.0 | E=16243.346 kJ | J_exact=0.213 kJ | margin=2.62 | t=0.027 s
+[EX7] seed=113 S=2 tier=B | L=639.0 | E=16243.346 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.029 s
+[EX7] seed=113 S=2 tier=C | L=639.0 | E=15394.136 kJ | J_exact=14464.440 kJ | margin=1.07e+05 | t=0.032 s
+[EX7] seed=113 S=2 tier=D | L=639.0 | E=15393.335 kJ | J_exact=15393.335 kJ | margin=1.13e+05 | t=0.031 s
+[EX7] seed=127 S=0 tier=A | L=639.0 | E=2954.167 kJ | J_exact=0.213 kJ | margin=2.52 | t=0.027 s
+[EX7] seed=127 S=0 tier=B | L=639.0 | E=2954.167 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=127 S=0 tier=C | L=639.0 | E=2625.638 kJ | J_exact=2472.125 kJ | margin=1.76e+04 | t=0.034 s
+[EX7] seed=127 S=0 tier=D | L=639.0 | E=2624.863 kJ | J_exact=2624.863 kJ | margin=1.88e+04 | t=0.033 s
+[EX7] seed=127 S=1 tier=A | L=639.0 | E=8510.582 kJ | J_exact=0.213 kJ | margin=3.23 | t=0.028 s
+[EX7] seed=127 S=1 tier=B | L=639.0 | E=8510.582 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.027 s
+[EX7] seed=127 S=1 tier=C | L=639.0 | E=7729.674 kJ | J_exact=7252.932 kJ | margin=5.48e+04 | t=0.038 s
+[EX7] seed=127 S=1 tier=D | L=639.0 | E=7726.231 kJ | J_exact=7726.231 kJ | margin=5.84e+04 | t=0.046 s
+[EX7] seed=127 S=2 tier=A | L=639.0 | E=15757.003 kJ | J_exact=0.213 kJ | margin=3.95 | t=0.027 s
+[EX7] seed=127 S=2 tier=B | L=639.0 | E=15757.003 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.028 s
+[EX7] seed=127 S=2 tier=C | L=639.0 | E=14528.265 kJ | J_exact=13600.367 kJ | margin=1.07e+05 | t=0.033 s
+[EX7] seed=127 S=2 tier=D | L=639.0 | E=14520.302 kJ | J_exact=14520.302 kJ | margin=1.14e+05 | t=0.033 s
+[EX7] seed=131 S=0 tier=A | L=639.0 | E=3011.275 kJ | J_exact=0.213 kJ | margin=2.67 | t=0.028 s
+[EX7] seed=131 S=0 tier=B | L=639.0 | E=3011.275 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.029 s
+[EX7] seed=131 S=0 tier=C | L=639.0 | E=2623.261 kJ | J_exact=2474.856 kJ | margin=1.76e+04 | t=0.033 s
+[EX7] seed=131 S=0 tier=D | L=639.0 | E=2622.301 kJ | J_exact=2622.301 kJ | margin=1.86e+04 | t=0.034 s
+[EX7] seed=131 S=1 tier=A | L=639.0 | E=8647.019 kJ | J_exact=0.213 kJ | margin=3.6 | t=0.027 s
+[EX7] seed=131 S=1 tier=B | L=639.0 | E=8647.019 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.027 s
+[EX7] seed=131 S=1 tier=C | L=639.0 | E=7720.367 kJ | J_exact=7259.486 kJ | margin=5.47e+04 | t=0.032 s
+[EX7] seed=131 S=1 tier=D | L=639.0 | E=7717.385 kJ | J_exact=7717.385 kJ | margin=5.78e+04 | t=0.032 s
+[EX7] seed=131 S=2 tier=A | L=639.0 | E=15972.785 kJ | J_exact=0.213 kJ | margin=4.53 | t=0.027 s
+[EX7] seed=131 S=2 tier=B | L=639.0 | E=15972.785 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.027 s
+[EX7] seed=131 S=2 tier=C | L=639.0 | E=14507.809 kJ | J_exact=13610.782 kJ | margin=1.07e+05 | t=0.034 s
+[EX7] seed=131 S=2 tier=D | L=639.0 | E=14502.005 kJ | J_exact=14502.005 kJ | margin=1.13e+05 | t=0.033 s
+[EX7] seed=137 S=0 tier=A | L=639.0 | E=2997.794 kJ | J_exact=0.213 kJ | margin=3.02 | t=0.029 s
+[EX7] seed=137 S=0 tier=B | L=639.0 | E=2997.794 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.025 s
+[EX7] seed=137 S=0 tier=C | L=639.0 | E=2583.115 kJ | J_exact=2425.996 kJ | margin=1.76e+04 | t=0.035 s
+[EX7] seed=137 S=0 tier=D | L=639.0 | E=2583.031 kJ | J_exact=2583.031 kJ | margin=1.88e+04 | t=0.035 s
+[EX7] seed=137 S=1 tier=A | L=639.0 | E=8622.593 kJ | J_exact=0.213 kJ | margin=4.43 | t=0.029 s
+[EX7] seed=137 S=1 tier=B | L=639.0 | E=8622.593 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.028 s
+[EX7] seed=137 S=1 tier=C | L=639.0 | E=7630.737 kJ | J_exact=7142.797 kJ | margin=5.48e+04 | t=0.033 s
+[EX7] seed=137 S=1 tier=D | L=639.0 | E=7630.478 kJ | J_exact=7630.478 kJ | margin=5.83e+04 | t=0.032 s
+[EX7] seed=137 S=2 tier=A | L=639.0 | E=15946.458 kJ | J_exact=0.213 kJ | margin=5.84 | t=0.027 s
+[EX7] seed=137 S=2 tier=B | L=639.0 | E=15946.458 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.027 s
+[EX7] seed=137 S=2 tier=C | L=639.0 | E=14375.991 kJ | J_exact=13426.298 kJ | margin=1.07e+05 | t=0.032 s
+[EX7] seed=137 S=2 tier=D | L=639.0 | E=14375.355 kJ | J_exact=14375.355 kJ | margin=1.13e+05 | t=0.032 s
+[EX7] seed=139 S=0 tier=A | L=639.0 | E=3144.657 kJ | J_exact=0.213 kJ | margin=2.03 | t=0.027 s
+[EX7] seed=139 S=0 tier=B | L=639.0 | E=3144.657 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.027 s
+[EX7] seed=139 S=0 tier=C | L=639.0 | E=2610.341 kJ | J_exact=2456.269 kJ | margin=1.77e+04 | t=0.032 s
+[EX7] seed=139 S=0 tier=D | L=639.0 | E=2610.244 kJ | J_exact=2610.244 kJ | margin=1.87e+04 | t=0.031 s
+[EX7] seed=139 S=1 tier=A | L=639.0 | E=8967.924 kJ | J_exact=0.213 kJ | margin=2.07 | t=0.027 s
+[EX7] seed=139 S=1 tier=B | L=639.0 | E=8967.924 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.028 s
+[EX7] seed=139 S=1 tier=C | L=639.0 | E=7693.730 kJ | J_exact=7215.252 kJ | margin=5.48e+04 | t=0.031 s
+[EX7] seed=139 S=1 tier=D | L=639.0 | E=7693.430 kJ | J_exact=7693.430 kJ | margin=5.82e+04 | t=0.032 s
+[EX7] seed=139 S=2 tier=A | L=639.0 | E=16483.852 kJ | J_exact=0.213 kJ | margin=2.11 | t=0.027 s
+[EX7] seed=139 S=2 tier=B | L=639.0 | E=16483.852 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.028 s
+[EX7] seed=139 S=2 tier=C | L=639.0 | E=14472.372 kJ | J_exact=13541.095 kJ | margin=1.07e+05 | t=0.035 s
+[EX7] seed=139 S=2 tier=D | L=639.0 | E=14471.788 kJ | J_exact=14471.788 kJ | margin=1.13e+05 | t=0.031 s
+[EX7] seed=149 S=0 tier=A | L=639.0 | E=2791.722 kJ | J_exact=0.213 kJ | margin=2.24 | t=0.028 s
+[EX7] seed=149 S=0 tier=B | L=639.0 | E=2791.722 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.030 s
+[EX7] seed=149 S=0 tier=C | L=639.0 | E=2587.001 kJ | J_exact=2435.453 kJ | margin=1.77e+04 | t=0.035 s
+[EX7] seed=149 S=0 tier=D | L=639.0 | E=2584.764 kJ | J_exact=2584.764 kJ | margin=1.88e+04 | t=0.035 s
+[EX7] seed=149 S=1 tier=A | L=639.0 | E=8127.540 kJ | J_exact=0.213 kJ | margin=2.58 | t=0.028 s
+[EX7] seed=149 S=1 tier=B | L=639.0 | E=8127.540 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.027 s
+[EX7] seed=149 S=1 tier=C | L=639.0 | E=7636.259 kJ | J_exact=7165.618 kJ | margin=5.48e+04 | t=0.033 s
+[EX7] seed=149 S=1 tier=D | L=639.0 | E=7628.775 kJ | J_exact=7628.775 kJ | margin=5.84e+04 | t=0.033 s
+[EX7] seed=149 S=2 tier=A | L=639.0 | E=15159.203 kJ | J_exact=0.213 kJ | margin=2.93 | t=0.028 s
+[EX7] seed=149 S=2 tier=B | L=639.0 | E=15159.203 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.028 s
+[EX7] seed=149 S=2 tier=C | L=639.0 | E=14378.775 kJ | J_exact=13462.749 kJ | margin=1.07e+05 | t=0.033 s
+[EX7] seed=149 S=2 tier=D | L=639.0 | E=14363.556 kJ | J_exact=14363.556 kJ | margin=1.14e+05 | t=0.034 s
+[EX7] seed=151 S=0 tier=A | L=639.0 | E=2863.141 kJ | J_exact=0.213 kJ | margin=2.19 | t=0.027 s
+[EX7] seed=151 S=0 tier=B | L=639.0 | E=2863.141 kJ | J_exact=1880.577 kJ | margin=1.77e+04 | t=0.028 s
+[EX7] seed=151 S=0 tier=C | L=639.0 | E=2625.586 kJ | J_exact=2471.411 kJ | margin=1.76e+04 | t=0.032 s
+[EX7] seed=151 S=0 tier=D | L=639.0 | E=2625.504 kJ | J_exact=2625.504 kJ | margin=1.87e+04 | t=0.031 s
+[EX7] seed=151 S=1 tier=A | L=639.0 | E=8295.472 kJ | J_exact=0.213 kJ | margin=2.44 | t=0.027 s
+[EX7] seed=151 S=1 tier=B | L=639.0 | E=8295.472 kJ | J_exact=5840.236 kJ | margin=5.48e+04 | t=0.027 s
+[EX7] seed=151 S=1 tier=C | L=639.0 | E=7730.132 kJ | J_exact=7251.333 kJ | margin=5.48e+04 | t=0.032 s
+[EX7] seed=151 S=1 tier=D | L=639.0 | E=7729.878 kJ | J_exact=7729.878 kJ | margin=5.82e+04 | t=0.033 s
+[EX7] seed=151 S=2 tier=A | L=639.0 | E=15420.531 kJ | J_exact=0.213 kJ | margin=2.7 | t=0.027 s
+[EX7] seed=151 S=2 tier=B | L=639.0 | E=15420.531 kJ | J_exact=11367.043 kJ | margin=1.07e+05 | t=0.030 s
+[EX7] seed=151 S=2 tier=C | L=639.0 | E=14529.911 kJ | J_exact=13598.008 kJ | margin=1.07e+05 | t=0.032 s
+[EX7] seed=151 S=2 tier=D | L=639.0 | E=14529.416 kJ | J_exact=14529.416 kJ | margin=1.13e+05 | t=0.032 s
+[EX9] seed=7 grade=1 fusion=No-Terrain | L=639.0 | E=14446.342 kJ | J_exact=13525.077 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=7 grade=1 fusion=Single-Factor | L=639.0 | E=14446.465 kJ | J_exact=13861.887 | margin=1.08e+05 | t=0.033 s
+[EX9] seed=7 grade=1 fusion=AHP | L=639.0 | E=14445.979 kJ | J_exact=14445.979 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=7 grade=2 fusion=No-Terrain | L=639.0 | E=14446.342 kJ | J_exact=13525.077 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=7 grade=2 fusion=Single-Factor | L=639.0 | E=14446.465 kJ | J_exact=13861.887 | margin=1.08e+05 | t=0.032 s
+[EX9] seed=7 grade=2 fusion=AHP | L=639.0 | E=14445.980 kJ | J_exact=14445.980 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=7 grade=3 fusion=No-Terrain | L=639.0 | E=14446.342 kJ | J_exact=13525.077 | margin=1.07e+05 | t=0.043 s
+[EX9] seed=7 grade=3 fusion=Single-Factor | L=639.0 | E=14446.465 kJ | J_exact=13861.887 | margin=1.08e+05 | t=0.033 s
+[EX9] seed=7 grade=3 fusion=AHP | L=639.0 | E=14445.980 kJ | J_exact=14445.980 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=7 grade=4 fusion=No-Terrain | L=639.0 | E=14446.342 kJ | J_exact=13525.077 | margin=1.06e+05 | t=0.032 s
+[EX9] seed=7 grade=4 fusion=Single-Factor | L=639.0 | E=14446.465 kJ | J_exact=13861.887 | margin=1.08e+05 | t=0.032 s
+[EX9] seed=7 grade=4 fusion=AHP | L=639.0 | E=14445.980 kJ | J_exact=14445.980 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=11 grade=1 fusion=No-Terrain | L=639.0 | E=14054.359 kJ | J_exact=13140.832 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=11 grade=1 fusion=Single-Factor | L=639.0 | E=14054.236 kJ | J_exact=13465.988 | margin=1.08e+05 | t=0.032 s
+[EX9] seed=11 grade=1 fusion=AHP | L=639.0 | E=14053.893 kJ | J_exact=14053.893 | margin=1.12e+05 | t=0.031 s
+[EX9] seed=11 grade=2 fusion=No-Terrain | L=639.0 | E=14054.358 kJ | J_exact=13140.831 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=11 grade=2 fusion=Single-Factor | L=639.0 | E=14054.235 kJ | J_exact=13465.987 | margin=1.08e+05 | t=0.031 s
+[EX9] seed=11 grade=2 fusion=AHP | L=639.0 | E=14053.892 kJ | J_exact=14053.892 | margin=1.12e+05 | t=0.033 s
+[EX9] seed=11 grade=3 fusion=No-Terrain | L=639.0 | E=14074.657 kJ | J_exact=13158.437 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=11 grade=3 fusion=Single-Factor | L=639.0 | E=14074.534 kJ | J_exact=13484.650 | margin=1.08e+05 | t=0.033 s
+[EX9] seed=11 grade=3 fusion=AHP | L=639.0 | E=14074.191 kJ | J_exact=14074.191 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=11 grade=4 fusion=No-Terrain | L=639.0 | E=14074.570 kJ | J_exact=13158.354 | margin=1.06e+05 | t=0.032 s
+[EX9] seed=11 grade=4 fusion=Single-Factor | L=639.0 | E=14074.447 kJ | J_exact=13484.566 | margin=1.08e+05 | t=0.032 s
+[EX9] seed=11 grade=4 fusion=AHP | L=639.0 | E=14074.104 kJ | J_exact=14074.104 | margin=1.13e+05 | t=0.033 s
+[EX9] seed=19 grade=1 fusion=No-Terrain | L=639.0 | E=14430.740 kJ | J_exact=13528.909 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=19 grade=1 fusion=Single-Factor | L=639.0 | E=14429.437 kJ | J_exact=13850.719 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=19 grade=1 fusion=AHP | L=639.0 | E=14429.437 kJ | J_exact=14429.437 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=19 grade=2 fusion=No-Terrain | L=639.0 | E=14436.682 kJ | J_exact=13534.860 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=19 grade=2 fusion=Single-Factor | L=639.0 | E=14435.379 kJ | J_exact=13856.668 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=19 grade=2 fusion=AHP | L=639.0 | E=14435.379 kJ | J_exact=14435.379 | margin=1.13e+05 | t=0.033 s
+[EX9] seed=19 grade=3 fusion=No-Terrain | L=639.0 | E=14445.978 kJ | J_exact=13538.075 | margin=1.06e+05 | t=0.032 s
+[EX9] seed=19 grade=3 fusion=Single-Factor | L=639.0 | E=14444.343 kJ | J_exact=13859.084 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=19 grade=3 fusion=AHP | L=639.0 | E=14444.002 kJ | J_exact=14444.002 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=19 grade=4 fusion=No-Terrain | L=639.0 | E=14445.978 kJ | J_exact=13538.075 | margin=1.06e+05 | t=0.032 s
+[EX9] seed=19 grade=4 fusion=Single-Factor | L=639.0 | E=14444.343 kJ | J_exact=13859.084 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=19 grade=4 fusion=AHP | L=639.0 | E=14444.002 kJ | J_exact=14444.002 | margin=1.13e+05 | t=0.033 s
+[EX9] seed=23 grade=1 fusion=No-Terrain | L=639.0 | E=14081.013 kJ | J_exact=13128.710 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=23 grade=1 fusion=Single-Factor | L=639.0 | E=14079.792 kJ | J_exact=13486.576 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=23 grade=1 fusion=AHP | L=639.0 | E=14079.736 kJ | J_exact=14079.736 | margin=1.14e+05 | t=0.032 s
+[EX9] seed=23 grade=2 fusion=No-Terrain | L=639.0 | E=14096.591 kJ | J_exact=13141.430 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=23 grade=2 fusion=Single-Factor | L=639.0 | E=14101.258 kJ | J_exact=13508.242 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=23 grade=2 fusion=AHP | L=639.0 | E=14095.842 kJ | J_exact=14095.842 | margin=1.14e+05 | t=0.031 s
+[EX9] seed=23 grade=3 fusion=No-Terrain | L=639.0 | E=14096.591 kJ | J_exact=13141.430 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=23 grade=3 fusion=Single-Factor | L=639.0 | E=14101.451 kJ | J_exact=13508.581 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=23 grade=3 fusion=AHP | L=639.0 | E=14095.842 kJ | J_exact=14095.842 | margin=1.14e+05 | t=0.032 s
+[EX9] seed=23 grade=4 fusion=No-Terrain | L=639.0 | E=14096.591 kJ | J_exact=13141.430 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=23 grade=4 fusion=Single-Factor | L=639.0 | E=14095.899 kJ | J_exact=13508.611 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=23 grade=4 fusion=AHP | L=639.0 | E=14095.842 kJ | J_exact=14095.842 | margin=1.14e+05 | t=0.032 s
+[EX9] seed=31 grade=1 fusion=No-Terrain | L=639.0 | E=14320.835 kJ | J_exact=13377.957 | margin=1.07e+05 | t=0.034 s
+[EX9] seed=31 grade=1 fusion=Single-Factor | L=639.0 | E=14317.156 kJ | J_exact=13723.420 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=31 grade=1 fusion=AHP | L=639.0 | E=14315.858 kJ | J_exact=14315.858 | margin=1.14e+05 | t=0.035 s
+[EX9] seed=31 grade=2 fusion=No-Terrain | L=639.0 | E=14320.835 kJ | J_exact=13377.957 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=31 grade=2 fusion=Single-Factor | L=639.0 | E=14317.156 kJ | J_exact=13723.420 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=31 grade=2 fusion=AHP | L=639.0 | E=14315.858 kJ | J_exact=14315.858 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=31 grade=3 fusion=No-Terrain | L=639.0 | E=14338.692 kJ | J_exact=13414.993 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=31 grade=3 fusion=Single-Factor | L=639.0 | E=14338.413 kJ | J_exact=13751.327 | margin=1.09e+05 | t=0.034 s
+[EX9] seed=31 grade=3 fusion=AHP | L=639.0 | E=14338.387 kJ | J_exact=14338.387 | margin=1.14e+05 | t=0.035 s
+[EX9] seed=31 grade=4 fusion=No-Terrain | L=639.0 | E=14338.692 kJ | J_exact=13414.993 | margin=1.07e+05 | t=0.035 s
+[EX9] seed=31 grade=4 fusion=Single-Factor | L=639.0 | E=14338.413 kJ | J_exact=13751.327 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=31 grade=4 fusion=AHP | L=639.0 | E=14338.387 kJ | J_exact=14338.387 | margin=1.14e+05 | t=0.033 s
+[EX9] seed=37 grade=1 fusion=No-Terrain | L=639.0 | E=14672.468 kJ | J_exact=13766.656 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=37 grade=1 fusion=Single-Factor | L=639.0 | E=14672.468 kJ | J_exact=14089.018 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=37 grade=1 fusion=AHP | L=639.0 | E=14672.468 kJ | J_exact=14672.468 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=37 grade=2 fusion=No-Terrain | L=639.0 | E=14687.257 kJ | J_exact=13776.018 | margin=1.07e+05 | t=0.034 s
+[EX9] seed=37 grade=2 fusion=Single-Factor | L=639.0 | E=14686.704 kJ | J_exact=14097.887 | margin=1.09e+05 | t=0.034 s
+[EX9] seed=37 grade=2 fusion=AHP | L=639.0 | E=14683.752 kJ | J_exact=14683.752 | margin=1.13e+05 | t=0.033 s
+[EX9] seed=37 grade=3 fusion=No-Terrain | L=639.0 | E=14719.635 kJ | J_exact=13829.033 | margin=1.06e+05 | t=0.034 s
+[EX9] seed=37 grade=3 fusion=Single-Factor | L=639.0 | E=14718.004 kJ | J_exact=14154.579 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=37 grade=3 fusion=AHP | L=639.0 | E=14718.003 kJ | J_exact=14718.003 | margin=1.13e+05 | t=0.034 s
+[EX9] seed=37 grade=4 fusion=No-Terrain | L=639.0 | E=14719.167 kJ | J_exact=13828.606 | margin=1.06e+05 | t=0.035 s
+[EX9] seed=37 grade=4 fusion=Single-Factor | L=639.0 | E=14718.004 kJ | J_exact=14154.579 | margin=1.09e+05 | t=0.050 s
+[EX9] seed=37 grade=4 fusion=AHP | L=639.0 | E=14717.991 kJ | J_exact=14717.991 | margin=1.13e+05 | t=0.033 s
+[EX9] seed=41 grade=1 fusion=No-Terrain | L=639.0 | E=14760.572 kJ | J_exact=13828.393 | margin=1.07e+05 | t=0.035 s
+[EX9] seed=41 grade=1 fusion=Single-Factor | L=639.0 | E=14760.616 kJ | J_exact=14156.945 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=41 grade=1 fusion=AHP | L=639.0 | E=14758.442 kJ | J_exact=14758.442 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=41 grade=2 fusion=No-Terrain | L=639.0 | E=14760.572 kJ | J_exact=13828.393 | margin=1.07e+05 | t=0.034 s
+[EX9] seed=41 grade=2 fusion=Single-Factor | L=639.0 | E=14760.616 kJ | J_exact=14156.945 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=41 grade=2 fusion=AHP | L=639.0 | E=14758.442 kJ | J_exact=14758.442 | margin=1.14e+05 | t=0.033 s
+[EX9] seed=41 grade=3 fusion=No-Terrain | L=639.0 | E=14760.572 kJ | J_exact=13828.393 | margin=1.07e+05 | t=0.034 s
+[EX9] seed=41 grade=3 fusion=Single-Factor | L=639.0 | E=14760.616 kJ | J_exact=14156.945 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=41 grade=3 fusion=AHP | L=639.0 | E=14758.442 kJ | J_exact=14758.442 | margin=1.14e+05 | t=0.033 s
+[EX9] seed=41 grade=4 fusion=No-Terrain | L=639.0 | E=14760.572 kJ | J_exact=13828.393 | margin=1.07e+05 | t=0.034 s
+[EX9] seed=41 grade=4 fusion=Single-Factor | L=639.0 | E=14760.616 kJ | J_exact=14156.945 | margin=1.09e+05 | t=0.034 s
+[EX9] seed=41 grade=4 fusion=AHP | L=639.0 | E=14758.442 kJ | J_exact=14758.442 | margin=1.14e+05 | t=0.034 s
+[EX9] seed=43 grade=1 fusion=No-Terrain | L=639.0 | E=14383.823 kJ | J_exact=13475.748 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=43 grade=1 fusion=Single-Factor | L=639.0 | E=14382.589 kJ | J_exact=13793.041 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=43 grade=1 fusion=AHP | L=639.0 | E=14380.783 kJ | J_exact=14380.783 | margin=1.13e+05 | t=0.031 s
+[EX9] seed=43 grade=2 fusion=No-Terrain | L=639.0 | E=14383.823 kJ | J_exact=13475.748 | margin=1.07e+05 | t=0.031 s
+[EX9] seed=43 grade=2 fusion=Single-Factor | L=639.0 | E=14382.589 kJ | J_exact=13793.041 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=43 grade=2 fusion=AHP | L=639.0 | E=14380.783 kJ | J_exact=14380.783 | margin=1.13e+05 | t=0.033 s
+[EX9] seed=43 grade=3 fusion=No-Terrain | L=639.0 | E=14383.823 kJ | J_exact=13475.748 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=43 grade=3 fusion=Single-Factor | L=639.0 | E=14382.589 kJ | J_exact=13793.041 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=43 grade=3 fusion=AHP | L=639.0 | E=14380.783 kJ | J_exact=14380.783 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=43 grade=4 fusion=No-Terrain | L=639.0 | E=14383.823 kJ | J_exact=13475.748 | margin=1.07e+05 | t=0.034 s
+[EX9] seed=43 grade=4 fusion=Single-Factor | L=639.0 | E=14382.589 kJ | J_exact=13793.041 | margin=1.09e+05 | t=0.037 s
+[EX9] seed=43 grade=4 fusion=AHP | L=639.0 | E=14380.783 kJ | J_exact=14380.783 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=47 grade=1 fusion=No-Terrain | L=639.0 | E=14468.675 kJ | J_exact=13554.199 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=47 grade=1 fusion=Single-Factor | L=639.0 | E=14469.285 kJ | J_exact=13879.949 | margin=1.08e+05 | t=0.033 s
+[EX9] seed=47 grade=1 fusion=AHP | L=639.0 | E=14454.188 kJ | J_exact=14454.188 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=47 grade=2 fusion=No-Terrain | L=639.0 | E=14468.675 kJ | J_exact=13554.199 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=47 grade=2 fusion=Single-Factor | L=639.0 | E=14469.285 kJ | J_exact=13879.949 | margin=1.08e+05 | t=0.032 s
+[EX9] seed=47 grade=2 fusion=AHP | L=639.0 | E=14454.188 kJ | J_exact=14454.188 | margin=1.13e+05 | t=0.034 s
+[EX9] seed=47 grade=3 fusion=No-Terrain | L=639.0 | E=14504.956 kJ | J_exact=13605.944 | margin=1.06e+05 | t=0.033 s
+[EX9] seed=47 grade=3 fusion=Single-Factor | L=639.0 | E=14504.149 kJ | J_exact=13925.698 | margin=1.08e+05 | t=0.032 s
+[EX9] seed=47 grade=3 fusion=AHP | L=639.0 | E=14504.073 kJ | J_exact=14504.073 | margin=1.14e+05 | t=0.032 s
+[EX9] seed=47 grade=4 fusion=No-Terrain | L=639.0 | E=14504.391 kJ | J_exact=13605.422 | margin=1.06e+05 | t=0.032 s
+[EX9] seed=47 grade=4 fusion=Single-Factor | L=639.0 | E=14503.603 kJ | J_exact=13925.174 | margin=1.08e+05 | t=0.032 s
+[EX9] seed=47 grade=4 fusion=AHP | L=639.0 | E=14503.526 kJ | J_exact=14503.526 | margin=1.14e+05 | t=0.033 s
+[EX9] seed=53 grade=1 fusion=No-Terrain | L=639.0 | E=14649.594 kJ | J_exact=13742.111 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=53 grade=1 fusion=Single-Factor | L=639.0 | E=14651.925 kJ | J_exact=14067.237 | margin=1.08e+05 | t=0.033 s
+[EX9] seed=53 grade=1 fusion=AHP | L=639.0 | E=14649.441 kJ | J_exact=14649.441 | margin=1.14e+05 | t=0.033 s
+[EX9] seed=53 grade=2 fusion=No-Terrain | L=639.0 | E=14656.058 kJ | J_exact=13745.913 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=53 grade=2 fusion=Single-Factor | L=639.0 | E=14651.925 kJ | J_exact=14067.237 | margin=1.08e+05 | t=0.032 s
+[EX9] seed=53 grade=2 fusion=AHP | L=639.0 | E=14651.344 kJ | J_exact=14651.344 | margin=1.14e+05 | t=0.032 s
+[EX9] seed=53 grade=3 fusion=No-Terrain | L=639.0 | E=14656.054 kJ | J_exact=13745.910 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=53 grade=3 fusion=Single-Factor | L=639.0 | E=14651.925 kJ | J_exact=14067.237 | margin=1.08e+05 | t=0.032 s
+[EX9] seed=53 grade=3 fusion=AHP | L=639.0 | E=14651.344 kJ | J_exact=14651.344 | margin=1.14e+05 | t=0.032 s
+[EX9] seed=53 grade=4 fusion=No-Terrain | L=639.0 | E=14656.050 kJ | J_exact=13745.907 | margin=1.06e+05 | t=0.034 s
+[EX9] seed=53 grade=4 fusion=Single-Factor | L=639.0 | E=14651.925 kJ | J_exact=14067.237 | margin=1.08e+05 | t=0.032 s
+[EX9] seed=53 grade=4 fusion=AHP | L=639.0 | E=14651.344 kJ | J_exact=14651.344 | margin=1.14e+05 | t=0.032 s
+[EX9] seed=59 grade=1 fusion=No-Terrain | L=639.0 | E=14486.286 kJ | J_exact=13555.329 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=59 grade=1 fusion=Single-Factor | L=639.0 | E=14483.108 kJ | J_exact=13904.921 | margin=1.09e+05 | t=0.031 s
+[EX9] seed=59 grade=1 fusion=AHP | L=639.0 | E=14483.108 kJ | J_exact=14483.108 | margin=1.11e+05 | t=0.031 s
+[EX9] seed=59 grade=2 fusion=No-Terrain | L=639.0 | E=14464.743 kJ | J_exact=13533.597 | margin=1.07e+05 | t=0.031 s
+[EX9] seed=59 grade=2 fusion=Single-Factor | L=639.0 | E=14464.743 kJ | J_exact=13884.116 | margin=1.09e+05 | t=0.031 s
+[EX9] seed=59 grade=2 fusion=AHP | L=639.0 | E=14464.743 kJ | J_exact=14464.743 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=59 grade=3 fusion=No-Terrain | L=639.0 | E=14483.947 kJ | J_exact=13552.792 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=59 grade=3 fusion=Single-Factor | L=639.0 | E=14483.947 kJ | J_exact=13903.288 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=59 grade=3 fusion=AHP | L=639.0 | E=14483.947 kJ | J_exact=14483.947 | margin=1.13e+05 | t=0.031 s
+[EX9] seed=59 grade=4 fusion=No-Terrain | L=639.0 | E=14482.827 kJ | J_exact=13551.697 | margin=1.06e+05 | t=0.033 s
+[EX9] seed=59 grade=4 fusion=Single-Factor | L=639.0 | E=14482.827 kJ | J_exact=13902.183 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=59 grade=4 fusion=AHP | L=639.0 | E=14482.827 kJ | J_exact=14482.827 | margin=1.13e+05 | t=0.037 s
+[EX9] seed=61 grade=1 fusion=No-Terrain | L=639.0 | E=14739.133 kJ | J_exact=13832.647 | margin=1.07e+05 | t=0.049 s
+[EX9] seed=61 grade=1 fusion=Single-Factor | L=639.0 | E=14738.825 kJ | J_exact=14157.384 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=61 grade=1 fusion=AHP | L=639.0 | E=14738.206 kJ | J_exact=14738.206 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=61 grade=2 fusion=No-Terrain | L=639.0 | E=14739.133 kJ | J_exact=13832.647 | margin=1.07e+05 | t=0.035 s
+[EX9] seed=61 grade=2 fusion=Single-Factor | L=639.0 | E=14738.825 kJ | J_exact=14157.384 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=61 grade=2 fusion=AHP | L=639.0 | E=14738.206 kJ | J_exact=14738.206 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=61 grade=3 fusion=No-Terrain | L=639.0 | E=14738.851 kJ | J_exact=13832.781 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=61 grade=3 fusion=Single-Factor | L=639.0 | E=14738.886 kJ | J_exact=14157.442 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=61 grade=3 fusion=AHP | L=639.0 | E=14738.267 kJ | J_exact=14738.267 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=61 grade=4 fusion=No-Terrain | L=639.0 | E=14733.147 kJ | J_exact=13826.900 | margin=1.06e+05 | t=0.032 s
+[EX9] seed=61 grade=4 fusion=Single-Factor | L=639.0 | E=14733.182 kJ | J_exact=14151.699 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=61 grade=4 fusion=AHP | L=639.0 | E=14732.561 kJ | J_exact=14732.561 | margin=1.13e+05 | t=0.033 s
+[EX9] seed=67 grade=1 fusion=No-Terrain | L=639.0 | E=14725.860 kJ | J_exact=13793.631 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=67 grade=1 fusion=Single-Factor | L=639.0 | E=14709.586 kJ | J_exact=14118.065 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=67 grade=1 fusion=AHP | L=639.0 | E=14708.205 kJ | J_exact=14708.205 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=67 grade=2 fusion=No-Terrain | L=639.0 | E=14698.827 kJ | J_exact=13786.029 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=67 grade=2 fusion=Single-Factor | L=639.0 | E=14695.442 kJ | J_exact=14102.771 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=67 grade=2 fusion=AHP | L=639.0 | E=14694.095 kJ | J_exact=14694.095 | margin=1.13e+05 | t=0.033 s
+[EX9] seed=67 grade=3 fusion=No-Terrain | L=639.0 | E=14769.069 kJ | J_exact=13834.948 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=67 grade=3 fusion=Single-Factor | L=639.0 | E=14771.596 kJ | J_exact=14155.073 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=67 grade=3 fusion=AHP | L=639.0 | E=14754.661 kJ | J_exact=14754.661 | margin=1.13e+05 | t=0.033 s
+[EX9] seed=67 grade=4 fusion=No-Terrain | L=639.0 | E=14769.069 kJ | J_exact=13834.948 | margin=1.06e+05 | t=0.034 s
+[EX9] seed=67 grade=4 fusion=Single-Factor | L=639.0 | E=14771.596 kJ | J_exact=14155.073 | margin=1.09e+05 | t=0.037 s
+[EX9] seed=67 grade=4 fusion=AHP | L=639.0 | E=14757.436 kJ | J_exact=14757.436 | margin=1.13e+05 | t=0.033 s
+[EX9] seed=71 grade=1 fusion=No-Terrain | L=639.0 | E=14603.281 kJ | J_exact=13688.722 | margin=1.07e+05 | t=0.034 s
+[EX9] seed=71 grade=1 fusion=Single-Factor | L=639.0 | E=14603.883 kJ | J_exact=14019.918 | margin=1.08e+05 | t=0.032 s
+[EX9] seed=71 grade=1 fusion=AHP | L=639.0 | E=14601.131 kJ | J_exact=14601.131 | margin=1.12e+05 | t=0.034 s
+[EX9] seed=71 grade=2 fusion=No-Terrain | L=639.0 | E=14603.281 kJ | J_exact=13688.722 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=71 grade=2 fusion=Single-Factor | L=639.0 | E=14603.883 kJ | J_exact=14019.918 | margin=1.08e+05 | t=0.032 s
+[EX9] seed=71 grade=2 fusion=AHP | L=639.0 | E=14601.131 kJ | J_exact=14601.131 | margin=1.14e+05 | t=0.032 s
+[EX9] seed=71 grade=3 fusion=No-Terrain | L=639.0 | E=14603.281 kJ | J_exact=13688.722 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=71 grade=3 fusion=Single-Factor | L=639.0 | E=14603.883 kJ | J_exact=14019.918 | margin=1.08e+05 | t=0.033 s
+[EX9] seed=71 grade=3 fusion=AHP | L=639.0 | E=14601.131 kJ | J_exact=14601.131 | margin=1.14e+05 | t=0.036 s
+[EX9] seed=71 grade=4 fusion=No-Terrain | L=639.0 | E=14603.281 kJ | J_exact=13688.722 | margin=1.07e+05 | t=0.037 s
+[EX9] seed=71 grade=4 fusion=Single-Factor | L=639.0 | E=14603.883 kJ | J_exact=14019.918 | margin=1.08e+05 | t=0.032 s
+[EX9] seed=71 grade=4 fusion=AHP | L=639.0 | E=14601.131 kJ | J_exact=14601.131 | margin=1.14e+05 | t=0.032 s
+[EX9] seed=73 grade=1 fusion=No-Terrain | L=639.0 | E=14730.671 kJ | J_exact=13829.973 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=73 grade=1 fusion=Single-Factor | L=639.0 | E=14730.561 kJ | J_exact=14150.596 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=73 grade=1 fusion=AHP | L=639.0 | E=14730.204 kJ | J_exact=14730.204 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=73 grade=2 fusion=No-Terrain | L=639.0 | E=14798.049 kJ | J_exact=13876.663 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=73 grade=2 fusion=Single-Factor | L=639.0 | E=14797.733 kJ | J_exact=14208.975 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=73 grade=2 fusion=AHP | L=639.0 | E=14790.105 kJ | J_exact=14790.105 | margin=1.13e+05 | t=0.033 s
+[EX9] seed=73 grade=3 fusion=No-Terrain | L=639.0 | E=14792.778 kJ | J_exact=13883.266 | margin=1.06e+05 | t=0.032 s
+[EX9] seed=73 grade=3 fusion=Single-Factor | L=639.0 | E=14792.521 kJ | J_exact=14213.769 | margin=1.09e+05 | t=0.034 s
+[EX9] seed=73 grade=3 fusion=AHP | L=639.0 | E=14792.314 kJ | J_exact=14792.314 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=73 grade=4 fusion=No-Terrain | L=639.0 | E=14794.946 kJ | J_exact=13885.458 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=73 grade=4 fusion=Single-Factor | L=639.0 | E=14794.689 kJ | J_exact=14215.952 | margin=1.09e+05 | t=0.034 s
+[EX9] seed=73 grade=4 fusion=AHP | L=639.0 | E=14794.482 kJ | J_exact=14794.482 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=79 grade=1 fusion=No-Terrain | L=639.0 | E=14367.584 kJ | J_exact=13419.102 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=79 grade=1 fusion=Single-Factor | L=639.0 | E=14367.022 kJ | J_exact=13771.276 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=79 grade=1 fusion=AHP | L=639.0 | E=14366.530 kJ | J_exact=14366.530 | margin=1.12e+05 | t=0.032 s
+[EX9] seed=79 grade=2 fusion=No-Terrain | L=639.0 | E=14404.308 kJ | J_exact=13456.117 | margin=1.07e+05 | t=0.034 s
+[EX9] seed=79 grade=2 fusion=Single-Factor | L=639.0 | E=14407.621 kJ | J_exact=13794.517 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=79 grade=2 fusion=AHP | L=639.0 | E=14403.296 kJ | J_exact=14403.296 | margin=1.13e+05 | t=0.034 s
+[EX9] seed=79 grade=3 fusion=No-Terrain | L=639.0 | E=14407.418 kJ | J_exact=13461.221 | margin=1.07e+05 | t=0.034 s
+[EX9] seed=79 grade=3 fusion=Single-Factor | L=639.0 | E=14407.621 kJ | J_exact=13794.517 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=79 grade=3 fusion=AHP | L=639.0 | E=14406.457 kJ | J_exact=14406.457 | margin=1.13e+05 | t=0.034 s
+[EX9] seed=79 grade=4 fusion=No-Terrain | L=639.0 | E=14407.418 kJ | J_exact=13461.221 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=79 grade=4 fusion=Single-Factor | L=639.0 | E=14407.621 kJ | J_exact=13794.517 | margin=1.09e+05 | t=0.036 s
+[EX9] seed=79 grade=4 fusion=AHP | L=639.0 | E=14406.458 kJ | J_exact=14406.458 | margin=1.13e+05 | t=0.051 s
+[EX9] seed=83 grade=1 fusion=No-Terrain | L=639.0 | E=14521.336 kJ | J_exact=13616.943 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=83 grade=1 fusion=Single-Factor | L=639.0 | E=14519.820 kJ | J_exact=13949.114 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=83 grade=1 fusion=AHP | L=639.0 | E=14519.785 kJ | J_exact=14519.785 | margin=1.14e+05 | t=0.032 s
+[EX9] seed=83 grade=2 fusion=No-Terrain | L=639.0 | E=14554.158 kJ | J_exact=13638.348 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=83 grade=2 fusion=Single-Factor | L=639.0 | E=14557.150 kJ | J_exact=13980.568 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=83 grade=2 fusion=AHP | L=639.0 | E=14553.314 kJ | J_exact=14553.314 | margin=1.14e+05 | t=0.032 s
+[EX9] seed=83 grade=3 fusion=No-Terrain | L=639.0 | E=14557.865 kJ | J_exact=13639.091 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=83 grade=3 fusion=Single-Factor | L=639.0 | E=14557.150 kJ | J_exact=13980.568 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=83 grade=3 fusion=AHP | L=639.0 | E=14557.115 kJ | J_exact=14557.115 | margin=1.14e+05 | t=0.033 s
+[EX9] seed=83 grade=4 fusion=No-Terrain | L=639.0 | E=14557.865 kJ | J_exact=13639.091 | margin=1.07e+05 | t=0.034 s
+[EX9] seed=83 grade=4 fusion=Single-Factor | L=639.0 | E=14557.150 kJ | J_exact=13980.568 | margin=1.09e+05 | t=0.036 s
+[EX9] seed=83 grade=4 fusion=AHP | L=639.0 | E=14557.115 kJ | J_exact=14557.115 | margin=1.14e+05 | t=0.032 s
+[EX9] seed=89 grade=1 fusion=No-Terrain | L=639.0 | E=14354.237 kJ | J_exact=13422.012 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=89 grade=1 fusion=Single-Factor | L=639.0 | E=14352.788 kJ | J_exact=13761.874 | margin=1.09e+05 | t=0.031 s
+[EX9] seed=89 grade=1 fusion=AHP | L=639.0 | E=14339.623 kJ | J_exact=14339.623 | margin=1.13e+05 | t=0.031 s
+[EX9] seed=89 grade=2 fusion=No-Terrain | L=639.0 | E=14355.846 kJ | J_exact=13431.256 | margin=1.06e+05 | t=0.033 s
+[EX9] seed=89 grade=2 fusion=Single-Factor | L=639.0 | E=14352.647 kJ | J_exact=13770.524 | margin=1.09e+05 | t=0.034 s
+[EX9] seed=89 grade=2 fusion=AHP | L=639.0 | E=14339.598 kJ | J_exact=14339.598 | margin=1.13e+05 | t=0.033 s
+[EX9] seed=89 grade=3 fusion=No-Terrain | L=639.0 | E=14355.816 kJ | J_exact=13431.229 | margin=1.07e+05 | t=0.035 s
+[EX9] seed=89 grade=3 fusion=Single-Factor | L=639.0 | E=14352.622 kJ | J_exact=13770.501 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=89 grade=3 fusion=AHP | L=639.0 | E=14339.574 kJ | J_exact=14339.574 | margin=1.13e+05 | t=0.034 s
+[EX9] seed=89 grade=4 fusion=No-Terrain | L=639.0 | E=14355.775 kJ | J_exact=13431.192 | margin=1.06e+05 | t=0.031 s
+[EX9] seed=89 grade=4 fusion=Single-Factor | L=639.0 | E=14352.589 kJ | J_exact=13770.469 | margin=1.09e+05 | t=0.031 s
+[EX9] seed=89 grade=4 fusion=AHP | L=639.0 | E=14339.540 kJ | J_exact=14339.540 | margin=1.13e+05 | t=0.031 s
+[EX9] seed=97 grade=1 fusion=No-Terrain | L=639.0 | E=14010.525 kJ | J_exact=13091.744 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=97 grade=1 fusion=Single-Factor | L=639.0 | E=14001.834 kJ | J_exact=13416.142 | margin=1.09e+05 | t=0.035 s
+[EX9] seed=97 grade=1 fusion=AHP | L=639.0 | E=14001.723 kJ | J_exact=14001.723 | margin=1.14e+05 | t=0.032 s
+[EX9] seed=97 grade=2 fusion=No-Terrain | L=639.0 | E=14035.650 kJ | J_exact=13105.155 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=97 grade=2 fusion=Single-Factor | L=639.0 | E=14014.617 kJ | J_exact=13433.754 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=97 grade=2 fusion=AHP | L=639.0 | E=14009.140 kJ | J_exact=14009.140 | margin=1.14e+05 | t=0.031 s
+[EX9] seed=97 grade=3 fusion=No-Terrain | L=639.0 | E=14035.650 kJ | J_exact=13105.155 | margin=1.07e+05 | t=0.034 s
+[EX9] seed=97 grade=3 fusion=Single-Factor | L=639.0 | E=14014.617 kJ | J_exact=13433.754 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=97 grade=3 fusion=AHP | L=639.0 | E=14009.140 kJ | J_exact=14009.140 | margin=1.14e+05 | t=0.032 s
+[EX9] seed=97 grade=4 fusion=No-Terrain | L=639.0 | E=14035.650 kJ | J_exact=13105.155 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=97 grade=4 fusion=Single-Factor | L=639.0 | E=14014.617 kJ | J_exact=13433.754 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=97 grade=4 fusion=AHP | L=639.0 | E=14009.140 kJ | J_exact=14009.140 | margin=1.14e+05 | t=0.033 s
+[EX9] seed=101 grade=1 fusion=No-Terrain | L=639.0 | E=14831.589 kJ | J_exact=13925.476 | margin=1.06e+05 | t=0.033 s
+[EX9] seed=101 grade=1 fusion=Single-Factor | L=639.0 | E=14831.553 kJ | J_exact=14269.411 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=101 grade=1 fusion=AHP | L=639.0 | E=14831.253 kJ | J_exact=14831.253 | margin=1.14e+05 | t=0.034 s
+[EX9] seed=101 grade=2 fusion=No-Terrain | L=639.0 | E=14831.439 kJ | J_exact=13925.406 | margin=1.06e+05 | t=0.032 s
+[EX9] seed=101 grade=2 fusion=Single-Factor | L=639.0 | E=14831.538 kJ | J_exact=14269.396 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=101 grade=2 fusion=AHP | L=639.0 | E=14831.163 kJ | J_exact=14831.163 | margin=1.14e+05 | t=0.034 s
+[EX9] seed=101 grade=3 fusion=No-Terrain | L=639.0 | E=14847.170 kJ | J_exact=13940.503 | margin=1.06e+05 | t=0.033 s
+[EX9] seed=101 grade=3 fusion=Single-Factor | L=639.0 | E=14850.481 kJ | J_exact=14282.968 | margin=1.09e+05 | t=0.035 s
+[EX9] seed=101 grade=3 fusion=AHP | L=639.0 | E=14846.616 kJ | J_exact=14846.616 | margin=1.14e+05 | t=0.032 s
+[EX9] seed=101 grade=4 fusion=No-Terrain | L=639.0 | E=14846.846 kJ | J_exact=13940.203 | margin=1.06e+05 | t=0.033 s
+[EX9] seed=101 grade=4 fusion=Single-Factor | L=639.0 | E=14850.481 kJ | J_exact=14282.968 | margin=1.09e+05 | t=0.034 s
+[EX9] seed=101 grade=4 fusion=AHP | L=639.0 | E=14846.292 kJ | J_exact=14846.292 | margin=1.14e+05 | t=0.034 s
+[EX9] seed=103 grade=1 fusion=No-Terrain | L=639.0 | E=14787.873 kJ | J_exact=13854.652 | margin=1.06e+05 | t=0.041 s
+[EX9] seed=103 grade=1 fusion=Single-Factor | L=639.0 | E=14778.924 kJ | J_exact=14196.236 | margin=1.08e+05 | t=0.037 s
+[EX9] seed=103 grade=1 fusion=AHP | L=639.0 | E=14772.296 kJ | J_exact=14772.296 | margin=1.13e+05 | t=0.036 s
+[EX9] seed=103 grade=2 fusion=No-Terrain | L=639.0 | E=14790.660 kJ | J_exact=13862.514 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=103 grade=2 fusion=Single-Factor | L=639.0 | E=14787.419 kJ | J_exact=14204.731 | margin=1.08e+05 | t=0.034 s
+[EX9] seed=103 grade=2 fusion=AHP | L=639.0 | E=14780.791 kJ | J_exact=14780.791 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=103 grade=3 fusion=No-Terrain | L=639.0 | E=14825.093 kJ | J_exact=13894.885 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=103 grade=3 fusion=Single-Factor | L=639.0 | E=14824.899 kJ | J_exact=14241.669 | margin=1.08e+05 | t=0.033 s
+[EX9] seed=103 grade=3 fusion=AHP | L=639.0 | E=14818.480 kJ | J_exact=14818.480 | margin=1.13e+05 | t=0.033 s
+[EX9] seed=103 grade=4 fusion=No-Terrain | L=639.0 | E=14845.190 kJ | J_exact=13914.998 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=103 grade=4 fusion=Single-Factor | L=639.0 | E=14844.997 kJ | J_exact=14261.776 | margin=1.08e+05 | t=0.033 s
+[EX9] seed=103 grade=4 fusion=AHP | L=639.0 | E=14838.638 kJ | J_exact=14838.638 | margin=1.13e+05 | t=0.034 s
+[EX9] seed=107 grade=1 fusion=No-Terrain | L=639.0 | E=14605.892 kJ | J_exact=13677.496 | margin=1.07e+05 | t=0.041 s
+[EX9] seed=107 grade=1 fusion=Single-Factor | L=639.0 | E=14605.978 kJ | J_exact=14018.368 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=107 grade=1 fusion=AHP | L=639.0 | E=14605.887 kJ | J_exact=14605.887 | margin=1.13e+05 | t=0.031 s
+[EX9] seed=107 grade=2 fusion=No-Terrain | L=639.0 | E=14678.672 kJ | J_exact=13762.052 | margin=1.07e+05 | t=0.032 s
+[EX9] seed=107 grade=2 fusion=Single-Factor | L=639.0 | E=14678.672 kJ | J_exact=14094.384 | margin=1.09e+05 | t=0.033 s
+[EX9] seed=107 grade=2 fusion=AHP | L=639.0 | E=14678.672 kJ | J_exact=14678.672 | margin=1.13e+05 | t=0.032 s
+[EX9] seed=107 grade=3 fusion=No-Terrain | L=639.0 | E=14682.287 kJ | J_exact=13765.649 | margin=1.07e+05 | t=0.033 s
+[EX9] seed=107 grade=3 fusion=Single-Factor | L=639.0 | E=14682.287 kJ | J_exact=14097.921 | margin=1.09e+05 | t=0.032 s
+[EX9] seed=107 grade=3 fusion=AHP | L=639.0 | E=14682.287 kJ | J_exact=14682.287 | margin=1.13e+05 | t=0.056 s
+[EX9] seed=107 grade=4 fusion=No-Terrain | L=639.0 | E=14682.233 kJ | J_exact=13765.598 | margin=1.06e+05 | t=0.090 s
+[EX9] seed=107 grade=4 fusion=Single-Factor | L=639.0 | E=14682.233 kJ | J_exact=14097.868 | margin=1.09e+05 | t=0.091 s
+[EX9] seed=107 grade=4 fusion=AHP | L=639.0 | E=14682.233 kJ | J_exact=14682.233 | margin=1.13e+05 | t=0.095 s
+[EX9] seed=109 grade=1 fusion=No-Terrain | L=639.0 | E=14157.251 kJ | J_exact=13237.437 | margin=1.07e+05 | t=0.099 s
+[EX9] seed=109 grade=1 fusion=Single-Factor | L=639.0 | E=14158.109 kJ | J_exact=13565.137 | margin=1.08e+05 | t=0.096 s
+[EX9] seed=109 grade=1 fusion=AHP | L=639.0 | E=14155.985 kJ | J_exact=14155.985 | margin=1.13e+05 | t=0.088 s
+[EX9] seed=109 grade=2 fusion=No-Terrain | L=639.0 | E=14157.251 kJ | J_exact=13237.437 | margin=1.07e+05 | t=0.087 s
+[EX9] seed=109 grade=2 fusion=Single-Factor | L=639.0 | E=14158.109 kJ | J_exact=13565.137 | margin=1.08e+05 | t=0.085 s
+[EX9] seed=109 grade=2 fusion=AHP | L=639.0 | E=14155.985 kJ | J_exact=14155.985 | margin=1.13e+05 | t=0.089 s
+[EX9] seed=109 grade=3 fusion=No-Terrain | L=639.0 | E=14157.251 kJ | J_exact=13237.437 | margin=1.06e+05 | t=0.084 s
+[EX9] seed=109 grade=3 fusion=Single-Factor | L=639.0 | E=14158.109 kJ | J_exact=13565.137 | margin=1.08e+05 | t=0.097 s
+[EX9] seed=109 grade=3 fusion=AHP | L=639.0 | E=14155.985 kJ | J_exact=14155.985 | margin=1.13e+05 | t=0.095 s
+[EX9] seed=109 grade=4 fusion=No-Terrain | L=639.0 | E=14157.251 kJ | J_exact=13237.437 | margin=1.06e+05 | t=0.090 s
+[EX9] seed=109 grade=4 fusion=Single-Factor | L=639.0 | E=14158.109 kJ | J_exact=13565.137 | margin=1.08e+05 | t=0.094 s
+[EX9] seed=109 grade=4 fusion=AHP | L=639.0 | E=14155.985 kJ | J_exact=14155.985 | margin=1.13e+05 | t=0.091 s
+[EX9] seed=113 grade=1 fusion=No-Terrain | L=639.0 | E=15394.136 kJ | J_exact=14464.440 | margin=1.07e+05 | t=0.096 s
+[EX9] seed=113 grade=1 fusion=Single-Factor | L=639.0 | E=15393.969 kJ | J_exact=14806.366 | margin=1.09e+05 | t=0.102 s
+[EX9] seed=113 grade=1 fusion=AHP | L=639.0 | E=15393.335 kJ | J_exact=15393.335 | margin=1.13e+05 | t=0.103 s
+[EX9] seed=113 grade=2 fusion=No-Terrain | L=639.0 | E=15422.236 kJ | J_exact=14499.526 | margin=1.07e+05 | t=0.087 s
+[EX9] seed=113 grade=2 fusion=Single-Factor | L=639.0 | E=15422.648 kJ | J_exact=14842.338 | margin=1.09e+05 | t=0.086 s
+[EX9] seed=113 grade=2 fusion=AHP | L=639.0 | E=15421.088 kJ | J_exact=15421.088 | margin=1.13e+05 | t=0.083 s
+[EX9] seed=113 grade=3 fusion=No-Terrain | L=639.0 | E=15422.236 kJ | J_exact=14499.526 | margin=1.07e+05 | t=0.087 s
+[EX9] seed=113 grade=3 fusion=Single-Factor | L=639.0 | E=15422.648 kJ | J_exact=14842.338 | margin=1.09e+05 | t=0.084 s
+[EX9] seed=113 grade=3 fusion=AHP | L=639.0 | E=15421.088 kJ | J_exact=15421.088 | margin=1.13e+05 | t=0.082 s
+[EX9] seed=113 grade=4 fusion=No-Terrain | L=639.0 | E=15422.236 kJ | J_exact=14499.526 | margin=1.06e+05 | t=0.086 s
+[EX9] seed=113 grade=4 fusion=Single-Factor | L=639.0 | E=15422.648 kJ | J_exact=14842.338 | margin=1.09e+05 | t=0.086 s
+[EX9] seed=113 grade=4 fusion=AHP | L=639.0 | E=15421.088 kJ | J_exact=15421.088 | margin=1.13e+05 | t=0.084 s
+[EX9] seed=127 grade=1 fusion=No-Terrain | L=639.0 | E=14528.265 kJ | J_exact=13600.367 | margin=1.07e+05 | t=0.089 s
+[EX9] seed=127 grade=1 fusion=Single-Factor | L=639.0 | E=14520.601 kJ | J_exact=13938.846 | margin=1.09e+05 | t=0.095 s
+[EX9] seed=127 grade=1 fusion=AHP | L=639.0 | E=14520.302 kJ | J_exact=14520.302 | margin=1.14e+05 | t=0.094 s
+[EX9] seed=127 grade=2 fusion=No-Terrain | L=639.0 | E=14526.761 kJ | J_exact=13603.753 | margin=1.07e+05 | t=0.092 s
+[EX9] seed=127 grade=2 fusion=Single-Factor | L=639.0 | E=14520.601 kJ | J_exact=13938.846 | margin=1.09e+05 | t=0.102 s
+[EX9] seed=127 grade=2 fusion=AHP | L=639.0 | E=14520.302 kJ | J_exact=14520.302 | margin=1.14e+05 | t=0.093 s
+[EX9] seed=127 grade=3 fusion=No-Terrain | L=639.0 | E=14526.761 kJ | J_exact=13603.753 | margin=1.06e+05 | t=0.092 s
+[EX9] seed=127 grade=3 fusion=Single-Factor | L=639.0 | E=14520.601 kJ | J_exact=13938.846 | margin=1.09e+05 | t=0.087 s
+[EX9] seed=127 grade=3 fusion=AHP | L=639.0 | E=14520.302 kJ | J_exact=14520.302 | margin=1.14e+05 | t=0.092 s
+[EX9] seed=127 grade=4 fusion=No-Terrain | L=639.0 | E=14526.761 kJ | J_exact=13603.753 | margin=1.07e+05 | t=0.092 s
+[EX9] seed=127 grade=4 fusion=Single-Factor | L=639.0 | E=14520.601 kJ | J_exact=13938.846 | margin=1.09e+05 | t=0.098 s
+[EX9] seed=127 grade=4 fusion=AHP | L=639.0 | E=14520.302 kJ | J_exact=14520.302 | margin=1.14e+05 | t=0.109 s
+[EX9] seed=131 grade=1 fusion=No-Terrain | L=639.0 | E=14507.809 kJ | J_exact=13610.782 | margin=1.07e+05 | t=0.109 s
+[EX9] seed=131 grade=1 fusion=Single-Factor | L=639.0 | E=14502.227 kJ | J_exact=13938.738 | margin=1.09e+05 | t=0.099 s
+[EX9] seed=131 grade=1 fusion=AHP | L=639.0 | E=14502.005 kJ | J_exact=14502.005 | margin=1.13e+05 | t=0.099 s
+[EX9] seed=131 grade=2 fusion=No-Terrain | L=639.0 | E=14543.632 kJ | J_exact=13663.936 | margin=1.07e+05 | t=0.094 s
+[EX9] seed=131 grade=2 fusion=Single-Factor | L=639.0 | E=14542.889 kJ | J_exact=13984.692 | margin=1.09e+05 | t=0.095 s
+[EX9] seed=131 grade=2 fusion=AHP | L=639.0 | E=14542.667 kJ | J_exact=14542.667 | margin=1.13e+05 | t=0.092 s
+[EX9] seed=131 grade=3 fusion=No-Terrain | L=639.0 | E=14549.776 kJ | J_exact=13670.456 | margin=1.06e+05 | t=0.087 s
+[EX9] seed=131 grade=3 fusion=Single-Factor | L=639.0 | E=14549.264 kJ | J_exact=13990.776 | margin=1.09e+05 | t=0.092 s
+[EX9] seed=131 grade=3 fusion=AHP | L=639.0 | E=14549.042 kJ | J_exact=14549.042 | margin=1.13e+05 | t=0.099 s
+[EX9] seed=131 grade=4 fusion=No-Terrain | L=639.0 | E=14549.663 kJ | J_exact=13670.350 | margin=1.07e+05 | t=0.098 s
+[EX9] seed=131 grade=4 fusion=Single-Factor | L=639.0 | E=14549.151 kJ | J_exact=13990.667 | margin=1.09e+05 | t=0.097 s
+[EX9] seed=131 grade=4 fusion=AHP | L=639.0 | E=14548.929 kJ | J_exact=14548.929 | margin=1.13e+05 | t=0.098 s
+[EX9] seed=137 grade=1 fusion=No-Terrain | L=639.0 | E=14375.991 kJ | J_exact=13426.298 | margin=1.07e+05 | t=0.092 s
+[EX9] seed=137 grade=1 fusion=Single-Factor | L=639.0 | E=14375.609 kJ | J_exact=13780.041 | margin=1.09e+05 | t=0.099 s
+[EX9] seed=137 grade=1 fusion=AHP | L=639.0 | E=14375.355 kJ | J_exact=14375.355 | margin=1.13e+05 | t=0.095 s
+[EX9] seed=137 grade=2 fusion=No-Terrain | L=639.0 | E=14375.973 kJ | J_exact=13428.724 | margin=1.07e+05 | t=0.092 s
+[EX9] seed=137 grade=2 fusion=Single-Factor | L=639.0 | E=14375.721 kJ | J_exact=13780.822 | margin=1.09e+05 | t=0.099 s
+[EX9] seed=137 grade=2 fusion=AHP | L=639.0 | E=14375.462 kJ | J_exact=14375.462 | margin=1.13e+05 | t=0.093 s
+[EX9] seed=137 grade=3 fusion=No-Terrain | L=639.0 | E=14375.979 kJ | J_exact=13428.730 | margin=1.07e+05 | t=0.086 s
+[EX9] seed=137 grade=3 fusion=Single-Factor | L=639.0 | E=14375.728 kJ | J_exact=13780.829 | margin=1.09e+05 | t=0.096 s
+[EX9] seed=137 grade=3 fusion=AHP | L=639.0 | E=14375.468 kJ | J_exact=14375.468 | margin=1.13e+05 | t=0.082 s
+[EX9] seed=137 grade=4 fusion=No-Terrain | L=639.0 | E=14375.986 kJ | J_exact=13428.736 | margin=1.07e+05 | t=0.090 s
+[EX9] seed=137 grade=4 fusion=Single-Factor | L=639.0 | E=14375.734 kJ | J_exact=13780.834 | margin=1.09e+05 | t=0.088 s
+[EX9] seed=137 grade=4 fusion=AHP | L=639.0 | E=14375.474 kJ | J_exact=14375.474 | margin=1.13e+05 | t=0.100 s
+[EX9] seed=139 grade=1 fusion=No-Terrain | L=639.0 | E=14472.372 kJ | J_exact=13541.095 | margin=1.07e+05 | t=0.089 s
+[EX9] seed=139 grade=1 fusion=Single-Factor | L=639.0 | E=14471.788 kJ | J_exact=13880.324 | margin=1.09e+05 | t=0.086 s
+[EX9] seed=139 grade=1 fusion=AHP | L=639.0 | E=14471.788 kJ | J_exact=14471.788 | margin=1.13e+05 | t=0.086 s
+[EX9] seed=139 grade=2 fusion=No-Terrain | L=639.0 | E=14494.299 kJ | J_exact=13563.246 | margin=1.07e+05 | t=0.082 s
+[EX9] seed=139 grade=2 fusion=Single-Factor | L=639.0 | E=14493.714 kJ | J_exact=13902.949 | margin=1.09e+05 | t=0.086 s
+[EX9] seed=139 grade=2 fusion=AHP | L=639.0 | E=14493.630 kJ | J_exact=14493.630 | margin=1.13e+05 | t=0.091 s
+[EX9] seed=139 grade=3 fusion=No-Terrain | L=639.0 | E=14494.268 kJ | J_exact=13563.218 | margin=1.06e+05 | t=0.093 s
+[EX9] seed=139 grade=3 fusion=Single-Factor | L=639.0 | E=14493.683 kJ | J_exact=13902.920 | margin=1.09e+05 | t=0.094 s
+[EX9] seed=139 grade=3 fusion=AHP | L=639.0 | E=14493.629 kJ | J_exact=14493.629 | margin=1.13e+05 | t=0.089 s
+[EX9] seed=139 grade=4 fusion=No-Terrain | L=639.0 | E=14494.226 kJ | J_exact=13563.179 | margin=1.07e+05 | t=0.098 s
+[EX9] seed=139 grade=4 fusion=Single-Factor | L=639.0 | E=14493.641 kJ | J_exact=13902.880 | margin=1.09e+05 | t=0.088 s
+[EX9] seed=139 grade=4 fusion=AHP | L=639.0 | E=14493.627 kJ | J_exact=14493.627 | margin=1.13e+05 | t=0.092 s
+[EX9] seed=149 grade=1 fusion=No-Terrain | L=639.0 | E=14378.775 kJ | J_exact=13462.749 | margin=1.07e+05 | t=0.093 s
+[EX9] seed=149 grade=1 fusion=Single-Factor | L=639.0 | E=14363.858 kJ | J_exact=13785.495 | margin=1.09e+05 | t=0.090 s
+[EX9] seed=149 grade=1 fusion=AHP | L=639.0 | E=14363.556 kJ | J_exact=14363.556 | margin=1.14e+05 | t=0.090 s
+[EX9] seed=149 grade=2 fusion=No-Terrain | L=639.0 | E=14378.775 kJ | J_exact=13462.749 | margin=1.07e+05 | t=0.089 s
+[EX9] seed=149 grade=2 fusion=Single-Factor | L=639.0 | E=14363.858 kJ | J_exact=13785.495 | margin=1.09e+05 | t=0.090 s
+[EX9] seed=149 grade=2 fusion=AHP | L=639.0 | E=14363.556 kJ | J_exact=14363.556 | margin=1.14e+05 | t=0.088 s
+[EX9] seed=149 grade=3 fusion=No-Terrain | L=639.0 | E=14378.775 kJ | J_exact=13462.749 | margin=1.07e+05 | t=0.089 s
+[EX9] seed=149 grade=3 fusion=Single-Factor | L=639.0 | E=14363.858 kJ | J_exact=13785.495 | margin=1.09e+05 | t=0.089 s
+[EX9] seed=149 grade=3 fusion=AHP | L=639.0 | E=14363.556 kJ | J_exact=14363.556 | margin=1.14e+05 | t=0.091 s
+[EX9] seed=149 grade=4 fusion=No-Terrain | L=639.0 | E=14378.775 kJ | J_exact=13462.749 | margin=1.07e+05 | t=0.086 s
+[EX9] seed=149 grade=4 fusion=Single-Factor | L=639.0 | E=14363.858 kJ | J_exact=13785.495 | margin=1.09e+05 | t=0.094 s
+[EX9] seed=149 grade=4 fusion=AHP | L=639.0 | E=14363.556 kJ | J_exact=14363.556 | margin=1.14e+05 | t=0.101 s
+[EX9] seed=151 grade=1 fusion=No-Terrain | L=639.0 | E=14529.911 kJ | J_exact=13598.008 | margin=1.07e+05 | t=0.091 s
+[EX9] seed=151 grade=1 fusion=Single-Factor | L=639.0 | E=14529.899 kJ | J_exact=13950.170 | margin=1.09e+05 | t=0.092 s
+[EX9] seed=151 grade=1 fusion=AHP | L=639.0 | E=14529.416 kJ | J_exact=14529.416 | margin=1.13e+05 | t=0.097 s
+[EX9] seed=151 grade=2 fusion=No-Terrain | L=639.0 | E=14529.912 kJ | J_exact=13598.009 | margin=1.07e+05 | t=0.094 s
+[EX9] seed=151 grade=2 fusion=Single-Factor | L=639.0 | E=14529.900 kJ | J_exact=13950.171 | margin=1.09e+05 | t=0.098 s
+[EX9] seed=151 grade=2 fusion=AHP | L=639.0 | E=14529.417 kJ | J_exact=14529.417 | margin=1.13e+05 | t=0.090 s
+[EX9] seed=151 grade=3 fusion=No-Terrain | L=639.0 | E=14529.914 kJ | J_exact=13598.010 | margin=1.07e+05 | t=0.089 s
+[EX9] seed=151 grade=3 fusion=Single-Factor | L=639.0 | E=14529.902 kJ | J_exact=13950.173 | margin=1.09e+05 | t=0.089 s
+[EX9] seed=151 grade=3 fusion=AHP | L=639.0 | E=14529.419 kJ | J_exact=14529.419 | margin=1.13e+05 | t=0.100 s
+[EX9] seed=151 grade=4 fusion=No-Terrain | L=639.0 | E=14529.915 kJ | J_exact=13598.012 | margin=1.06e+05 | t=0.095 s
+[EX9] seed=151 grade=4 fusion=Single-Factor | L=639.0 | E=14529.903 kJ | J_exact=13950.174 | margin=1.09e+05 | t=0.098 s
+[EX9] seed=151 grade=4 fusion=AHP | L=639.0 | E=14529.420 kJ | J_exact=14529.420 | margin=1.13e+05 | t=0.095 s
+
+===== summary =====
+[EXS] grade=1 | NT=14512.6±272.2 | SF=14510.1±272.5 | AHP=14508.3±272.5 kJ | AHP-SF=-1.80±3.62 (t=-2.72, AHP better 26/30) | AHP vs NT=+0.029% | L: NT639.0 SF639.0 AHP639.0 | hit=3/1/1
+[EXS] grade=2 | NT=14523.2±275.4 | SF=14521.4±276.7 | AHP=14518.7±277.1 kJ | AHP-SF=-2.72±3.75 (t=-3.97, AHP better 27/30) | AHP vs NT=+0.031% | L: NT639.0 SF639.0 AHP639.0 | hit=1/1/0
+[EXS] grade=3 | NT=14532.0±277.6 | SF=14530.6±279.2 | AHP=14528.3±279.2 kJ | AHP-SF=-2.24±3.94 (t=-3.12, AHP better 28/30) | AHP vs NT=+0.026% | L: NT639.0 SF639.0 AHP639.0 | hit=0/0/0
+[EXS] grade=4 | NT=14532.5±278.3 | SF=14530.9±280.2 | AHP=14528.9±279.9 kJ | AHP-SF=-1.97±3.56 (t=-3.03, AHP better 28/30) | AHP vs NT=+0.025% | L: NT639.0 SF639.0 AHP639.0 | hit=0/0/0
+
+# finished 2026-11-16 05:40:12 (41.1 s)

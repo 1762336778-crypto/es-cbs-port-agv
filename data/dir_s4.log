@@ -1,0 +1,106 @@
+=== dir tag=s4  seed idx 20..27 (共 8 个)  [d_cross=9.0 m, th_conflict_dir] ===
+=== 预算：max_time=120 s, max_nodes=2000；种子 = [101 103 107 109 113 127 131 137] ===
+seed=101  low   N=4   cbs    ok=1 E=     6.606 T=  265.00 mk=   96.00 nd=    4 nc=   3 yl=  0 to=0 t=   1.41 np=4
+seed=101  low   N=4   icbs   ok=1 E=     6.606 T=  265.00 mk=   96.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.81 np=4
+seed=101  low   N=4   pbs    ok=1 E=     6.606 T=  265.00 mk=   96.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.42 np=4
+seed=101  low   N=4   escbs  ok=1 E=     6.606 T=  265.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.66 np=4
+seed=101  mid   N=8   cbs    ok=1 E=    18.040 T=  650.00 mk=  132.00 nd=   47 nc=  46 yl=  0 to=0 t=  11.63 np=8
+seed=101  mid   N=8   icbs   ok=1 E=    18.040 T=  650.00 mk=  132.00 nd=   47 nc=  46 yl=  0 to=0 t=  11.47 np=8
+seed=101  mid   N=8   pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  139 nc= 138 yl=  0 to=1 t= 120.83 np=0
+seed=101  mid   N=8   escbs  ok=1 E=    18.040 T=  650.00 mk=  132.00 nd=    9 nc=   8 yl=  5 to=0 t=   2.69 np=8
+seed=101  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=   16 nc=  15 yl=  0 to=0 t=   4.72 np=0
+seed=101  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=   16 nc=  15 yl=  0 to=0 t=   4.70 np=0
+seed=101  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.77 np=0
+seed=101  low   N=12  escbs  ok=1 E=    40.804 T= 1988.20 mk=  476.80 nd=    6 nc=   5 yl=  4 to=0 t=   2.92 np=12
+   [seed 101 done, elapsed 164 s]
+seed=103  low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  776 nc= 775 yl=  0 to=1 t= 120.27 np=0
+seed=103  low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  786 nc= 785 yl=  0 to=1 t= 120.31 np=0
+seed=103  low   N=4   pbs    ok=1 E=     6.242 T=  267.00 mk=   96.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.30 np=4
+seed=103  low   N=4   escbs  ok=1 E=     6.242 T=  267.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.53 np=4
+seed=103  mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  608 nc= 607 yl=  0 to=1 t= 120.68 np=0
+seed=103  mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  655 nc= 654 yl=  0 to=1 t= 120.63 np=0
+seed=103  mid   N=8   pbs    ok=1 E=    17.764 T=  652.00 mk=  132.00 nd=    3 nc=   2 yl=  0 to=0 t=   2.49 np=8
+seed=103  mid   N=8   escbs  ok=1 E=    18.293 T=  652.00 mk=  132.00 nd=    6 nc=   5 yl=  4 to=0 t=   1.69 np=8
+seed=103  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=   10 nc=   9 yl=  0 to=0 t=   3.08 np=0
+seed=103  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=   10 nc=   9 yl=  0 to=0 t=   3.13 np=0
+seed=103  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.68 np=0
+seed=103  low   N=12  escbs  ok=1 E=    40.654 T= 1982.30 mk=  476.80 nd=    5 nc=   4 yl=  3 to=0 t=   2.30 np=12
+   [seed 103 done, elapsed 661 s]
+seed=107  low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  695 nc= 694 yl=  0 to=1 t= 120.28 np=0
+seed=107  low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  713 nc= 712 yl=  0 to=1 t= 120.44 np=0
+seed=107  low   N=4   pbs    ok=1 E=     6.296 T=  262.00 mk=   96.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.29 np=4
+seed=107  low   N=4   escbs  ok=1 E=     6.296 T=  262.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.54 np=4
+seed=107  mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  579 nc= 578 yl=  0 to=1 t= 120.72 np=0
+seed=107  mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  623 nc= 622 yl=  0 to=1 t= 120.69 np=0
+seed=107  mid   N=8   pbs    ok=1 E=    17.694 T=  647.00 mk=  132.00 nd=    2 nc=   1 yl=  0 to=0 t=   1.75 np=8
+seed=107  mid   N=8   escbs  ok=1 E=    17.694 T=  647.00 mk=  132.00 nd=    5 nc=   4 yl=  4 to=0 t=   1.50 np=8
+seed=107  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=   10 nc=   9 yl=  0 to=0 t=   2.99 np=0
+seed=107  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=   10 nc=   9 yl=  0 to=0 t=   2.98 np=0
+seed=107  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.66 np=0
+seed=107  low   N=12  escbs  ok=1 E=    40.176 T= 1980.30 mk=  476.80 nd=   12 nc=  11 yl=  3 to=0 t=   3.83 np=12
+   [seed 107 done, elapsed 1158 s]
+seed=109  low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  781 nc= 780 yl=  0 to=1 t= 120.37 np=0
+seed=109  low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  793 nc= 792 yl=  0 to=1 t= 120.24 np=0
+seed=109  low   N=4   pbs    ok=1 E=     6.058 T=  267.00 mk=   96.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.29 np=4
+seed=109  low   N=4   escbs  ok=1 E=     6.058 T=  267.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.51 np=4
+seed=109  mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  612 nc= 611 yl=  0 to=1 t= 120.76 np=0
+seed=109  mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  666 nc= 665 yl=  0 to=1 t= 120.62 np=0
+seed=109  mid   N=8   pbs    ok=1 E=    16.922 T=  652.00 mk=  132.00 nd=    2 nc=   1 yl=  0 to=0 t=   1.73 np=8
+seed=109  mid   N=8   escbs  ok=1 E=    16.922 T=  652.00 mk=  132.00 nd=    5 nc=   4 yl=  4 to=0 t=   1.55 np=8
+seed=109  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    4 nc=   3 yl=  0 to=0 t=   1.68 np=0
+seed=109  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    4 nc=   3 yl=  0 to=0 t=   1.76 np=0
+seed=109  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.69 np=0
+seed=109  low   N=12  escbs  ok=1 E=    38.686 T= 1982.30 mk=  476.80 nd=    6 nc=   5 yl=  4 to=0 t=   2.46 np=12
+   [seed 109 done, elapsed 1652 s]
+seed=113  low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  663 nc= 662 yl=  0 to=1 t= 120.42 np=0
+seed=113  low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  645 nc= 644 yl=  0 to=1 t= 120.37 np=0
+seed=113  low   N=4   pbs    ok=1 E=     6.542 T=  263.00 mk=   96.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.35 np=4
+seed=113  low   N=4   escbs  ok=1 E=     6.542 T=  263.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.59 np=4
+seed=113  mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  575 nc= 574 yl=  0 to=1 t= 120.82 np=0
+seed=113  mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  622 nc= 621 yl=  0 to=1 t= 120.61 np=0
+seed=113  mid   N=8   pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  135 nc= 134 yl=  0 to=1 t= 120.71 np=0
+seed=113  mid   N=8   escbs  ok=1 E=    18.318 T=  648.00 mk=  132.00 nd=    9 nc=   8 yl=  3 to=0 t=   2.61 np=8
+seed=113  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   1.19 np=0
+seed=113  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   1.20 np=0
+seed=113  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.72 np=0
+seed=113  low   N=12  escbs  ok=1 E=    41.704 T= 1980.30 mk=  476.80 nd=    4 nc=   3 yl=  3 to=0 t=   1.95 np=12
+   [seed 113 done, elapsed 2264 s]
+seed=127  low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  691 nc= 690 yl=  0 to=1 t= 120.30 np=0
+seed=127  low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  707 nc= 706 yl=  0 to=1 t= 120.26 np=0
+seed=127  low   N=4   pbs    ok=1 E=     6.106 T=  264.00 mk=   97.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.30 np=4
+seed=127  low   N=4   escbs  ok=1 E=     6.106 T=  264.00 mk=   97.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.53 np=4
+seed=127  mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  536 nc= 535 yl=  0 to=1 t= 120.66 np=0
+seed=127  mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  546 nc= 545 yl=  0 to=1 t= 120.90 np=0
+seed=127  mid   N=8   pbs    ok=1 E=    17.252 T=  649.00 mk=  132.00 nd=    2 nc=   1 yl=  0 to=0 t=   1.96 np=8
+seed=127  mid   N=8   escbs  ok=1 E=    17.252 T=  649.00 mk=  132.00 nd=    5 nc=   4 yl=  4 to=0 t=   1.57 np=8
+seed=127  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   1.23 np=0
+seed=127  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   1.19 np=0
+seed=127  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.77 np=0
+seed=127  low   N=12  escbs  ok=1 E=    39.469 T= 1980.30 mk=  476.80 nd=    4 nc=   3 yl=  3 to=0 t=   2.00 np=12
+   [seed 127 done, elapsed 2756 s]
+seed=131  low   N=4   cbs    ok=1 E=     6.475 T=  267.00 mk=   97.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.89 np=4
+seed=131  low   N=4   icbs   ok=1 E=     6.475 T=  267.00 mk=   97.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.90 np=4
+seed=131  low   N=4   pbs    ok=1 E=     6.475 T=  267.00 mk=   97.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.40 np=4
+seed=131  low   N=4   escbs  ok=1 E=     6.475 T=  267.00 mk=   97.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.57 np=4
+seed=131  mid   N=8   cbs    ok=1 E=    17.734 T=  652.00 mk=  132.00 nd=   14 nc=  13 yl=  0 to=0 t=   4.02 np=8
+seed=131  mid   N=8   icbs   ok=1 E=    17.734 T=  652.00 mk=  132.00 nd=   14 nc=  13 yl=  0 to=0 t=   4.25 np=8
+seed=131  mid   N=8   pbs    ok=1 E=    17.752 T=  652.00 mk=  132.00 nd=    1 nc=   0 yl=  0 to=0 t=   1.09 np=8
+seed=131  mid   N=8   escbs  ok=1 E=    17.734 T=  652.00 mk=  132.00 nd=    6 nc=   5 yl=  4 to=0 t=   2.17 np=8
+seed=131  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   1.27 np=0
+seed=131  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   1.37 np=0
+seed=131  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.87 np=0
+seed=131  low   N=12  escbs  ok=1 E=    40.319 T= 1986.30 mk=  476.80 nd=    4 nc=   3 yl=  3 to=0 t=   2.36 np=12
+   [seed 131 done, elapsed 2777 s]
+seed=137  low   N=4   cbs    ok=1 E=     6.278 T=  270.00 mk=   97.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.80 np=4
+seed=137  low   N=4   icbs   ok=1 E=     6.278 T=  270.00 mk=   97.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.84 np=4
+seed=137  low   N=4   pbs    ok=1 E=     6.278 T=  270.00 mk=   97.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.37 np=4
+seed=137  low   N=4   escbs  ok=1 E=     6.278 T=  270.00 mk=   97.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.69 np=4
+seed=137  mid   N=8   cbs    ok=1 E=    17.652 T=  655.00 mk=  132.00 nd=    8 nc=   7 yl=  0 to=0 t=   2.47 np=8
+seed=137  mid   N=8   icbs   ok=1 E=    17.652 T=  655.00 mk=  132.00 nd=    8 nc=   7 yl=  0 to=0 t=   2.52 np=8
+seed=137  mid   N=8   pbs    ok=1 E=    17.652 T=  655.00 mk=  132.00 nd=    1 nc=   0 yl=  0 to=0 t=   1.10 np=8
+seed=137  mid   N=8   escbs  ok=1 E=    17.652 T=  655.00 mk=  132.00 nd=    5 nc=   4 yl=  4 to=0 t=   1.78 np=8
+seed=137  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   1.32 np=0
+seed=137  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   1.37 np=0
+seed=137  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.87 np=0
+seed=137  low   N=12  escbs  ok=1 E=    39.765 T= 1986.30 mk=  476.80 nd=    4 nc=   3 yl=  3 to=0 t=   1.84 np=12
+   [seed 137 done, elapsed 2794 s]

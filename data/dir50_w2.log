@@ -1,0 +1,7 @@
+=== dir50 tag=w2  seed idx 13..24 (共 12 个)  [d_cross=9.0 m, th_conflict_dir] ===
+=== 预算：max_time=120 s, max_nodes=2000；种子 = [67 71 73 79 83 89 97 101 103 107 109 113] ===
+seed=67   low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  987 nc= 986 yl=  0 to=1 t= 120.66 np=0
+[resume] 已有 1 条记录，续跑
+seed=67   low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  889 nc= 888 yl=  0 to=1 t= 120.86 np=0
+seed=67   low   N=4   pbs    ok=1 E=     6.472 T=  262.00 mk=   96.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.34 np=4
+seed=67   low   N=4   escbs  ok=1 E=     6.472 T=  262.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.50 np=4

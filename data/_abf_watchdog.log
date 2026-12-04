@@ -1,0 +1,114 @@
+﻿[2026-11-24 08:31:57] watchdog started
+[2026-11-24 08:31:57] f2 stalled at 5/25, restarting
+[2026-11-24 08:31:57] start f2 seeds 26-50 pid=27764
+[2026-11-24 08:36:22] f2 stalled at 10/25, restarting
+[2026-11-24 08:36:22] start f2 seeds 26-50 pid=11856
+[2026-11-24 08:40:47] f2 stalled at 15/25, restarting
+[2026-11-24 08:40:47] start f2 seeds 26-50 pid=11344
+[2026-11-24 08:48:30] watchdog started
+[2026-11-24 08:53:14] watchdog started
+[2026-11-24 08:53:14] f2 stalled at 5/25, restarting
+[2026-11-24 08:53:14] start f2 seeds 26-50 pid=28076
+[2026-11-24 08:57:39] f2 stalled at 5/25, restarting
+[2026-11-24 08:57:39] start f2 seeds 26-50 pid=15472
+[2026-11-24 09:02:04] f2 stalled at 5/25, restarting
+[2026-11-24 09:02:04] start f2 seeds 26-50 pid=28240
+[2026-11-24 09:06:29] f2 stalled at 5/25, restarting
+[2026-11-24 09:06:29] start f2 seeds 26-50 pid=16992
+[2026-11-24 09:10:54] f2 stalled at 5/25, restarting
+[2026-11-24 09:10:54] start f2 seeds 26-50 pid=30388
+[2026-11-24 09:15:19] f2 stalled at 5/25, restarting
+[2026-11-24 09:15:19] start f2 seeds 26-50 pid=15832
+[2026-11-24 09:19:44] f2 stalled at 5/25, restarting
+[2026-11-24 09:19:44] start f2 seeds 26-50 pid=12608
+[2026-11-24 09:24:09] f2 stalled at 5/25, restarting
+[2026-11-24 09:24:09] start f2 seeds 26-50 pid=27752
+[2026-11-24 09:28:34] f2 stalled at 5/25, restarting
+[2026-11-24 09:28:34] start f2 seeds 26-50 pid=30388
+[2026-11-24 09:32:59] f2 stalled at 5/25, restarting
+[2026-11-24 09:32:59] start f2 seeds 26-50 pid=28244
+[2026-11-24 09:37:24] f2 stalled at 5/25, restarting
+[2026-11-24 09:37:24] start f2 seeds 26-50 pid=2600
+[2026-11-24 09:41:49] f2 stalled at 5/25, restarting
+[2026-11-24 09:41:49] start f2 seeds 26-50 pid=4592
+[2026-11-24 09:46:14] f2 stalled at 5/25, restarting
+[2026-11-24 09:46:14] start f2 seeds 26-50 pid=25000
+[2026-11-24 09:50:39] f2 stalled at 5/25, restarting
+[2026-11-24 09:50:39] start f2 seeds 26-50 pid=27112
+[2026-11-24 09:55:04] f2 stalled at 5/25, restarting
+[2026-11-24 09:55:04] start f2 seeds 26-50 pid=26800
+[2026-11-24 09:59:30] f2 stalled at 5/25, restarting
+[2026-11-24 09:59:30] start f2 seeds 26-50 pid=27828
+[2026-11-24 10:03:55] f2 stalled at 5/25, restarting
+[2026-11-24 10:03:55] start f2 seeds 26-50 pid=24852
+[2026-11-24 10:08:20] f2 stalled at 5/25, restarting
+[2026-11-24 10:08:20] start f2 seeds 26-50 pid=24864
+[2026-11-24 10:12:45] f2 stalled at 5/25, restarting
+[2026-11-24 10:12:45] start f2 seeds 26-50 pid=15628
+[2026-11-24 10:17:10] f2 stalled at 5/25, restarting
+[2026-11-24 10:17:10] start f2 seeds 26-50 pid=6400
+[2026-11-24 10:17:57] watchdog v2 started (restart only when no MATLAB alive)
+[2026-11-24 10:17:57] f1 has 25/25 seeds
+[2026-11-24 10:17:57] f2 has 5/25 seeds
+[2026-11-24 10:17:57] no MATLAB alive; f2 has 5/25 -> restarting
+[2026-11-24 10:17:57] start f2 seeds 26-50 pid=31092
+[2026-11-24 10:19:23] watchdog v2 started (restart only when no MATLAB alive)
+[2026-11-24 10:19:23] f3 has 0/20 seeds
+[2026-11-24 10:23:35] f2 stalled at 5/25, restarting
+[2026-11-24 10:23:35] start f2 seeds 26-50 pid=24144
+[2026-11-24 10:33:22] f1 log idle 46 min, but MATLAB is alive
+[2026-11-24 10:34:52] f1 log idle 48 min, but MATLAB is alive
+[2026-11-24 10:36:22] f1 log idle 49 min, but MATLAB is alive
+[2026-11-24 10:37:52] f1 log idle 51 min, but MATLAB is alive
+[2026-11-24 10:39:22] f1 log idle 52 min, but MATLAB is alive
+[2026-11-24 10:40:52] f1 log idle 54 min, but MATLAB is alive
+[2026-11-24 10:42:23] f1 log idle 55 min, but MATLAB is alive
+[2026-11-24 10:43:53] f1 log idle 57 min, but MATLAB is alive
+[2026-11-24 10:45:23] f1 log idle 58 min, but MATLAB is alive
+[2026-11-24 10:46:53] f1 log idle 60 min, but MATLAB is alive
+[2026-11-24 10:48:23] f1 log idle 61 min, but MATLAB is alive
+[2026-11-24 10:49:53] f1 log idle 63 min, but MATLAB is alive
+[2026-11-24 10:51:23] f1 log idle 64 min, but MATLAB is alive
+[2026-11-24 10:52:53] f1 log idle 66 min, but MATLAB is alive
+[2026-11-24 10:54:23] f1 log idle 67 min, but MATLAB is alive
+[2026-11-24 10:55:53] f1 log idle 69 min, but MATLAB is alive
+[2026-11-24 10:57:23] f1 log idle 70 min, but MATLAB is alive
+[2026-11-24 10:58:53] f1 log idle 72 min, but MATLAB is alive
+[2026-11-24 11:00:23] f1 log idle 73 min, but MATLAB is alive
+[2026-11-24 11:01:53] f1 log idle 75 min, but MATLAB is alive
+[2026-11-24 11:03:23] f1 log idle 76 min, but MATLAB is alive
+[2026-11-24 11:04:53] f1 log idle 78 min, but MATLAB is alive
+[2026-11-24 11:06:23] f1 log idle 79 min, but MATLAB is alive
+[2026-11-24 11:07:53] f1 log idle 81 min, but MATLAB is alive
+[2026-11-24 11:09:23] f1 log idle 82 min, but MATLAB is alive
+[2026-11-24 11:10:54] f1 log idle 84 min, but MATLAB is alive
+[2026-11-24 11:12:24] f1 log idle 85 min, but MATLAB is alive
+[2026-11-24 11:13:54] f1 log idle 87 min, but MATLAB is alive
+[2026-11-24 11:15:24] f1 log idle 88 min, but MATLAB is alive
+[2026-11-24 11:16:54] f1 log idle 90 min, but MATLAB is alive
+[2026-11-24 11:18:24] f1 log idle 91 min, but MATLAB is alive
+[2026-11-24 11:19:54] f1 log idle 93 min, but MATLAB is alive
+[2026-11-24 11:21:24] f1 log idle 94 min, but MATLAB is alive
+[2026-11-24 11:22:54] f1 log idle 96 min, but MATLAB is alive
+[2026-11-24 11:24:24] f1 log idle 97 min, but MATLAB is alive
+[2026-11-24 11:25:54] f1 log idle 99 min, but MATLAB is alive
+[2026-11-24 11:27:24] f1 log idle 100 min, but MATLAB is alive
+[2026-11-24 11:28:54] f1 log idle 102 min, but MATLAB is alive
+[2026-11-24 11:30:24] f1 log idle 103 min, but MATLAB is alive
+[2026-11-24 11:31:54] f1 log idle 105 min, but MATLAB is alive
+[2026-11-24 11:33:24] f1 log idle 106 min, but MATLAB is alive
+[2026-11-24 11:34:54] f1 log idle 108 min, but MATLAB is alive
+[2026-11-24 11:36:24] f1 log idle 109 min, but MATLAB is alive
+[2026-11-24 11:37:55] f1 log idle 111 min, but MATLAB is alive
+[2026-11-24 11:39:25] f1 log idle 112 min, but MATLAB is alive
+[2026-11-24 11:40:55] f1 log idle 114 min, but MATLAB is alive
+[2026-11-24 11:42:25] f1 log idle 115 min, but MATLAB is alive
+[2026-11-24 11:43:55] f1 log idle 117 min, but MATLAB is alive
+[2026-11-24 11:45:25] f1 log idle 118 min, but MATLAB is alive
+[2026-11-24 11:46:55] f1 log idle 120 min, but MATLAB is alive
+[2026-11-24 11:47:55] all shards complete, watchdog exiting
+[2026-11-24 11:48:25] f1 log idle 121 min, but MATLAB is alive
+[2026-11-24 11:49:55] f1 log idle 123 min, but MATLAB is alive
+[2026-11-24 11:51:25] f1 log idle 124 min, but MATLAB is alive
+[2026-11-24 11:52:02] all shards complete, watchdog exiting
+[2026-11-24 11:52:55] all shards complete, watchdog exiting

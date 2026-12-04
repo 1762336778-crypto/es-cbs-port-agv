@@ -1,0 +1,6 @@
+=== dir50 tag=w1  seed idx 1..6 (共 6 个)  [d_cross=9.0 m, th_conflict_dir] ===
+=== 预算：max_time=120 s, max_nodes=2000；种子 = [7 11 19 23 31 37] ===
+seed=7    low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  956 nc= 955 yl=  0 to=1 t= 120.65 np=0
+seed=7    low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  929 nc= 928 yl=  0 to=1 t= 120.22 np=0
+seed=7    low   N=4   pbs    ok=1 E=     6.127 T=  263.00 mk=   96.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.36 np=4
+seed=7    low   N=4   escbs  ok=1 E=     6.127 T=  263.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.47 np=4

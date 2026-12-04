@@ -1,0 +1,151 @@
+=== fp_ecbs50 tag=a  seed idx 1..50 (50 个) ===
+seed=7    low   N=4   ecbs ok=1 E=     6.127 T=  263.00 mk=   96.00 nd=    3 np=4 t=   0.58
+seed=7    mid   N=8   ecbs ok=1 E=    17.273 T=  648.00 mk=  132.00 nd=   10 np=8 t=   1.15
+   [seed 7 done, elapsed 2 s]
+seed=11   low   N=4   ecbs ok=1 E=     5.652 T=  262.00 mk=   96.00 nd=    3 np=4 t=   0.20
+seed=11   mid   N=8   ecbs ok=1 E=    16.892 T=  647.00 mk=  132.00 nd=    8 np=8 t=   0.85
+   [seed 11 done, elapsed 3 s]
+seed=19   low   N=4   ecbs ok=1 E=     6.188 T=  270.00 mk=   98.00 nd=    3 np=4 t=   0.22
+seed=19   mid   N=8   ecbs ok=1 E=    18.070 T=  655.00 mk=  132.00 nd=    8 np=8 t=   0.88
+   [seed 19 done, elapsed 4 s]
+seed=23   low   N=4   ecbs ok=1 E=     6.321 T=  266.00 mk=   96.00 nd=    3 np=4 t=   0.21
+seed=23   mid   N=8   ecbs ok=1 E=    17.363 T=  651.00 mk=  132.00 nd=    5 np=8 t=   0.58
+   [seed 23 done, elapsed 5 s]
+seed=31   low   N=4   ecbs ok=1 E=     5.949 T=  264.00 mk=   96.00 nd=    3 np=4 t=   0.20
+seed=31   mid   N=8   ecbs ok=1 E=    17.023 T=  649.00 mk=  132.00 nd=    8 np=8 t=   0.88
+   [seed 31 done, elapsed 6 s]
+seed=37   low   N=4   ecbs ok=1 E=     6.406 T=  266.00 mk=   98.00 nd=    3 np=4 t=   0.22
+seed=37   mid   N=8   ecbs ok=1 E=    17.763 T=  651.00 mk=  132.00 nd=    6 np=8 t=   0.68
+   [seed 37 done, elapsed 7 s]
+seed=41   low   N=4   ecbs ok=1 E=     6.279 T=  265.00 mk=   96.00 nd=    3 np=4 t=   0.20
+seed=41   mid   N=8   ecbs ok=1 E=    18.024 T=  650.00 mk=  132.00 nd=    5 np=8 t=   0.58
+   [seed 41 done, elapsed 8 s]
+seed=43   low   N=4   ecbs ok=1 E=     6.156 T=  262.00 mk=   96.00 nd=    3 np=4 t=   0.20
+seed=43   mid   N=8   ecbs ok=1 E=    17.333 T=  647.00 mk=  132.00 nd=    5 np=8 t=   0.57
+   [seed 43 done, elapsed 9 s]
+seed=47   low   N=4   ecbs ok=1 E=     6.333 T=  262.00 mk=   96.00 nd=    3 np=4 t=   0.21
+seed=47   mid   N=8   ecbs ok=1 E=    17.607 T=  647.00 mk=  132.00 nd=    9 np=8 t=   0.98
+   [seed 47 done, elapsed 10 s]
+seed=53   low   N=4   ecbs ok=1 E=     6.516 T=  268.00 mk=   98.00 nd=    3 np=4 t=   0.21
+seed=53   mid   N=8   ecbs ok=1 E=    18.375 T=  654.00 mk=  133.00 nd=    5 np=8 t=   0.60
+   [seed 53 done, elapsed 11 s]
+seed=59   low   N=4   ecbs ok=1 E=     6.607 T=  264.00 mk=   96.00 nd=    3 np=4 t=   0.21
+seed=59   mid   N=8   ecbs ok=1 E=    18.106 T=  649.00 mk=  132.00 nd=    5 np=8 t=   0.57
+   [seed 59 done, elapsed 12 s]
+seed=61   low   N=4   ecbs ok=1 E=     6.371 T=  264.00 mk=   96.00 nd=    3 np=4 t=   0.20
+seed=61   mid   N=8   ecbs ok=1 E=    17.550 T=  649.00 mk=  132.00 nd=    6 np=8 t=   0.67
+   [seed 61 done, elapsed 13 s]
+seed=67   low   N=4   ecbs ok=1 E=     6.472 T=  262.00 mk=   96.00 nd=    3 np=4 t=   0.21
+seed=67   mid   N=8   ecbs ok=1 E=    17.964 T=  647.00 mk=  132.00 nd=    8 np=8 t=   0.88
+   [seed 67 done, elapsed 14 s]
+seed=71   low   N=4   ecbs ok=1 E=     6.456 T=  268.00 mk=   96.00 nd=    3 np=4 t=   0.21
+seed=71   mid   N=8   ecbs ok=1 E=    18.046 T=  653.00 mk=  132.00 nd=    8 np=8 t=   0.87
+   [seed 71 done, elapsed 15 s]
+seed=73   low   N=4   ecbs ok=1 E=     6.452 T=  264.00 mk=   96.00 nd=    3 np=4 t=   0.20
+seed=73   mid   N=8   ecbs ok=1 E=    17.892 T=  649.00 mk=  132.00 nd=   12 np=8 t=   1.23
+   [seed 73 done, elapsed 17 s]
+seed=79   low   N=4   ecbs ok=1 E=     6.576 T=  263.00 mk=   96.00 nd=    3 np=4 t=   0.21
+seed=79   mid   N=8   ecbs ok=1 E=    18.011 T=  648.00 mk=  132.00 nd=    5 np=8 t=   0.58
+   [seed 79 done, elapsed 18 s]
+seed=83   low   N=4   ecbs ok=1 E=     6.424 T=  262.00 mk=   96.00 nd=    3 np=4 t=   0.21
+seed=83   mid   N=8   ecbs ok=1 E=    17.912 T=  647.00 mk=  132.00 nd=    5 np=8 t=   0.58
+   [seed 83 done, elapsed 18 s]
+seed=89   low   N=4   ecbs ok=1 E=     6.240 T=  264.00 mk=   96.00 nd=    3 np=4 t=   0.20
+seed=89   mid   N=8   ecbs ok=1 E=    17.777 T=  650.00 mk=  133.00 nd=    9 np=8 t=   0.96
+   [seed 89 done, elapsed 20 s]
+seed=97   low   N=4   ecbs ok=1 E=     6.139 T=  266.00 mk=   96.00 nd=    3 np=4 t=   0.21
+seed=97   mid   N=8   ecbs ok=1 E=    17.084 T=  651.00 mk=  132.00 nd=    9 np=8 t=   0.97
+   [seed 97 done, elapsed 21 s]
+seed=101  low   N=4   ecbs ok=1 E=     6.606 T=  265.00 mk=   96.00 nd=    3 np=4 t=   0.22
+seed=101  mid   N=8   ecbs ok=1 E=    18.040 T=  650.00 mk=  132.00 nd=    9 np=8 t=   0.98
+   [seed 101 done, elapsed 22 s]
+seed=103  low   N=4   ecbs ok=1 E=     6.242 T=  267.00 mk=   96.00 nd=    3 np=4 t=   0.21
+seed=103  mid   N=8   ecbs ok=1 E=    18.293 T=  652.00 mk=  132.00 nd=    6 np=8 t=   0.69
+   [seed 103 done, elapsed 23 s]
+seed=107  low   N=4   ecbs ok=1 E=     6.296 T=  262.00 mk=   96.00 nd=    3 np=4 t=   0.21
+seed=107  mid   N=8   ecbs ok=1 E=    17.694 T=  647.00 mk=  132.00 nd=    5 np=8 t=   0.58
+   [seed 107 done, elapsed 24 s]
+seed=109  low   N=4   ecbs ok=1 E=     6.058 T=  267.00 mk=   96.00 nd=    3 np=4 t=   0.22
+seed=109  mid   N=8   ecbs ok=1 E=    16.922 T=  652.00 mk=  132.00 nd=    5 np=8 t=   0.58
+   [seed 109 done, elapsed 25 s]
+seed=113  low   N=4   ecbs ok=1 E=     6.542 T=  263.00 mk=   96.00 nd=    3 np=4 t=   0.20
+seed=113  mid   N=8   ecbs ok=1 E=    18.318 T=  648.00 mk=  132.00 nd=    9 np=8 t=   0.97
+   [seed 113 done, elapsed 26 s]
+seed=127  low   N=4   ecbs ok=1 E=     6.106 T=  264.00 mk=   97.00 nd=    3 np=4 t=   0.20
+seed=127  mid   N=8   ecbs ok=1 E=    17.252 T=  649.00 mk=  132.00 nd=    5 np=8 t=   0.57
+   [seed 127 done, elapsed 27 s]
+seed=131  low   N=4   ecbs ok=1 E=     6.475 T=  267.00 mk=   97.00 nd=    3 np=4 t=   0.21
+seed=131  mid   N=8   ecbs ok=1 E=    17.734 T=  652.00 mk=  132.00 nd=    6 np=8 t=   0.67
+   [seed 131 done, elapsed 28 s]
+seed=137  low   N=4   ecbs ok=1 E=     6.278 T=  270.00 mk=   97.00 nd=    3 np=4 t=   0.21
+seed=137  mid   N=8   ecbs ok=1 E=    17.652 T=  655.00 mk=  132.00 nd=    5 np=8 t=   0.58
+   [seed 137 done, elapsed 29 s]
+seed=139  low   N=4   ecbs ok=1 E=     6.785 T=  265.00 mk=   97.00 nd=    3 np=4 t=   0.21
+seed=139  mid   N=8   ecbs ok=1 E=    17.929 T=  650.00 mk=  132.00 nd=   10 np=8 t=   1.06
+   [seed 139 done, elapsed 30 s]
+seed=149  low   N=4   ecbs ok=1 E=     5.848 T=  263.00 mk=   96.00 nd=    3 np=4 t=   0.19
+seed=149  mid   N=8   ecbs ok=1 E=    16.743 T=  648.00 mk=  132.00 nd=    8 np=8 t=   0.86
+   [seed 149 done, elapsed 31 s]
+seed=151  low   N=4   ecbs ok=1 E=     6.145 T=  262.00 mk=   96.00 nd=    3 np=4 t=   0.20
+seed=151  mid   N=8   ecbs ok=1 E=    17.889 T=  647.00 mk=  132.00 nd=    8 np=8 t=   0.86
+   [seed 151 done, elapsed 32 s]
+seed=157  low   N=4   ecbs ok=1 E=     6.356 T=  264.00 mk=   98.00 nd=    3 np=4 t=   0.21
+seed=157  mid   N=8   ecbs ok=1 E=    17.568 T=  649.00 mk=  132.00 nd=    5 np=8 t=   0.59
+   [seed 157 done, elapsed 33 s]
+seed=163  low   N=4   ecbs ok=1 E=     6.718 T=  268.00 mk=   96.00 nd=    3 np=4 t=   0.21
+seed=163  mid   N=8   ecbs ok=1 E=    18.321 T=  653.00 mk=  132.00 nd=    8 np=8 t=   0.87
+   [seed 163 done, elapsed 34 s]
+seed=167  low   N=4   ecbs ok=1 E=     6.291 T=  263.00 mk=   96.00 nd=    3 np=4 t=   0.20
+seed=167  mid   N=8   ecbs ok=1 E=    18.176 T=  648.00 mk=  132.00 nd=    5 np=8 t=   0.55
+   [seed 167 done, elapsed 35 s]
+seed=173  low   N=4   ecbs ok=1 E=     6.259 T=  264.00 mk=   96.00 nd=    3 np=4 t=   0.20
+seed=173  mid   N=8   ecbs ok=1 E=    17.477 T=  649.00 mk=  132.00 nd=    5 np=8 t=   0.58
+   [seed 173 done, elapsed 36 s]
+seed=179  low   N=4   ecbs ok=1 E=     6.359 T=  267.00 mk=   98.00 nd=    3 np=4 t=   0.20
+seed=179  mid   N=8   ecbs ok=1 E=    18.130 T=  650.00 mk=  132.00 nd=    7 np=8 t=   0.75
+   [seed 179 done, elapsed 37 s]
+seed=181  low   N=4   ecbs ok=1 E=     6.495 T=  268.00 mk=   97.00 nd=    3 np=4 t=   0.21
+seed=181  mid   N=8   ecbs ok=1 E=    18.122 T=  653.00 mk=  132.00 nd=    6 np=8 t=   0.67
+   [seed 181 done, elapsed 38 s]
+seed=191  low   N=4   ecbs ok=1 E=     6.237 T=  266.00 mk=   96.00 nd=    3 np=4 t=   0.21
+seed=191  mid   N=8   ecbs ok=1 E=    17.810 T=  651.00 mk=  132.00 nd=    6 np=8 t=   0.68
+   [seed 191 done, elapsed 39 s]
+seed=193  low   N=4   ecbs ok=1 E=     6.275 T=  266.00 mk=   96.00 nd=    3 np=4 t=   0.20
+seed=193  mid   N=8   ecbs ok=1 E=    17.803 T=  651.00 mk=  132.00 nd=    6 np=8 t=   0.66
+   [seed 193 done, elapsed 40 s]
+seed=197  low   N=4   ecbs ok=1 E=     6.711 T=  266.00 mk=   96.00 nd=    3 np=4 t=   0.22
+seed=197  mid   N=8   ecbs ok=1 E=    18.125 T=  651.00 mk=  132.00 nd=    5 np=8 t=   0.60
+   [seed 197 done, elapsed 41 s]
+seed=199  low   N=4   ecbs ok=1 E=     6.581 T=  269.00 mk=   96.00 nd=    3 np=4 t=   0.21
+seed=199  mid   N=8   ecbs ok=1 E=    17.671 T=  654.00 mk=  132.00 nd=    5 np=8 t=   0.57
+   [seed 199 done, elapsed 42 s]
+seed=211  low   N=4   ecbs ok=1 E=     6.333 T=  265.00 mk=   97.00 nd=    3 np=4 t=   0.20
+seed=211  mid   N=8   ecbs ok=1 E=    17.628 T=  650.00 mk=  132.00 nd=    6 np=8 t=   0.66
+   [seed 211 done, elapsed 43 s]
+seed=223  low   N=4   ecbs ok=1 E=     6.638 T=  266.00 mk=   96.00 nd=    3 np=4 t=   0.21
+seed=223  mid   N=8   ecbs ok=1 E=    18.080 T=  652.00 mk=  133.00 nd=    7 np=8 t=   0.78
+   [seed 223 done, elapsed 44 s]
+seed=227  low   N=4   ecbs ok=1 E=     6.707 T=  268.00 mk=   97.00 nd=    3 np=4 t=   0.21
+seed=227  mid   N=8   ecbs ok=1 E=    18.692 T=  654.00 mk=  132.00 nd=    8 np=8 t=   0.89
+   [seed 227 done, elapsed 45 s]
+seed=229  low   N=4   ecbs ok=1 E=     6.358 T=  262.00 mk=   96.00 nd=    3 np=4 t=   0.21
+seed=229  mid   N=8   ecbs ok=1 E=    18.246 T=  647.00 mk=  132.00 nd=    6 np=8 t=   0.66
+   [seed 229 done, elapsed 46 s]
+seed=233  low   N=4   ecbs ok=1 E=     6.288 T=  262.00 mk=   96.00 nd=    3 np=4 t=   0.21
+seed=233  mid   N=8   ecbs ok=1 E=    17.944 T=  647.00 mk=  132.00 nd=    7 np=8 t=   0.77
+   [seed 233 done, elapsed 47 s]
+seed=239  low   N=4   ecbs ok=1 E=     5.908 T=  262.00 mk=   96.00 nd=    3 np=4 t=   0.19
+seed=239  mid   N=8   ecbs ok=1 E=    16.944 T=  647.00 mk=  132.00 nd=    5 np=8 t=   0.56
+   [seed 239 done, elapsed 48 s]
+seed=241  low   N=4   ecbs ok=1 E=     6.252 T=  263.00 mk=   97.00 nd=    3 np=4 t=   0.21
+seed=241  mid   N=8   ecbs ok=1 E=    18.214 T=  647.00 mk=  132.00 nd=    9 np=8 t=   0.96
+   [seed 241 done, elapsed 49 s]
+seed=251  low   N=4   ecbs ok=1 E=     6.083 T=  262.00 mk=   96.00 nd=    3 np=4 t=   0.19
+seed=251  mid   N=8   ecbs ok=1 E=    17.172 T=  647.00 mk=  132.00 nd=   10 np=8 t=   1.01
+   [seed 251 done, elapsed 51 s]
+seed=257  low   N=4   ecbs ok=1 E=     6.350 T=  262.00 mk=   96.00 nd=    3 np=4 t=   0.21
+seed=257  mid   N=8   ecbs ok=1 E=    18.467 T=  647.00 mk=  132.00 nd=    8 np=8 t=   0.89
+   [seed 257 done, elapsed 52 s]
+seed=263  low   N=4   ecbs ok=1 E=     5.972 T=  262.00 mk=   96.00 nd=    3 np=4 t=   0.20
+seed=263  mid   N=8   ecbs ok=1 E=    16.809 T=  647.00 mk=  132.00 nd=    7 np=8 t=   0.76
+   [seed 263 done, elapsed 53 s]

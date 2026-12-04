@@ -1,0 +1,24 @@
+=== ablation-final tag=probe  seed idx 1..5 (共 5 个) ===
+=== planner=th_cbs_st_dir  d_cross=9.0  low=th_astar_grid_exact  max_time=120 s  max_nodes=2000 ===
+=== 种子 = [7 11 19 23 31] ===
+seed   cell  N   arm      ok    E_phys/MJ    E_obj/MJ    T_sum makespan  nodes   yld   to     t/s
+seed=7      low   4   A0_nofocal 1         6.127       6.127   263.00    96.00      3     0    0    2.44
+seed=7      mid   8   A0_nofocal 1        17.273      17.273   648.00   132.00     10     0    0    1.12
+seed=7      low   12  A0_nofocal 0           Inf         Inf      Inf      Inf    248     0    0   26.79
+   [seed 7 done, elapsed 38 s]
+seed=11     low   4   A0_nofocal 1         5.652       5.652   262.00    96.00      3     0    0    0.19
+seed=11     mid   8   A0_nofocal 1        16.892      16.892   647.00   132.00      8     0    0    0.86
+seed=11     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      8     0    0    1.07
+   [seed 11 done, elapsed 40 s]
+seed=19     low   4   A0_nofocal 1         6.188       6.188   270.00    98.00      3     0    0    0.21
+seed=19     mid   8   A0_nofocal 1        18.070      18.070   655.00   132.00      8     0    0    0.87
+seed=19     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.44
+   [seed 19 done, elapsed 42 s]
+seed=23     low   4   A0_nofocal 1         6.321       6.321   266.00    96.00      3     0    0    0.21
+seed=23     mid   8   A0_nofocal 1        17.363      17.363   651.00   132.00      5     0    0    0.58
+seed=23     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.45
+   [seed 23 done, elapsed 43 s]
+seed=31     low   4   A0_nofocal 1         5.949       5.949   264.00    96.00      3     0    0    0.20
+seed=31     mid   8   A0_nofocal 1        17.023      17.023   649.00   132.00      8     0    0    0.88
+seed=31     low   12  A0_nofocal 0           Inf         Inf      Inf      Inf      2     0    0    0.44
+   [seed 31 done, elapsed 45 s]

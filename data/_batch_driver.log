@@ -1,0 +1,12 @@
+﻿[12:46:47] driver started
+[12:46:47] batch target=10
+[13:54:49] batch done 10/10
+[13:54:54] batch target=20
+[15:20:56] batch done 20/20
+[15:21:01] batch target=30
+[16:22:03] batch done 30/30
+[16:22:08] batch target=40
+[17:13:10] batch done 40/40
+[17:13:15] batch target=50
+[18:10:16] batch done 50/50
+[18:10:21] ALL BATCHES FINISHED

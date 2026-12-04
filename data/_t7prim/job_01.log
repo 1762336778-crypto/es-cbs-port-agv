@@ -1,0 +1,36 @@
+=== job 1/2 started 19-Nov-2026 12:39:00
+=== job 1/2 started 19-Nov-2026 12:47:00
+seed 7 done (901 s)
+seed 19 done (1549 s)
+seed 31 done (2527 s)
+seed 41 done (3361 s)
+seed 47 done (4056 s)
+=== job 1 finished (4056 s)
+=== job 1/2 started 19-Nov-2026 13:55:06
+seed 59 done (585 s)
+seed 67 done (1153 s)
+seed 73 done (2402 s)
+seed 83 done (4022 s)
+seed 97 done (5043 s)
+=== job 1 finished (5043 s)
+=== job 1/2 started 19-Nov-2026 15:21:11
+seed 103 done (930 s)
+seed 109 done (1903 s)
+seed 127 done (2638 s)
+seed 137 done (3137 s)
+seed 149 done (3636 s)
+=== job 1 finished (3636 s)
+=== job 1/2 started 19-Nov-2026 16:22:18
+seed 157 done (500 s)
+seed 167 done (1001 s)
+seed 179 done (1652 s)
+seed 191 done (2273 s)
+seed 197 done (2975 s)
+=== job 1 finished (2975 s)
+=== job 1/2 started 19-Nov-2026 17:13:36
+seed 211 done (819 s)
+seed 227 done (1374 s)
+seed 233 done (2074 s)
+seed 241 done (2850 s)
+seed 257 done (3369 s)
+=== job 1 finished (3369 s)

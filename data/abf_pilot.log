@@ -1,0 +1,30 @@
+=== ablation-final tag=pilot  seed idx 1..2 (共 2 个) ===
+=== planner=th_cbs_st_dir  d_cross=9.0  low=th_astar_grid_exact  max_time=120 s  max_nodes=2000 ===
+=== 种子 = [7 11] ===
+seed   cell  N   arm      ok    E_phys/MJ    E_obj/MJ    T_sum makespan  nodes   yld   to     t/s
+seed=7      low   4   A_cbs    0           Inf         Inf      Inf      Inf   1399     0    1  122.22
+seed=7      low   4   B_bias   1         6.127       6.127   263.00    96.00      3     0    0    0.26
+seed=7      low   4   C_yield  1         6.127       6.127   263.00    96.00      3     2    0    0.26
+seed=7      low   4   D_full   1         6.127       6.127   263.00    96.00      3     2    0    0.22
+seed=7      mid   8   A_cbs    0           Inf         Inf      Inf      Inf   1200     0    1  120.29
+seed=7      mid   8   B_bias   1        17.278      17.278   648.00   132.00     10     0    0    1.06
+seed=7      mid   8   C_yield  1        17.277      17.277   651.50   132.00     11     8    0    1.26
+seed=7      mid   8   D_full   1        17.277      17.277   651.50   132.00     11     8    0    1.21
+seed=7      low   12  A_cbs    0           Inf         Inf      Inf      Inf    248     0    0   26.44
+seed=7      low   12  B_bias   0           Inf         Inf      Inf      Inf    248     0    0   26.56
+seed=7      low   12  C_yield  1        39.427      39.427  1980.30   476.80     81     7    0    9.58
+seed=7      low   12  D_full   1        39.427      39.427  1980.30   476.80     81     7    0    9.53
+   [seed 7 done, elapsed 323 s]
+seed=11     low   4   A_cbs    0           Inf         Inf      Inf      Inf   1541     0    1  120.19
+seed=11     low   4   B_bias   1         5.652       5.652   262.00    96.00      3     0    0    0.20
+seed=11     low   4   C_yield  1         5.652       5.652   262.00    96.00      3     2    0    0.20
+seed=11     low   4   D_full   1         5.652       5.652   262.00    96.00      3     2    0    0.19
+seed=11     mid   8   A_cbs    0           Inf         Inf      Inf      Inf   1308     0    1  120.34
+seed=11     mid   8   B_bias   1        16.892      16.892   647.00   132.00      7     0    0    0.74
+seed=11     mid   8   C_yield  1        16.892      16.892   647.00   132.00      8     4    0    0.89
+seed=11     mid   8   D_full   1        16.892      16.892   647.00   132.00      7     4    0    0.78
+seed=11     low   12  A_cbs    0           Inf         Inf      Inf      Inf      8     0    0    1.07
+seed=11     low   12  B_bias   0           Inf         Inf      Inf      Inf      8     0    0    1.07
+seed=11     low   12  C_yield  1        38.051      38.051  1981.30   476.80      5     3    0    0.92
+seed=11     low   12  D_full   1        38.051      38.051  1981.30   476.80      5     3    0    0.91
+   [seed 11 done, elapsed 571 s]

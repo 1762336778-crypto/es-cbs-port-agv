@@ -1,0 +1,48 @@
+=== t7ex50
+   SEEDS double [1 50]
+   tiers cell [1 4]
+   E7 double [50 3 4]
+   L7 double [50 3 4]
+   JJ double [50 3 4]
+=== ab30
+   SEEDS double [1 30]
+   CELLS cell [3 2]
+   ARMS cell [1 2]
+   AB struct [1 180]
+       seed, level, N, mode, success, E_phys, makespan, nodes, n_yield, time, timeout
+=== sweep
+   cfg struct [1 1]
+       map, band, yard, zones, prim, agv, safety, terrain, patch, task, fleet, payload, dpcr, cbs, solver, escbs
+         [1] 
+   levels cell [1 3]
+   Ns double [1 6]
+   modes cell [1 6]
+   REC struct [1 108]
+       level, N, gap, mode, success, E_obj, E_phys, makespan, T_total, nodes, n_branch, n_conf, n_yield, time, timeout
+=== wt_w3
+   SEEDS_ALL double [1 30]
+   CELLS cell [2 2]
+   SELF cell [1 2]
+   WT double [1 3]
+   PROBE double [1 2]
+   PMODES cell [1 3]
+   PS struct [1 270]
+       seed, level, N, wT, prioMode, success, E_phys, T_total, makespan, nodes, n_conf, n_yield, time, timeout, nPaths, waitSum, waitMax, waitStart, waitMid, dL_total, objF, resid, waitVec, eVec, lVec, tVec, stVec, midVec
+   WV cell [1 270]
+   EV cell [1 270]
+   LV cell [1 270]
+   TV cell [1 270]
+   ROOT struct [1 30]
+       seed, level, N, L, E, T, E_tot
+=== delay_detour_dir
+   rows struct [1 1136]
+       seed, level, N, mode, iCar, S, role, t0, L, L_ind, dL, T, T_ind, dT, wait, wait_mid, wait_start, dTravel, nrep, same_as_indep
+=== fp_paths_s01
+   SEEDS double [1 8]
+   CELLS cell [3 2]
+   METHODS cell [1 4]
+   PS struct [1 96]
+       seed, level, N, mode, success, E_phys, T_total, makespan, nodes, n_conf, n_yield, time, timeout, nPaths
+   PXY cell [1 96]
+   PTT cell [1 96]
+DONE

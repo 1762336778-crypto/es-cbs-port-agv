@@ -1,0 +1,5 @@
+
+==== run_ahp_sens shard=0/30  2026-11-19 05:07:04 ====
+# f=0.30 | 30 seeds | K=5 | types=C/M/Hh/D | S=2 | S1->D6 | tier D
+# resume: 0 rows already on disk
+05:07:05  [FAIL] seed=7 : MATLAB:badsubscript | 位置 1 处的索引无效。数组索引必须为正整数或逻辑值。

@@ -1,0 +1,73 @@
+selfcheck_E_AHP_C_K5 = 14564.332 (ref 14564.3, diff +0.032)
+E C K=5.0 AHP-EQ: dmean=-0.1013 kJ pct=-0.00070 p=0.00195312 r=NaN neg=10/30
+E C K=5.0 AHP-SF: dmean=-9.3891 kJ pct=-0.06443 p=5.60612e-06 r=4.5407 neg=27/30
+nD C K=5.0 AHP-EQ: dmean=-0.1667 pct=-12.195 p=1 r=NaN neg=1/30
+mC C K=5.0 AHP-EQ: dmean=-0.00102 pct=-0.2500 p=0.0136719 r=NaN neg=9/30
+nD C K=5.0 AHP-SF: dmean=-1.9667 pct=-62.105 p=0.015625 r=NaN neg=7/30
+mC C K=5.0 AHP-SF: dmean=-0.00972 pct=-2.3290 p=3.98626e-05 r=4.1083 neg=25/30
+E C K=1.0 AHP-EQ: dmean=-1.6722 kJ pct=-0.00921 p=0.000293053 r=3.6214 neg=17/30
+E C K=1.0 AHP-SF: dmean=-48.0094 kJ pct=-0.26364 p=1.7344e-06 r=4.7821 neg=30/30
+nD C K=1.0 AHP-EQ: dmean=+0.0000 pct=+0.000 p=NaN r=NaN neg=0/30
+mC C K=1.0 AHP-EQ: dmean=-0.00200 pct=-0.5103 p=0.000599119 r=3.4320 neg=15/30
+nD C K=1.0 AHP-SF: dmean=-0.0333 pct=-50.000 p=1 r=NaN neg=1/30
+mC C K=1.0 AHP-SF: dmean=-0.00839 pct=-2.1066 p=2.8786e-06 r=4.6793 neg=28/30
+E C K=0.5 AHP-EQ: dmean=-4.2622 kJ pct=-0.01889 p=8.85746e-05 r=3.9199 neg=20/30
+E C K=0.5 AHP-SF: dmean=-145.3588 kJ pct=-0.64022 p=1.7344e-06 r=4.7821 neg=30/30
+nD C K=0.5 AHP-EQ: dmean=+0.0000 pct=NaN p=NaN r=NaN neg=0/30
+mC C K=0.5 AHP-EQ: dmean=-0.00117 pct=-0.3017 p=0.000162856 r=3.7706 neg=18/30
+nD C K=0.5 AHP-SF: dmean=-0.0667 pct=-100.000 p=0.5 r=NaN neg=2/30
+mC C K=0.5 AHP-SF: dmean=-0.00989 pct=-2.5049 p=1.7344e-06 r=4.7821 neg=30/30
+E M K=5.0 AHP-EQ: dmean=-0.0385 kJ pct=-0.00026 p=0.00390625 r=NaN neg=9/30
+E M K=5.0 AHP-SF: dmean=-3.2320 kJ pct=-0.02220 p=5.60612e-06 r=4.5407 neg=27/30
+nD M K=5.0 AHP-EQ: dmean=+0.0000 pct=+0.000 p=NaN r=NaN neg=0/30
+mC M K=5.0 AHP-EQ: dmean=-0.00034 pct=-0.0829 p=0.0273438 r=NaN neg=8/30
+nD M K=5.0 AHP-SF: dmean=-0.8667 pct=-27.368 p=0.125 r=NaN neg=4/30
+mC M K=5.0 AHP-SF: dmean=-0.00389 pct=-0.9441 p=5.4324e-05 r=4.0362 neg=25/30
+E M K=1.0 AHP-EQ: dmean=-1.6224 kJ pct=-0.00893 p=0.000437777 r=3.5162 neg=16/30
+E M K=1.0 AHP-SF: dmean=-48.1528 kJ pct=-0.26445 p=1.7344e-06 r=4.7821 neg=30/30
+nD M K=1.0 AHP-EQ: dmean=-0.0333 pct=-25.000 p=1 r=NaN neg=1/30
+mC M K=1.0 AHP-EQ: dmean=-0.00156 pct=-0.3980 p=0.000935091 r=3.3094 neg=14/30
+nD M K=1.0 AHP-SF: dmean=+0.0333 pct=+50.000 p=1 r=NaN neg=1/30
+mC M K=1.0 AHP-SF: dmean=-0.00819 pct=-2.0566 p=2.8786e-06 r=4.6793 neg=28/30
+E M K=0.5 AHP-EQ: dmean=-4.2622 kJ pct=-0.01889 p=8.85746e-05 r=3.9199 neg=20/30
+E M K=0.5 AHP-SF: dmean=-142.9129 kJ pct=-0.62952 p=1.7344e-06 r=4.7821 neg=30/30
+nD M K=0.5 AHP-EQ: dmean=+0.0000 pct=NaN p=NaN r=NaN neg=0/30
+mC M K=0.5 AHP-EQ: dmean=-0.00117 pct=-0.3017 p=0.000162856 r=3.7706 neg=18/30
+nD M K=0.5 AHP-SF: dmean=-0.0667 pct=-100.000 p=0.5 r=NaN neg=2/30
+mC M K=0.5 AHP-SF: dmean=-0.00978 pct=-2.4785 p=1.7344e-06 r=4.7821 neg=30/30
+E Hh K=5.0 AHP-EQ: dmean=-0.0507 kJ pct=-0.00035 p=0.00195312 r=NaN neg=10/30
+E Hh K=5.0 AHP-SF: dmean=-138.7243 kJ pct=-0.94402 p=1.7344e-06 r=4.7821 neg=30/30
+nD Hh K=5.0 AHP-EQ: dmean=-0.1000 pct=-3.750 p=1 r=NaN neg=1/30
+mC Hh K=5.0 AHP-EQ: dmean=-0.00069 pct=-0.1688 p=0.0136719 r=NaN neg=9/30
+nD Hh K=5.0 AHP-SF: dmean=-34.7333 pct=-93.119 p=2.39035e-06 r=4.7173 neg=29/30
+mC Hh K=5.0 AHP-SF: dmean=-0.07936 pct=-16.2923 p=1.7344e-06 r=4.7821 neg=30/30
+E Hh K=1.0 AHP-EQ: dmean=-1.7952 kJ pct=-0.00988 p=0.000293053 r=3.6214 neg=17/30
+E Hh K=1.0 AHP-SF: dmean=-527.0773 kJ pct=-2.82050 p=1.7344e-06 r=4.7821 neg=30/30
+nD Hh K=1.0 AHP-EQ: dmean=-0.1000 pct=-50.000 p=0.25 r=NaN neg=3/30
+mC Hh K=1.0 AHP-EQ: dmean=-0.00200 pct=-0.5092 p=0.000599119 r=3.4320 neg=15/30
+nD Hh K=1.0 AHP-SF: dmean=-20.8333 pct=-99.522 p=3.05267e-05 r=4.1695 neg=22/30
+mC Hh K=1.0 AHP-SF: dmean=-0.05520 pct=-12.3956 p=1.7344e-06 r=4.7821 neg=30/30
+E Hh K=0.5 AHP-EQ: dmean=-4.5775 kJ pct=-0.02029 p=8.85746e-05 r=3.9199 neg=20/30
+E Hh K=0.5 AHP-SF: dmean=-856.7271 kJ pct=-3.65875 p=1.7344e-06 r=4.7821 neg=30/30
+nD Hh K=0.5 AHP-EQ: dmean=-0.0333 pct=-100.000 p=1 r=NaN neg=1/30
+mC Hh K=0.5 AHP-EQ: dmean=-0.00134 pct=-0.3462 p=0.000162856 r=3.7706 neg=18/30
+nD Hh K=0.5 AHP-SF: dmean=-15.3000 pct=-100.000 p=8.76994e-05 r=3.9223 neg=20/30
+mC Hh K=0.5 AHP-SF: dmean=-0.04304 pct=-10.0561 p=1.7344e-06 r=4.7821 neg=30/30
+E D K=5.0 AHP-EQ: dmean=-0.0507 kJ pct=-0.00035 p=0.00195312 r=NaN neg=10/30
+E D K=5.0 AHP-SF: dmean=-40.5354 kJ pct=-0.27768 p=2.56308e-06 r=4.7030 neg=29/30
+nD D K=5.0 AHP-EQ: dmean=-0.1000 pct=-3.896 p=1 r=NaN neg=1/30
+mC D K=5.0 AHP-EQ: dmean=-0.00069 pct=-0.1688 p=0.0136719 r=NaN neg=9/30
+nD D K=5.0 AHP-SF: dmean=-11.6667 pct=-82.547 p=5.9188e-05 r=4.0160 neg=21/30
+mC D K=5.0 AHP-SF: dmean=-0.02817 pct=-6.4617 p=2.56308e-06 r=4.7030 neg=29/30
+E D K=1.0 AHP-EQ: dmean=-1.4010 kJ pct=-0.00771 p=0.000437777 r=3.5162 neg=16/30
+E D K=1.0 AHP-SF: dmean=-219.4251 kJ pct=-1.19383 p=1.7344e-06 r=4.7821 neg=30/30
+nD D K=1.0 AHP-EQ: dmean=-0.0333 pct=-25.000 p=1 r=NaN neg=1/30
+mC D K=1.0 AHP-EQ: dmean=-0.00154 pct=-0.3931 p=0.000935091 r=3.3094 neg=14/30
+nD D K=1.0 AHP-SF: dmean=-7.7000 pct=-98.718 p=0.000346848 r=3.5775 neg=16/30
+mC D K=1.0 AHP-SF: dmean=-0.02518 pct=-6.0631 p=1.92092e-06 r=4.7616 neg=29/30
+E D K=0.5 AHP-EQ: dmean=-4.5775 kJ pct=-0.02029 p=8.85746e-05 r=3.9199 neg=20/30
+E D K=0.5 AHP-SF: dmean=-390.9934 kJ pct=-1.70367 p=1.7344e-06 r=4.7821 neg=30/30
+nD D K=0.5 AHP-EQ: dmean=-0.0333 pct=-100.000 p=1 r=NaN neg=1/30
+mC D K=0.5 AHP-EQ: dmean=-0.00134 pct=-0.3462 p=0.000162856 r=3.7706 neg=18/30
+nD D K=0.5 AHP-SF: dmean=-5.4333 pct=-100.000 p=0.00012207 r=NaN neg=14/30
+mC D K=0.5 AHP-SF: dmean=-0.02150 pct=-5.2885 p=1.7344e-06 r=4.7821 neg=30/30

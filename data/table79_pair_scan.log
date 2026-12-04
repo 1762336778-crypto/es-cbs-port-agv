@@ -1,0 +1,60 @@
+# pair scan — run_pair_scan.m / th_astar_grid_cmp.m
+# matlab=24.1.0.2537033 (R2024a) | map th_port_map 132x120 d=3.0 m | seeds=30 | target=194.5 m
+# started 2026-11-16 04:05:55
+
+# 30 station pairs: S1->D1 S1->D2 S1->D3 S1->D4 S1->D5 S1->D6 S2->D1 S2->D2 S2->D3 S2->D4 S2->D5 S2->D6 S3->D1 S3->D2 S3->D3 S3->D4 S3->D5 S3->D6 S4->D1 S4->D2 S4->D3 S4->D4 S4->D5 S4->D6 S5->D1 S5->D2 S5->D3 S5->D4 S5->D5 S5->D6
+
+===== all 30 pairs : mean over 30 seeds (D tier, S=2) =====
+pair         L_grade4/m         sd    E_grade4/kJ L_grade1/m
+S1->D1            197.6        4.9         4871.8      195.2
+S1->D2            306.2        1.1         7224.4      306.0
+S1->D3            414.0        0.0         9638.8      414.0
+S1->D4            300.2        1.1         7273.3      300.0
+S1->D5            420.0        0.0         9911.3      420.0
+S1->D6            639.0        0.0        15063.0      639.0
+S2->D1            267.0        0.0         6327.2      267.0
+S2->D2            234.2        1.1         5574.9      234.0
+S2->D3            342.0        0.0         7914.9      342.0
+S2->D4            312.0        0.0         7471.0      312.0
+S2->D5            348.0        0.0         8225.3      348.0
+S2->D6            567.0        0.0        13365.5      567.0
+S3->D1            339.0        0.0         7957.3      339.0
+S3->D2            222.0        0.0         5299.6      222.0
+S3->D3            270.0        0.0         6326.2      270.0
+S3->D4            384.0        0.0         9058.9      384.0
+S3->D5            280.0        6.9         6824.1      276.4
+S3->D6            495.0        0.0        11775.7      495.0
+S4->D1            411.0        0.0         9609.4      411.0
+S4->D2            294.0        0.0         6880.5      294.0
+S4->D3            198.2        1.1         4742.2      198.0
+S4->D4            456.0        0.0        10681.6      456.0
+S4->D5            324.0        0.0         7719.0      324.0
+S4->D6            423.0        0.0        10149.9      423.0
+S5->D1            483.0        0.0        11262.5      483.0
+S5->D2            366.0        0.0         8528.0      366.0
+S5->D3            222.0        0.0         5264.5      222.0
+S5->D4            528.0        0.0        12320.5      528.0
+S5->D5            396.0        0.0         9303.6      396.0
+S5->D6            369.4        9.6         9116.9      363.4
+
+[SELECTED] S1->D1 : L_grade4=197.6 sd=4.9 m | E_grade4=4871.8 kJ | L_grade1=195.2 m
+
+===== selected pair, four tiers on grade 1 =====
+[PAIR-T7] pair=S1->D1 grade=1 S=0 tier=A | L=195.000±0.000 m | E=924.561±46.911 kJ | save_vs_A=0.000±0.000 %
+[PAIR-T7] pair=S1->D1 grade=1 S=0 tier=B | L=195.000±0.000 m | E=924.561±46.911 kJ | save_vs_A=0.000±0.000 %
+[PAIR-T7] pair=S1->D1 grade=1 S=0 tier=C | L=199.000±4.814 m | E=879.923±46.467 kJ | save_vs_A=4.768±3.617 %
+[PAIR-T7] pair=S1->D1 grade=1 S=0 tier=D | L=198.200±4.656 m | E=879.770±45.543 kJ | save_vs_A=4.781±3.590 %
+[PAIR-T7] pair=S1->D1 grade=1 S=1 tier=A | L=195.000±0.000 m | E=2653.459±111.834 kJ | save_vs_A=0.000±0.000 %
+[PAIR-T7] pair=S1->D1 grade=1 S=1 tier=B | L=195.000±0.000 m | E=2653.459±111.834 kJ | save_vs_A=0.000±0.000 %
+[PAIR-T7] pair=S1->D1 grade=1 S=1 tier=C | L=196.000±2.274 m | E=2556.957±108.065 kJ | save_vs_A=3.591±2.976 %
+[PAIR-T7] pair=S1->D1 grade=1 S=1 tier=D | L=195.400±1.522 m | E=2560.325±106.296 kJ | save_vs_A=3.463±2.928 %
+[PAIR-T7] pair=S1->D1 grade=1 S=2 tier=A | L=195.000±0.000 m | E=4899.550±176.511 kJ | save_vs_A=0.000±0.000 %
+[PAIR-T7] pair=S1->D1 grade=1 S=2 tier=B | L=195.000±0.000 m | E=4899.550±176.511 kJ | save_vs_A=0.000±0.000 %
+[PAIR-T7] pair=S1->D1 grade=1 S=2 tier=C | L=195.200±1.095 m | E=4773.128±160.187 kJ | save_vs_A=2.550±2.067 %
+[PAIR-T7] pair=S1->D1 grade=1 S=2 tier=D | L=195.200±1.095 m | E=4770.752±159.977 kJ | save_vs_A=2.592±2.366 %
+
+===== selected pair, four tiers on grade 4 (S=2) =====
+[PAIR-T8] pair=S1->D1 grade=4 S=2 tier=A | L=195.000±0.000 m | E=5113.365±334.743 kJ | save_vs_A=0.000±0.000 %
+[PAIR-T8] pair=S1->D1 grade=4 S=2 tier=B | L=195.000±0.000 m | E=5113.365±334.743 kJ | save_vs_A=0.000±0.000 %
+[PAIR-T8] pair=S1->D1 grade=4 S=2 tier=C | L=197.000±3.965 m | E=4872.077±226.097 kJ | save_vs_A=4.552±3.718 %
+[PAIR-T8] pair=S1->D1 grade=4 S=2 tier=D | L=197.600±4.903 m | E=4871.802±224.752 kJ | save_vs_A=4.547±3.937 %

@@ -1,0 +1,40 @@
+=== tag=h  seeds idx 26..28 (共 3 个)  [exact low level] ===
+seed=131  low   N=4   cbs    1         6.475        4      3      0     0    1.34
+seed=131  low   N=4   icbs   1         6.475        4      3      0     0    0.77
+seed=131  low   N=4   pbs    1         6.475        1      0      0     0    0.42
+seed=131  low   N=4   escbs  1         6.475        3      2      2     0    0.66
+seed=131  mid   N=8   cbs    1        17.732        8      7      0     0    2.17
+seed=131  mid   N=8   icbs   1        17.732        8      7      0     0    2.29
+seed=131  mid   N=8   pbs    1        17.752        1      0      0     0    0.95
+seed=131  mid   N=8   escbs  1        17.732        5      4      4     0    1.65
+seed=131  low   N=12  cbs    0           Inf        2      0      0     0    1.18
+seed=131  low   N=12  icbs   0           Inf        2      0      0     0    1.19
+   [elapsed 13 s]
+seed=131  low   N=12  pbs    0           Inf        1      0      0     0    0.78
+seed=131  low   N=12  escbs  1        40.319        6      5      4     0    2.52
+seed=137  low   N=4   cbs    1         6.278        4      3      0     0    0.70
+seed=137  low   N=4   icbs   1         6.278        4      3      0     0    0.72
+seed=137  low   N=4   pbs    1         6.278        1      0      0     0    0.31
+seed=137  low   N=4   escbs  1         6.278        3      2      2     0    0.56
+seed=137  mid   N=8   cbs    1        17.652        8      7      0     0    2.16
+seed=137  mid   N=8   icbs   1        17.652        8      7      0     0    2.16
+seed=137  mid   N=8   pbs    1        17.652        1      0      0     0    0.93
+seed=137  mid   N=8   escbs  1        17.652        5      4      4     0    1.54
+   [elapsed 26 s]
+seed=137  low   N=12  cbs    0           Inf        2      0      0     0    1.17
+seed=137  low   N=12  icbs   0           Inf        2      0      0     0    1.18
+seed=137  low   N=12  pbs    0           Inf        1      0      0     0    0.75
+seed=137  low   N=12  escbs  1        39.765        6      5      4     0    2.33
+seed=139  low   N=4   cbs    0           Inf      665      0      0     1  120.41
+seed=139  low   N=4   icbs   0           Inf      896      0      0     1  120.34
+seed=139  low   N=4   pbs    1         6.785        1      0      0     0    0.14
+seed=139  low   N=4   escbs  1         6.785        3      2      2     0    0.26
+seed=139  mid   N=8   cbs    0           Inf      591      0      0     1  120.47
+seed=139  mid   N=8   icbs   0           Inf      616      0      0     1  120.80
+   [elapsed 514 s]
+seed=139  mid   N=8   pbs    1        17.915        2      1      0     0    1.94
+seed=139  mid   N=8   escbs  1        17.915        5      4      4     0    1.60
+seed=139  low   N=12  cbs    0           Inf        2      0      0     0    1.19
+seed=139  low   N=12  icbs   0           Inf        2      0      0     0    1.19
+seed=139  low   N=12  pbs    0           Inf        1      0      0     0    0.78
+seed=139  low   N=12  escbs  1        40.333        6      5      4     0    2.49

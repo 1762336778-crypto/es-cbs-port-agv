@@ -1,0 +1,14 @@
+﻿[
+    {
+        "worker":  1,
+        "pid":  null
+    },
+    {
+        "worker":  2,
+        "pid":  null
+    },
+    {
+        "worker":  3,
+        "pid":  null
+    }
+]

@@ -1,0 +1,1 @@
+cd /d "D:\????\??? ??\10_??_????" && "d:\Program Files\MATLAB\R2024a\bin\matlab.exe" -batch "disp('CMD_OK'); fid=fopen('runs\_mtest2.txt','w'); fprintf(fid,'%s\n',version); fclose(fid);" > runs\_mtest2.out 2>&1

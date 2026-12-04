@@ -1,0 +1,251 @@
+=== hetero worker 1/3 | 种子 [7 11 19 23 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97 101 103 107 109 113 127 131 137 139 149 151] | 场景 H1,H2,H3,H2b | d_cross=9.0 | max_time=120 ===
+seed=7    H1   low   N=4  dpcr   ok=1 S=[1 0 2 0]      E=   10.662 T=  263.00 mk=   96.00 nd=    3 yl=  2 Ehet=   10.662 wmax=   0.00 t=  1.48
+seed=7    H1   low   N=4  fixed  ok=1 S=[1 0 2 0]      E=    9.691 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    9.691 wmax=  32.30 t=  0.67
+seed=7    H1   low   N=4  random ok=1 S=[1 0 2 0]      E=    9.691 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    9.691 wmax=  32.30 t=  0.52
+seed=7    H2   low   N=4  dpcr   ok=1 S=[0 1 0 0]      E=    6.127 T=  263.00 mk=   96.00 nd=    3 yl=  2 Ehet=    6.918 wmax=   0.00 t=  0.50
+seed=7    H2   low   N=4  fixed  ok=1 S=[0 1 0 0]      E=    5.801 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    6.592 wmax=  32.30 t=  0.54
+seed=7    H2   low   N=4  random ok=1 S=[0 1 0 0]      E=    5.801 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    6.592 wmax=  32.30 t=  0.55
+seed=7    H3   low   N=4  dpcr   ok=1 S=[1 0 2 0]      E=   10.662 T=  263.00 mk=   96.00 nd=    3 yl=  2 Ehet=   11.378 wmax=   0.00 t=  0.45
+seed=7    H3   low   N=4  fixed  ok=1 S=[1 0 2 0]      E=    9.691 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.407 wmax=  32.30 t=  0.41
+seed=7    H3   low   N=4  random ok=1 S=[1 0 2 0]      E=    9.691 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.407 wmax=  32.30 t=  0.41
+seed=7    H2b  low   N=4  dpcr   ok=1 S=[0 1 0 1]      E=    8.481 T=  263.00 mk=   96.00 nd=    3 yl=  2 Ehet=    8.481 wmax=   0.00 t=  0.41
+seed=7    H2b  low   N=4  fixed  ok=1 S=[0 1 0 1]      E=    8.155 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    8.155 wmax=  32.30 t=  0.45
+seed=7    H2b  low   N=4  random ok=1 S=[0 1 0 1]      E=    8.155 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    8.155 wmax=  32.30 t=  0.45
+seed=7    H1   mid   N=8  dpcr   ok=1 S=[2 0 2 2 1 0 1 0] E=   32.044 T=  665.30 mk=  132.00 nd=    8 yl=  4 Ehet=   32.044 wmax=  32.30 t=  2.03
+seed=7    H1   mid   N=8  fixed  ok=1 S=[2 0 2 2 1 0 1 0] E=   32.041 T=  668.80 mk=  132.00 nd=    9 yl=  5 Ehet=   32.041 wmax=  32.30 t=  2.00
+seed=7    H1   mid   N=8  random ok=1 S=[2 0 2 2 1 0 1 0] E=   32.044 T=  665.30 mk=  132.00 nd=    9 yl=  4 Ehet=   32.044 wmax=  32.30 t=  2.07
+seed=7    H2   mid   N=8  dpcr   ok=1 S=[0 1 2 0 0 0 0 0] E=   17.277 T=  651.50 mk=  132.00 nd=   11 yl=  8 Ehet=   19.293 wmax=   3.50 t=  2.43
+seed=7    H2   mid   N=8  fixed  ok=1 S=[0 1 2 0 0 0 0 0] E=   16.943 T=  668.80 mk=  132.00 nd=    9 yl=  5 Ehet=   18.956 wmax=  32.30 t=  1.89
+seed=7    H2   mid   N=8  random ok=1 S=[0 1 2 0 0 0 0 0] E=   16.951 T=  668.80 mk=  132.00 nd=   11 yl=  8 Ehet=   18.967 wmax=  32.30 t=  2.38
+seed=7    H3   mid   N=8  dpcr   ok=1 S=[2 0 2 2 1 0 1 0] E=   32.044 T=  665.30 mk=  132.00 nd=    8 yl=  4 Ehet=   34.273 wmax=  32.30 t=  1.74
+seed=7    H3   mid   N=8  fixed  ok=1 S=[2 0 2 2 1 0 1 0] E=   32.041 T=  668.80 mk=  132.00 nd=    9 yl=  5 Ehet=   34.269 wmax=  32.30 t=  2.20
+seed=7    H3   mid   N=8  random ok=1 S=[2 0 2 2 1 0 1 0] E=   32.044 T=  665.30 mk=  132.00 nd=    9 yl=  4 Ehet=   34.273 wmax=  32.30 t=  2.09
+seed=7    H2b  mid   N=8  dpcr   ok=1 S=[0 1 0 1 0 1 0 1] E=   21.887 T=  648.00 mk=  132.00 nd=    9 yl=  4 Ehet=   21.887 wmax=   0.00 t=  2.00
+seed=7    H2b  mid   N=8  fixed  ok=1 S=[0 1 0 1 0 1 0 1] E=   21.561 T=  668.80 mk=  132.00 nd=   10 yl=  5 Ehet=   21.561 wmax=  32.30 t=  2.24
+seed=7    H2b  mid   N=8  random ok=1 S=[0 1 0 1 0 1 0 1] E=   21.557 T=  665.30 mk=  132.00 nd=    9 yl=  4 Ehet=   21.557 wmax=  32.30 t=  2.06
+   [seed 7 done, elapsed 34 s]
+seed=23   H1   low   N=4  dpcr   ok=1 S=[0 1 0 2]      E=   11.304 T=  266.00 mk=   87.00 nd=    3 yl=  2 Ehet=   11.304 wmax=   0.00 t=  0.49
+seed=23   H1   low   N=4  fixed  ok=1 S=[0 1 0 2]      E=   10.874 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.874 wmax=  32.30 t=  0.43
+seed=23   H1   low   N=4  random ok=1 S=[0 1 0 2]      E=   10.874 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.874 wmax=  32.30 t=  0.43
+seed=23   H2   low   N=4  dpcr   ok=1 S=[0 1 0 0]      E=    6.321 T=  266.00 mk=   96.00 nd=    3 yl=  2 Ehet=    7.154 wmax=   0.00 t=  0.46
+seed=23   H2   low   N=4  fixed  ok=1 S=[0 1 0 0]      E=    5.890 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    6.724 wmax=  32.30 t=  0.50
+seed=23   H2   low   N=4  random ok=1 S=[0 1 0 0]      E=    5.890 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    6.724 wmax=  32.30 t=  0.55
+seed=23   H3   low   N=4  dpcr   ok=1 S=[0 1 0 2]      E=   11.304 T=  266.00 mk=   87.00 nd=    3 yl=  2 Ehet=   12.303 wmax=   0.00 t=  0.45
+seed=23   H3   low   N=4  fixed  ok=1 S=[0 1 0 2]      E=   10.874 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   11.873 wmax=  32.30 t=  0.44
+seed=23   H3   low   N=4  random ok=1 S=[0 1 0 2]      E=   10.874 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   11.873 wmax=  32.30 t=  0.44
+seed=23   H2b  low   N=4  dpcr   ok=1 S=[0 1 0 1]      E=    8.731 T=  266.00 mk=   96.00 nd=    3 yl=  2 Ehet=    8.731 wmax=   0.00 t=  0.43
+seed=23   H2b  low   N=4  fixed  ok=1 S=[0 1 0 1]      E=    8.300 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    8.300 wmax=  32.30 t=  0.52
+seed=23   H2b  low   N=4  random ok=1 S=[0 1 0 1]      E=    8.300 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    8.300 wmax=  32.30 t=  0.51
+seed=23   H1   mid   N=8  dpcr   ok=1 S=[2 2 0 1 2 0 0 1] E=   31.488 T=  648.00 mk=  132.00 nd=    5 yl=  4 Ehet=   31.488 wmax=   0.00 t=  1.32
+seed=23   H1   mid   N=8  fixed  ok=1 S=[2 2 0 1 2 0 0 1] E=   29.140 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   29.140 wmax=  32.30 t=  1.20
+seed=23   H1   mid   N=8  random ok=1 S=[2 2 0 1 2 0 0 1] E=   31.488 T=  648.00 mk=  132.00 nd=    5 yl=  4 Ehet=   31.488 wmax=   0.00 t=  1.15
+seed=23   H2   mid   N=8  dpcr   ok=1 S=[0 1 2 0 0 0 0 0] E=   17.363 T=  651.00 mk=  132.00 nd=    5 yl=  4 Ehet=   19.404 wmax=   0.00 t=  1.13
+seed=23   H2   mid   N=8  fixed  ok=1 S=[0 1 2 0 0 0 0 0] E=   16.932 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   18.974 wmax=  32.30 t=  1.10
+seed=23   H2   mid   N=8  random ok=1 S=[0 1 2 0 0 0 0 0] E=   17.363 T=  651.00 mk=  132.00 nd=    5 yl=  4 Ehet=   19.404 wmax=   0.00 t=  1.15
+seed=23   H3   mid   N=8  dpcr   ok=1 S=[2 2 0 1 2 0 0 1] E=   31.488 T=  648.00 mk=  132.00 nd=    5 yl=  4 Ehet=   33.893 wmax=   0.00 t=  1.11
+seed=23   H3   mid   N=8  fixed  ok=1 S=[2 2 0 1 2 0 0 1] E=   29.140 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   31.545 wmax=  32.30 t=  1.15
+seed=23   H3   mid   N=8  random ok=1 S=[2 2 0 1 2 0 0 1] E=   31.488 T=  648.00 mk=  132.00 nd=    5 yl=  4 Ehet=   33.893 wmax=   0.00 t=  1.12
+seed=23   H2b  mid   N=8  dpcr   ok=1 S=[0 1 0 1 0 1 0 1] E=   21.974 T=  651.00 mk=  132.00 nd=    5 yl=  4 Ehet=   21.974 wmax=   0.00 t=  1.14
+seed=23   H2b  mid   N=8  fixed  ok=1 S=[0 1 0 1 0 1 0 1] E=   21.544 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   21.544 wmax=  32.30 t=  1.18
+seed=23   H2b  mid   N=8  random ok=1 S=[0 1 0 1 0 1 0 1] E=   21.974 T=  651.00 mk=  132.00 nd=    5 yl=  4 Ehet=   21.974 wmax=   0.00 t=  1.24
+   [seed 23 done, elapsed 55 s]
+seed=41   H1   low   N=4  dpcr   ok=1 S=[2 0 0 1]      E=    9.873 T=  285.30 mk=   99.80 nd=    3 yl=  2 Ehet=    9.873 wmax=  33.30 t=  0.42
+seed=41   H1   low   N=4  fixed  ok=1 S=[2 0 0 1]      E=    9.873 T=  285.30 mk=   99.80 nd=    3 yl=  2 Ehet=    9.873 wmax=  33.30 t=  0.44
+seed=41   H1   low   N=4  random ok=1 S=[2 0 0 1]      E=    9.873 T=  285.30 mk=   99.80 nd=    3 yl=  2 Ehet=    9.873 wmax=  33.30 t=  0.38
+seed=41   H2   low   N=4  dpcr   ok=1 S=[0 1 0 0]      E=    6.279 T=  265.00 mk=   96.00 nd=    3 yl=  2 Ehet=    7.107 wmax=   0.00 t=  0.41
+seed=41   H2   low   N=4  fixed  ok=1 S=[0 1 0 0]      E=    5.933 T=  286.70 mk=  100.20 nd=    3 yl=  2 Ehet=    6.760 wmax=  33.70 t=  0.42
+seed=41   H2   low   N=4  random ok=1 S=[0 1 0 0]      E=    5.933 T=  286.70 mk=  100.20 nd=    3 yl=  2 Ehet=    6.760 wmax=  33.70 t=  0.40
+seed=41   H3   low   N=4  dpcr   ok=1 S=[2 0 0 1]      E=    9.873 T=  285.30 mk=   99.80 nd=    3 yl=  2 Ehet=   10.700 wmax=  33.30 t=  0.39
+seed=41   H3   low   N=4  fixed  ok=1 S=[2 0 0 1]      E=    9.873 T=  285.30 mk=   99.80 nd=    3 yl=  2 Ehet=   10.700 wmax=  33.30 t=  0.39
+seed=41   H3   low   N=4  random ok=1 S=[2 0 0 1]      E=    9.873 T=  285.30 mk=   99.80 nd=    3 yl=  2 Ehet=   10.700 wmax=  33.30 t=  0.41
+seed=41   H2b  low   N=4  dpcr   ok=1 S=[0 1 0 1]      E=    8.685 T=  265.00 mk=   96.00 nd=    3 yl=  2 Ehet=    8.685 wmax=   0.00 t=  0.40
+seed=41   H2b  low   N=4  fixed  ok=1 S=[0 1 0 1]      E=    8.339 T=  286.70 mk=  100.20 nd=    3 yl=  2 Ehet=    8.339 wmax=  33.70 t=  0.45
+seed=41   H2b  low   N=4  random ok=1 S=[0 1 0 1]      E=    8.339 T=  286.70 mk=  100.20 nd=    3 yl=  2 Ehet=    8.339 wmax=  33.70 t=  0.41
+seed=41   H1   mid   N=8  dpcr   ok=1 S=[1 1 2 0 0 2 0 2] E=   32.442 T=  670.30 mk=  132.00 nd=    5 yl=  4 Ehet=   32.442 wmax=  33.30 t=  1.19
+seed=41   H1   mid   N=8  fixed  ok=1 S=[1 1 2 0 0 2 0 2] E=   32.442 T=  670.30 mk=  132.00 nd=    5 yl=  4 Ehet=   32.442 wmax=  33.30 t=  1.13
+seed=41   H1   mid   N=8  random ok=1 S=[1 1 2 0 0 2 0 2] E=   33.443 T=  650.00 mk=  132.00 nd=    5 yl=  4 Ehet=   33.443 wmax=   0.00 t=  1.21
+seed=41   H2   mid   N=8  dpcr   ok=1 S=[0 1 2 0 0 0 0 0] E=   18.024 T=  650.00 mk=  132.00 nd=    5 yl=  4 Ehet=   20.107 wmax=   0.00 t=  1.20
+seed=41   H2   mid   N=8  fixed  ok=1 S=[0 1 2 0 0 0 0 0] E=   17.678 T=  671.70 mk=  132.00 nd=    5 yl=  4 Ehet=   19.761 wmax=  33.70 t=  1.18
+seed=41   H2   mid   N=8  random ok=1 S=[0 1 2 0 0 0 0 0] E=   18.024 T=  650.00 mk=  132.00 nd=    5 yl=  4 Ehet=   20.107 wmax=   0.00 t=  1.23
+seed=41   H3   mid   N=8  dpcr   ok=1 S=[1 1 2 0 0 2 0 2] E=   32.442 T=  670.30 mk=  132.00 nd=    5 yl=  4 Ehet=   34.969 wmax=  33.30 t=  1.16
+seed=41   H3   mid   N=8  fixed  ok=1 S=[1 1 2 0 0 2 0 2] E=   32.442 T=  670.30 mk=  132.00 nd=    5 yl=  4 Ehet=   34.969 wmax=  33.30 t=  1.20
+seed=41   H3   mid   N=8  random ok=1 S=[1 1 2 0 0 2 0 2] E=   33.443 T=  650.00 mk=  132.00 nd=    5 yl=  4 Ehet=   35.969 wmax=   0.00 t=  1.13
+seed=41   H2b  mid   N=8  dpcr   ok=1 S=[0 1 0 1 0 1 0 1] E=   22.222 T=  650.00 mk=  132.00 nd=    5 yl=  4 Ehet=   22.222 wmax=   0.00 t=  1.16
+seed=41   H2b  mid   N=8  fixed  ok=1 S=[0 1 0 1 0 1 0 1] E=   21.876 T=  671.70 mk=  132.00 nd=    5 yl=  4 Ehet=   21.876 wmax=  33.70 t=  1.16
+seed=41   H2b  mid   N=8  random ok=1 S=[0 1 0 1 0 1 0 1] E=   22.222 T=  650.00 mk=  132.00 nd=    5 yl=  4 Ehet=   22.222 wmax=   0.00 t=  1.18
+   [seed 41 done, elapsed 75 s]
+seed=53   H1   low   N=4  dpcr   ok=1 S=[1 0 0 2]      E=   10.632 T=  287.70 mk=  100.20 nd=    3 yl=  2 Ehet=   10.632 wmax=  33.70 t=  0.40
+seed=53   H1   low   N=4  fixed  ok=1 S=[1 0 0 2]      E=   10.632 T=  287.70 mk=  100.20 nd=    3 yl=  2 Ehet=   10.632 wmax=  33.70 t=  0.37
+seed=53   H1   low   N=4  random ok=1 S=[1 0 0 2]      E=   10.913 T=  268.00 mk=   87.00 nd=    3 yl=  2 Ehet=   10.913 wmax=   0.00 t=  0.43
+seed=53   H2   low   N=4  dpcr   ok=1 S=[0 1 0 0]      E=    6.516 T=  268.00 mk=   98.00 nd=    3 yl=  2 Ehet=    7.350 wmax=   0.00 t=  0.43
+seed=53   H2   low   N=4  fixed  ok=1 S=[0 1 0 0]      E=    6.235 T=  287.70 mk=  100.20 nd=    3 yl=  2 Ehet=    7.070 wmax=  33.70 t=  0.43
+seed=53   H2   low   N=4  random ok=1 S=[0 1 0 0]      E=    6.516 T=  268.00 mk=   98.00 nd=    3 yl=  2 Ehet=    7.350 wmax=   0.00 t=  0.43
+seed=53   H3   low   N=4  dpcr   ok=1 S=[1 0 0 2]      E=   10.632 T=  287.70 mk=  100.20 nd=    3 yl=  2 Ehet=   11.542 wmax=  33.70 t=  0.41
+seed=53   H3   low   N=4  fixed  ok=1 S=[1 0 0 2]      E=   10.632 T=  287.70 mk=  100.20 nd=    3 yl=  2 Ehet=   11.542 wmax=  33.70 t=  0.38
+seed=53   H3   low   N=4  random ok=1 S=[1 0 0 2]      E=   10.913 T=  268.00 mk=   87.00 nd=    3 yl=  2 Ehet=   11.822 wmax=   0.00 t=  0.37
+seed=53   H2b  low   N=4  dpcr   ok=1 S=[0 1 0 1]      E=    8.954 T=  268.00 mk=   98.00 nd=    3 yl=  2 Ehet=    8.954 wmax=   0.00 t=  0.39
+seed=53   H2b  low   N=4  fixed  ok=1 S=[0 1 0 1]      E=    8.673 T=  287.70 mk=  100.20 nd=    3 yl=  2 Ehet=    8.673 wmax=  33.70 t=  0.45
+seed=53   H2b  low   N=4  random ok=1 S=[0 1 0 1]      E=    8.954 T=  268.00 mk=   87.00 nd=    3 yl=  2 Ehet=    8.954 wmax=   0.00 t=  0.39
+seed=53   H1   mid   N=8  dpcr   ok=1 S=[2 2 0 0 0 1 1 2] E=   33.303 T=  673.70 mk=  132.00 nd=    4 yl=  3 Ehet=   33.303 wmax=  33.70 t=  0.95
+seed=53   H1   mid   N=8  fixed  ok=1 S=[2 2 0 0 0 1 1 2] E=   33.303 T=  673.70 mk=  132.00 nd=    4 yl=  3 Ehet=   33.303 wmax=  33.70 t=  0.91
+seed=53   H1   mid   N=8  random ok=1 S=[2 2 0 0 0 1 1 2] E=   33.583 T=  654.00 mk=  132.00 nd=    4 yl=  3 Ehet=   33.583 wmax=   0.00 t=  0.98
+seed=53   H2   mid   N=8  dpcr   ok=1 S=[0 1 2 0 0 0 0 0] E=   18.375 T=  654.00 mk=  132.00 nd=    5 yl=  4 Ehet=   20.478 wmax=   0.00 t=  1.26
+seed=53   H2   mid   N=8  fixed  ok=1 S=[0 1 2 0 0 0 0 0] E=   18.094 T=  673.70 mk=  132.00 nd=    5 yl=  4 Ehet=   20.197 wmax=  33.70 t=  1.21
+seed=53   H2   mid   N=8  random ok=1 S=[0 1 2 0 0 0 0 0] E=   18.375 T=  654.00 mk=  133.00 nd=    5 yl=  4 Ehet=   20.478 wmax=   0.00 t=  1.25
+seed=53   H3   mid   N=8  dpcr   ok=1 S=[2 2 0 0 0 1 1 2] E=   33.303 T=  673.70 mk=  132.00 nd=    4 yl=  3 Ehet=   35.866 wmax=  33.70 t=  0.95
+seed=53   H3   mid   N=8  fixed  ok=1 S=[2 2 0 0 0 1 1 2] E=   33.303 T=  673.70 mk=  132.00 nd=    4 yl=  3 Ehet=   35.866 wmax=  33.70 t=  0.94
+seed=53   H3   mid   N=8  random ok=1 S=[2 2 0 0 0 1 1 2] E=   33.583 T=  654.00 mk=  132.00 nd=    4 yl=  3 Ehet=   36.146 wmax=   0.00 t=  0.93
+seed=53   H2b  mid   N=8  dpcr   ok=1 S=[0 1 0 1 0 1 0 1] E=   22.572 T=  653.00 mk=  132.00 nd=    5 yl=  4 Ehet=   22.572 wmax=   0.00 t=  1.13
+seed=53   H2b  mid   N=8  fixed  ok=1 S=[0 1 0 1 0 1 0 1] E=   22.291 T=  672.70 mk=  132.00 nd=    5 yl=  4 Ehet=   22.291 wmax=  33.70 t=  1.14
+seed=53   H2b  mid   N=8  random ok=1 S=[0 1 0 1 0 1 0 1] E=   22.572 T=  653.00 mk=  132.00 nd=    5 yl=  4 Ehet=   22.572 wmax=   0.00 t=  1.14
+   [seed 53 done, elapsed 94 s]
+seed=67   H1   low   N=4  dpcr   ok=1 S=[2 0 0 1]      E=    9.843 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    9.843 wmax=  32.30 t=  0.43
+seed=67   H1   low   N=4  fixed  ok=1 S=[2 0 0 1]      E=    9.843 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    9.843 wmax=  32.30 t=  0.42
+seed=67   H1   low   N=4  random ok=1 S=[2 0 0 1]      E=    9.843 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    9.843 wmax=  32.30 t=  0.40
+seed=67   H2   low   N=4  dpcr   ok=1 S=[0 1 0 0]      E=    6.472 T=  262.00 mk=   96.00 nd=    3 yl=  2 Ehet=    7.322 wmax=   0.00 t=  0.42
+seed=67   H2   low   N=4  fixed  ok=1 S=[0 1 0 0]      E=    6.019 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    6.869 wmax=  32.30 t=  0.41
+seed=67   H2   low   N=4  random ok=1 S=[0 1 0 0]      E=    6.019 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    6.869 wmax=  32.30 t=  0.41
+seed=67   H3   low   N=4  dpcr   ok=1 S=[2 0 0 1]      E=    9.843 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.693 wmax=  32.30 t=  0.40
+seed=67   H3   low   N=4  fixed  ok=1 S=[2 0 0 1]      E=    9.843 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.693 wmax=  32.30 t=  0.38
+seed=67   H3   low   N=4  random ok=1 S=[2 0 0 1]      E=    9.843 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.693 wmax=  32.30 t=  0.40
+seed=67   H2b  low   N=4  dpcr   ok=1 S=[0 1 0 1]      E=    8.953 T=  262.00 mk=   96.00 nd=    3 yl=  2 Ehet=    8.953 wmax=   0.00 t=  0.37
+seed=67   H2b  low   N=4  fixed  ok=1 S=[0 1 0 1]      E=    8.500 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    8.500 wmax=  32.30 t=  0.41
+seed=67   H2b  low   N=4  random ok=1 S=[0 1 0 1]      E=    8.500 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    8.500 wmax=  32.30 t=  0.39
+seed=67   H1   mid   N=8  dpcr   ok=1 S=[1 2 1 0 0 0 2 2] E=   33.010 T=  665.30 mk=  132.00 nd=    7 yl=  4 Ehet=   33.010 wmax=  32.30 t=  1.52
+seed=67   H1   mid   N=8  fixed  ok=1 S=[1 2 1 0 0 0 2 2] E=   33.010 T=  665.30 mk=  132.00 nd=    7 yl=  4 Ehet=   33.010 wmax=  32.30 t=  1.49
+seed=67   H1   mid   N=8  random ok=1 S=[1 2 1 0 0 0 2 2] E=   34.284 T=  647.00 mk=  132.00 nd=    7 yl=  4 Ehet=   34.284 wmax=   0.00 t=  1.53
+seed=67   H2   mid   N=8  dpcr   ok=1 S=[0 1 2 0 0 0 0 0] E=   17.964 T=  647.00 mk=  132.00 nd=    8 yl=  4 Ehet=   20.069 wmax=   0.00 t=  1.71
+seed=67   H2   mid   N=8  fixed  ok=1 S=[0 1 2 0 0 0 0 0] E=   17.511 T=  665.30 mk=  132.00 nd=    7 yl=  4 Ehet=   19.616 wmax=  32.30 t=  1.46
+seed=67   H2   mid   N=8  random ok=1 S=[0 1 2 0 0 0 0 0] E=   17.964 T=  647.00 mk=  132.00 nd=    7 yl=  4 Ehet=   20.069 wmax=   0.00 t=  1.56
+seed=67   H3   mid   N=8  dpcr   ok=1 S=[1 2 1 0 0 0 2 2] E=   33.010 T=  665.30 mk=  132.00 nd=    7 yl=  4 Ehet=   35.479 wmax=  32.30 t=  1.49
+seed=67   H3   mid   N=8  fixed  ok=1 S=[1 2 1 0 0 0 2 2] E=   33.010 T=  665.30 mk=  132.00 nd=    7 yl=  4 Ehet=   35.479 wmax=  32.30 t=  1.49
+seed=67   H3   mid   N=8  random ok=1 S=[1 2 1 0 0 0 2 2] E=   34.284 T=  647.00 mk=  132.00 nd=    7 yl=  4 Ehet=   36.753 wmax=   0.00 t=  1.53
+seed=67   H2b  mid   N=8  dpcr   ok=1 S=[0 1 0 1 0 1 0 1] E=   22.658 T=  647.00 mk=  132.00 nd=    8 yl=  4 Ehet=   22.658 wmax=   0.00 t=  1.66
+seed=67   H2b  mid   N=8  fixed  ok=1 S=[0 1 0 1 0 1 0 1] E=   22.205 T=  665.30 mk=  132.00 nd=    7 yl=  4 Ehet=   22.205 wmax=  32.30 t=  1.46
+seed=67   H2b  mid   N=8  random ok=1 S=[0 1 0 1 0 1 0 1] E=   22.658 T=  647.00 mk=  132.00 nd=    7 yl=  4 Ehet=   22.658 wmax=   0.00 t=  1.50
+   [seed 67 done, elapsed 119 s]
+seed=79   H1   low   N=4  dpcr   ok=1 S=[0 0 2 1]      E=   10.481 T=  263.00 mk=   87.00 nd=    3 yl=  2 Ehet=   10.481 wmax=   0.00 t=  0.38
+seed=79   H1   low   N=4  fixed  ok=1 S=[0 0 2 1]      E=   10.016 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.016 wmax=  32.30 t=  0.38
+seed=79   H1   low   N=4  random ok=1 S=[0 0 2 1]      E=   10.016 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.016 wmax=  32.30 t=  0.41
+seed=79   H2   low   N=4  dpcr   ok=1 S=[0 1 0 0]      E=    6.576 T=  263.00 mk=   96.00 nd=    3 yl=  2 Ehet=    7.438 wmax=   0.00 t=  0.37
+seed=79   H2   low   N=4  fixed  ok=1 S=[0 1 0 0]      E=    6.111 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    6.973 wmax=  32.30 t=  0.38
+seed=79   H2   low   N=4  random ok=1 S=[0 1 0 0]      E=    6.111 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    6.973 wmax=  32.30 t=  0.40
+seed=79   H3   low   N=4  dpcr   ok=1 S=[0 0 2 1]      E=   10.481 T=  263.00 mk=   87.00 nd=    3 yl=  2 Ehet=   11.343 wmax=   0.00 t=  0.42
+seed=79   H3   low   N=4  fixed  ok=1 S=[0 0 2 1]      E=   10.016 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.878 wmax=  32.30 t=  0.39
+seed=79   H3   low   N=4  random ok=1 S=[0 0 2 1]      E=   10.016 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.878 wmax=  32.30 t=  0.38
+seed=79   H2b  low   N=4  dpcr   ok=1 S=[0 1 0 1]      E=    9.021 T=  263.00 mk=   96.00 nd=    3 yl=  2 Ehet=    9.021 wmax=   0.00 t=  0.38
+seed=79   H2b  low   N=4  fixed  ok=1 S=[0 1 0 1]      E=    8.556 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    8.556 wmax=  32.30 t=  0.38
+seed=79   H2b  low   N=4  random ok=1 S=[0 1 0 1]      E=    8.556 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    8.556 wmax=  32.30 t=  0.39
+seed=79   H1   mid   N=8  dpcr   ok=1 S=[2 0 2 1 2 0 1 0] E=   32.090 T=  647.00 mk=  132.00 nd=    5 yl=  4 Ehet=   32.090 wmax=   0.00 t=  1.13
+seed=79   H1   mid   N=8  fixed  ok=1 S=[2 0 2 1 2 0 1 0] E=   29.704 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   29.704 wmax=  32.30 t=  1.17
+seed=79   H1   mid   N=8  random ok=1 S=[2 0 2 1 2 0 1 0] E=   29.704 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   29.704 wmax=  32.30 t=  1.14
+seed=79   H2   mid   N=8  dpcr   ok=1 S=[0 1 2 0 0 0 0 0] E=   18.011 T=  648.00 mk=  132.00 nd=    5 yl=  4 Ehet=   20.189 wmax=   0.00 t=  1.15
+seed=79   H2   mid   N=8  fixed  ok=1 S=[0 1 2 0 0 0 0 0] E=   17.545 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   19.723 wmax=  32.30 t=  1.11
+seed=79   H2   mid   N=8  random ok=1 S=[0 1 2 0 0 0 0 0] E=   17.545 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   19.723 wmax=  32.30 t=  1.14
+seed=79   H3   mid   N=8  dpcr   ok=1 S=[2 0 2 1 2 0 1 0] E=   32.090 T=  647.00 mk=  132.00 nd=    5 yl=  4 Ehet=   34.338 wmax=   0.00 t=  1.09
+seed=79   H3   mid   N=8  fixed  ok=1 S=[2 0 2 1 2 0 1 0] E=   29.704 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   31.952 wmax=  32.30 t=  1.19
+seed=79   H3   mid   N=8  random ok=1 S=[2 0 2 1 2 0 1 0] E=   29.704 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   31.952 wmax=  32.30 t=  1.11
+seed=79   H2b  mid   N=8  dpcr   ok=1 S=[0 1 0 1 0 1 0 1] E=   23.076 T=  648.00 mk=  132.00 nd=    5 yl=  4 Ehet=   23.076 wmax=   0.00 t=  1.15
+seed=79   H2b  mid   N=8  fixed  ok=1 S=[0 1 0 1 0 1 0 1] E=   22.611 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   22.611 wmax=  32.30 t=  1.08
+seed=79   H2b  mid   N=8  random ok=1 S=[0 1 0 1 0 1 0 1] E=   22.611 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   22.611 wmax=  32.30 t=  1.30
+   [seed 79 done, elapsed 139 s]
+seed=97   H1   low   N=4  dpcr   ok=1 S=[2 1 0 0]      E=    9.365 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    9.365 wmax=  32.30 t=  0.37
+seed=97   H1   low   N=4  fixed  ok=1 S=[2 1 0 0]      E=    9.365 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    9.365 wmax=  32.30 t=  0.39
+seed=97   H1   low   N=4  random ok=0 S=[2 1 0 0]      E=      Inf T=     Inf mk=     Inf nd=  858 yl=  1 Ehet=    0.000 wmax=   0.00 t=120.31
+seed=97   H2   low   N=4  dpcr   ok=1 S=[0 1 0 0]      E=    6.139 T=  266.00 mk=   96.00 nd=    3 yl=  2 Ehet=    6.939 wmax=   0.00 t=  0.44
+seed=97   H2   low   N=4  fixed  ok=1 S=[0 1 0 0]      E=    5.700 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    6.500 wmax=  32.30 t=  0.41
+seed=97   H2   low   N=4  random ok=1 S=[0 1 0 0]      E=    6.139 T=  266.00 mk=   96.00 nd=    3 yl=  2 Ehet=    6.939 wmax=   0.00 t=  0.40
+seed=97   H3   low   N=4  dpcr   ok=1 S=[2 1 0 0]      E=    9.365 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.164 wmax=  32.30 t=  0.39
+seed=97   H3   low   N=4  fixed  ok=1 S=[2 1 0 0]      E=    9.365 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.164 wmax=  32.30 t=  0.40
+seed=97   H3   low   N=4  random ok=0 S=[2 1 0 0]      E=      Inf T=     Inf mk=     Inf nd=  946 yl=  1 Ehet=    0.000 wmax=   0.00 t=120.18
+seed=97   H2b  low   N=4  dpcr   ok=1 S=[0 1 0 1]      E=    8.496 T=  266.00 mk=   96.00 nd=    3 yl=  2 Ehet=    8.496 wmax=   0.00 t=  0.35
+seed=97   H2b  low   N=4  fixed  ok=1 S=[0 1 0 1]      E=    8.057 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    8.057 wmax=  32.30 t=  0.31
+seed=97   H2b  low   N=4  random ok=1 S=[0 1 0 1]      E=    8.496 T=  266.00 mk=   87.00 nd=    3 yl=  2 Ehet=    8.496 wmax=   0.00 t=  0.34
+seed=97   H1   mid   N=8  dpcr   ok=1 S=[2 1 0 0 0 2 2 1] E=   29.347 T=  665.30 mk=  132.00 nd=    8 yl=  5 Ehet=   29.347 wmax=  32.30 t=  1.45
+seed=97   H1   mid   N=8  fixed  ok=1 S=[2 1 0 0 0 2 2 1] E=   27.961 T=  704.90 mk=  132.00 nd=   10 yl=  5 Ehet=   27.961 wmax=  48.60 t=  1.75
+seed=97   H1   mid   N=8  random ok=1 S=[2 1 0 0 0 2 2 1] E=   31.789 T=  651.00 mk=  132.00 nd=    8 yl=  5 Ehet=   31.789 wmax=   0.00 t=  1.44
+seed=97   H2   mid   N=8  dpcr   ok=1 S=[0 1 2 0 0 0 0 0] E=   16.820 T=  690.60 mk=  132.00 nd=    9 yl=  5 Ehet=   18.737 wmax=  48.60 t=  1.69
+seed=97   H2   mid   N=8  fixed  ok=1 S=[0 1 2 0 0 0 0 0] E=   16.382 T=  704.90 mk=  132.00 nd=    8 yl=  5 Ehet=   18.298 wmax=  48.60 t=  1.51
+seed=97   H2   mid   N=8  random ok=1 S=[0 1 2 0 0 0 0 0] E=   17.085 T=  651.00 mk=  132.00 nd=    8 yl=  5 Ehet=   19.090 wmax=   0.00 t=  1.44
+seed=97   H3   mid   N=8  dpcr   ok=1 S=[2 1 0 0 0 2 2 1] E=   29.347 T=  665.30 mk=  132.00 nd=    8 yl=  5 Ehet=   31.680 wmax=  32.30 t=  1.46
+seed=97   H3   mid   N=8  fixed  ok=1 S=[2 1 0 0 0 2 2 1] E=   27.961 T=  704.90 mk=  132.00 nd=   10 yl=  5 Ehet=   30.171 wmax=  48.60 t=  1.77
+seed=97   H3   mid   N=8  random ok=1 S=[2 1 0 0 0 2 2 1] E=   31.789 T=  651.00 mk=  132.00 nd=    8 yl=  5 Ehet=   34.122 wmax=   0.00 t=  1.43
+seed=97   H2b  mid   N=8  dpcr   ok=1 S=[0 1 0 1 0 1 0 1] E=   21.702 T=  651.00 mk=  132.00 nd=    9 yl=  5 Ehet=   21.702 wmax=   0.00 t=  1.67
+seed=97   H2b  mid   N=8  fixed  ok=1 S=[0 1 0 1 0 1 0 1] E=   20.507 T=  704.90 mk=  132.00 nd=   10 yl=  5 Ehet=   20.507 wmax=  48.60 t=  1.77
+seed=97   H2b  mid   N=8  random ok=1 S=[0 1 0 1 0 1 0 1] E=   21.703 T=  651.00 mk=  132.00 nd=   10 yl=  5 Ehet=   21.703 wmax=   0.00 t=  1.95
+   [seed 97 done, elapsed 404 s]
+seed=107  H1   low   N=4  dpcr   ok=1 S=[1 0 0 2]      E=   10.235 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.235 wmax=  32.30 t=  0.36
+seed=107  H1   low   N=4  fixed  ok=1 S=[1 0 0 2]      E=   10.235 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.235 wmax=  32.30 t=  0.41
+seed=107  H1   low   N=4  random ok=1 S=[1 0 0 2]      E=   10.235 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.235 wmax=  32.30 t=  0.38
+seed=107  H2   low   N=4  dpcr   ok=1 S=[0 1 0 0]      E=    6.296 T=  262.00 mk=   96.00 nd=    3 yl=  2 Ehet=    7.133 wmax=   0.00 t=  0.33
+seed=107  H2   low   N=4  fixed  ok=1 S=[0 1 0 0]      E=    5.883 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    6.720 wmax=  32.30 t=  0.37
+seed=107  H2   low   N=4  random ok=1 S=[0 1 0 0]      E=    5.883 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    6.720 wmax=  32.30 t=  0.35
+seed=107  H3   low   N=4  dpcr   ok=1 S=[1 0 0 2]      E=   10.235 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   11.146 wmax=  32.30 t=  0.33
+seed=107  H3   low   N=4  fixed  ok=1 S=[1 0 0 2]      E=   10.235 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   11.146 wmax=  32.30 t=  0.36
+seed=107  H3   low   N=4  random ok=1 S=[1 0 0 2]      E=   10.235 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=   11.146 wmax=  32.30 t=  0.33
+seed=107  H2b  low   N=4  dpcr   ok=1 S=[0 1 0 1]      E=    8.790 T=  262.00 mk=   96.00 nd=    3 yl=  2 Ehet=    8.790 wmax=   0.00 t=  0.34
+seed=107  H2b  low   N=4  fixed  ok=1 S=[0 1 0 1]      E=    8.377 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    8.377 wmax=  32.30 t=  0.37
+seed=107  H2b  low   N=4  random ok=1 S=[0 1 0 1]      E=    8.377 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    8.377 wmax=  32.30 t=  0.34
+seed=107  H1   mid   N=8  dpcr   ok=1 S=[1 0 2 0 2 2 0 1] E=   30.143 T=  647.00 mk=  132.00 nd=    5 yl=  4 Ehet=   30.143 wmax=   0.00 t=  1.01
+seed=107  H1   mid   N=8  fixed  ok=1 S=[1 0 2 0 2 2 0 1] E=   28.974 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   28.974 wmax=  32.30 t=  0.99
+seed=107  H1   mid   N=8  random ok=1 S=[1 0 2 0 2 2 0 1] E=   28.965 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   28.965 wmax=  32.30 t=  0.98
+seed=107  H2   mid   N=8  dpcr   ok=1 S=[0 1 2 0 0 0 0 0] E=   17.694 T=  647.00 mk=  132.00 nd=    5 yl=  4 Ehet=   19.769 wmax=   0.00 t=  1.05
+seed=107  H2   mid   N=8  fixed  ok=1 S=[0 1 2 0 0 0 0 0] E=   17.281 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   19.356 wmax=  32.30 t=  0.98
+seed=107  H2   mid   N=8  random ok=1 S=[0 1 2 0 0 0 0 0] E=   17.281 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   19.356 wmax=  32.30 t=  0.98
+seed=107  H3   mid   N=8  dpcr   ok=1 S=[1 0 2 0 2 2 0 1] E=   30.143 T=  647.00 mk=  132.00 nd=    5 yl=  4 Ehet=   32.438 wmax=   0.00 t=  0.98
+seed=107  H3   mid   N=8  fixed  ok=1 S=[1 0 2 0 2 2 0 1] E=   28.974 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   31.269 wmax=  32.30 t=  1.04
+seed=107  H3   mid   N=8  random ok=1 S=[1 0 2 0 2 2 0 1] E=   28.965 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   31.259 wmax=  32.30 t=  0.96
+seed=107  H2b  mid   N=8  dpcr   ok=1 S=[0 1 0 1 0 1 0 1] E=   22.348 T=  647.00 mk=  132.00 nd=    5 yl=  4 Ehet=   22.348 wmax=   0.00 t=  1.00
+seed=107  H2b  mid   N=8  fixed  ok=1 S=[0 1 0 1 0 1 0 1] E=   21.934 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   21.934 wmax=  32.30 t=  0.98
+seed=107  H2b  mid   N=8  random ok=1 S=[0 1 0 1 0 1 0 1] E=   21.934 T=  665.30 mk=  132.00 nd=    5 yl=  4 Ehet=   21.934 wmax=  32.30 t=  1.03
+   [seed 107 done, elapsed 422 s]
+seed=127  H1   low   N=4  dpcr   ok=1 S=[0 0 2 1]      E=    9.824 T=  264.00 mk=   87.00 nd=    3 yl=  2 Ehet=    9.824 wmax=   0.00 t=  0.33
+seed=127  H1   low   N=4  fixed  ok=1 S=[0 0 2 1]      E=    9.434 T=  281.30 mk=   96.80 nd=    3 yl=  2 Ehet=    9.434 wmax=  32.30 t=  0.32
+seed=127  H1   low   N=4  random ok=1 S=[0 0 2 1]      E=    9.824 T=  264.00 mk=   87.00 nd=    3 yl=  2 Ehet=    9.824 wmax=   0.00 t=  0.33
+seed=127  H2   low   N=4  dpcr   ok=1 S=[0 1 0 0]      E=    6.106 T=  264.00 mk=   97.00 nd=    3 yl=  2 Ehet=    6.923 wmax=   0.00 t=  0.33
+seed=127  H2   low   N=4  fixed  ok=1 S=[0 1 0 0]      E=    5.716 T=  281.30 mk=   97.00 nd=    3 yl=  2 Ehet=    6.533 wmax=  32.30 t=  0.32
+seed=127  H2   low   N=4  random ok=1 S=[0 1 0 0]      E=    6.106 T=  264.00 mk=   97.00 nd=    3 yl=  2 Ehet=    6.923 wmax=   0.00 t=  0.34
+seed=127  H3   low   N=4  dpcr   ok=1 S=[0 0 2 1]      E=    9.824 T=  264.00 mk=   87.00 nd=    3 yl=  2 Ehet=   10.641 wmax=   0.00 t=  0.34
+seed=127  H3   low   N=4  fixed  ok=1 S=[0 0 2 1]      E=    9.434 T=  281.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.251 wmax=  32.30 t=  0.33
+seed=127  H3   low   N=4  random ok=1 S=[0 0 2 1]      E=    9.824 T=  264.00 mk=   87.00 nd=    3 yl=  2 Ehet=   10.641 wmax=   0.00 t=  0.34
+seed=127  H2b  low   N=4  dpcr   ok=1 S=[0 1 0 1]      E=    8.586 T=  264.00 mk=   97.00 nd=    3 yl=  2 Ehet=    8.586 wmax=   0.00 t=  0.34
+seed=127  H2b  low   N=4  fixed  ok=1 S=[0 1 0 1]      E=    8.196 T=  281.30 mk=   97.00 nd=    3 yl=  2 Ehet=    8.196 wmax=  32.30 t=  0.33
+seed=127  H2b  low   N=4  random ok=1 S=[0 1 0 1]      E=    8.586 T=  264.00 mk=   97.00 nd=    3 yl=  2 Ehet=    8.586 wmax=   0.00 t=  0.31
+seed=127  H1   mid   N=8  dpcr   ok=1 S=[2 0 0 1 2 2 1 0] E=   31.059 T=  649.00 mk=  132.00 nd=    5 yl=  4 Ehet=   31.059 wmax=   0.00 t=  0.98
+seed=127  H1   mid   N=8  fixed  ok=1 S=[2 0 0 1 2 2 1 0] E=   28.945 T=  666.30 mk=  132.00 nd=    5 yl=  4 Ehet=   28.945 wmax=  32.30 t=  1.02
+seed=127  H1   mid   N=8  random ok=1 S=[2 0 0 1 2 2 1 0] E=   28.945 T=  666.30 mk=  132.00 nd=    5 yl=  4 Ehet=   28.945 wmax=  32.30 t=  1.03
+seed=127  H2   mid   N=8  dpcr   ok=1 S=[0 1 2 0 0 0 0 0] E=   17.252 T=  649.00 mk=  132.00 nd=    5 yl=  4 Ehet=   19.295 wmax=   0.00 t=  1.04
+seed=127  H2   mid   N=8  fixed  ok=1 S=[0 1 2 0 0 0 0 0] E=   16.862 T=  666.30 mk=  132.00 nd=    5 yl=  4 Ehet=   18.905 wmax=  32.30 t=  0.98
+seed=127  H2   mid   N=8  random ok=1 S=[0 1 2 0 0 0 0 0] E=   16.862 T=  666.30 mk=  132.00 nd=    5 yl=  4 Ehet=   18.905 wmax=  32.30 t=  1.00
+seed=127  H3   mid   N=8  dpcr   ok=1 S=[2 0 0 1 2 2 1 0] E=   31.059 T=  649.00 mk=  132.00 nd=    5 yl=  4 Ehet=   33.360 wmax=   0.00 t=  0.97
+seed=127  H3   mid   N=8  fixed  ok=1 S=[2 0 0 1 2 2 1 0] E=   28.945 T=  666.30 mk=  132.00 nd=    5 yl=  4 Ehet=   31.246 wmax=  32.30 t=  1.04
+seed=127  H3   mid   N=8  random ok=1 S=[2 0 0 1 2 2 1 0] E=   28.945 T=  666.30 mk=  132.00 nd=    5 yl=  4 Ehet=   31.246 wmax=  32.30 t=  0.97
+seed=127  H2b  mid   N=8  dpcr   ok=1 S=[0 1 0 1 0 1 0 1] E=   21.958 T=  649.00 mk=  132.00 nd=    5 yl=  4 Ehet=   21.958 wmax=   0.00 t=  0.97
+seed=127  H2b  mid   N=8  fixed  ok=1 S=[0 1 0 1 0 1 0 1] E=   21.568 T=  666.30 mk=  132.00 nd=    5 yl=  4 Ehet=   21.568 wmax=  32.30 t=  0.99
+seed=127  H2b  mid   N=8  random ok=1 S=[0 1 0 1 0 1 0 1] E=   21.568 T=  666.30 mk=  132.00 nd=    5 yl=  4 Ehet=   21.568 wmax=  32.30 t=  1.03
+   [seed 127 done, elapsed 440 s]
+seed=139  H1   low   N=4  dpcr   ok=1 S=[1 0 0 2]      E=   10.621 T=  281.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.621 wmax=  32.30 t=  0.37
+seed=139  H1   low   N=4  fixed  ok=1 S=[1 0 0 2]      E=   10.621 T=  281.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.621 wmax=  32.30 t=  0.34
+seed=139  H1   low   N=4  random ok=1 S=[1 0 0 2]      E=   10.621 T=  281.30 mk=   96.80 nd=    3 yl=  2 Ehet=   10.621 wmax=  32.30 t=  0.33
+seed=139  H2   low   N=4  dpcr   ok=1 S=[0 1 0 0]      E=    6.785 T=  265.00 mk=   97.00 nd=    3 yl=  2 Ehet=    7.671 wmax=   0.00 t=  0.35
+seed=139  H2   low   N=4  fixed  ok=1 S=[0 1 0 0]      E=    6.362 T=  281.30 mk=   97.00 nd=    3 yl=  2 Ehet=    7.247 wmax=  32.30 t=  0.37
+seed=139  H2   low   N=4  random ok=1 S=[0 1 0 0]      E=    6.362 T=  281.30 mk=   97.00 nd=    3 yl=  2 Ehet=    7.247 wmax=  32.30 t=  0.33
+seed=139  H3   low   N=4  dpcr   ok=1 S=[1 0 0 2]      E=   10.621 T=  281.30 mk=   96.80 nd=    3 yl=  2 Ehet=   11.581 wmax=  32.30 t=  0.37
+seed=139  H3   low   N=4  fixed  ok=1 S=[1 0 0 2]      E=   10.621 T=  281.30 mk=   96.80 nd=    3 yl=  2 Ehet=   11.581 wmax=  32.30 t=  0.35
+seed=139  H3   low   N=4  random ok=1 S=[1 0 0 2]      E=   10.621 T=  281.30 mk=   96.80 nd=    3 yl=  2 Ehet=   11.581 wmax=  32.30 t=  0.39
+seed=139  H2b  low   N=4  dpcr   ok=1 S=[0 1 0 1]      E=    9.282 T=  264.00 mk=   96.00 nd=    3 yl=  2 Ehet=    9.282 wmax=   0.00 t=  0.34
+seed=139  H2b  low   N=4  fixed  ok=1 S=[0 1 0 1]      E=    8.859 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    8.859 wmax=  32.30 t=  0.35
+seed=139  H2b  low   N=4  random ok=1 S=[0 1 0 1]      E=    8.859 T=  280.30 mk=   96.80 nd=    3 yl=  2 Ehet=    8.859 wmax=  32.30 t=  0.34
+seed=139  H1   mid   N=8  dpcr   ok=1 S=[0 2 2 0 2 1 0 1] E=   30.751 T=  649.00 mk=  132.00 nd=   10 yl=  5 Ehet=   30.751 wmax=   0.00 t=  1.83
+seed=139  H1   mid   N=8  fixed  ok=1 S=[0 2 2 0 2 1 0 1] E=   30.348 T=  665.30 mk=  132.00 nd=    8 yl=  3 Ehet=   30.348 wmax=  32.30 t=  1.49
+seed=139  H1   mid   N=8  random ok=1 S=[0 2 2 0 2 1 0 1] E=   30.751 T=  649.00 mk=  132.00 nd=   10 yl=  5 Ehet=   30.751 wmax=   0.00 t=  1.77
+seed=139  H2   mid   N=8  dpcr   ok=1 S=[0 1 2 0 0 0 0 0] E=   17.929 T=  650.00 mk=  132.00 nd=   10 yl=  4 Ehet=   20.071 wmax=   0.00 t=  1.76
+seed=139  H2   mid   N=8  fixed  ok=1 S=[0 1 2 0 0 0 0 0] E=   17.506 T=  666.30 mk=  132.00 nd=    8 yl=  4 Ehet=   19.647 wmax=  32.30 t=  1.46
+seed=139  H2   mid   N=8  random ok=1 S=[0 1 2 0 0 0 0 0] E=   17.928 T=  650.00 mk=  132.00 nd=   10 yl=  5 Ehet=   20.068 wmax=   0.00 t=  1.79
+seed=139  H3   mid   N=8  dpcr   ok=1 S=[0 2 2 0 2 1 0 1] E=   30.751 T=  649.00 mk=  132.00 nd=   10 yl=  5 Ehet=   33.203 wmax=   0.00 t=  1.82
+seed=139  H3   mid   N=8  fixed  ok=1 S=[0 2 2 0 2 1 0 1] E=   30.348 T=  665.30 mk=  132.00 nd=    8 yl=  3 Ehet=   32.800 wmax=  32.30 t=  1.41
+seed=139  H3   mid   N=8  random ok=1 S=[0 2 2 0 2 1 0 1] E=   30.751 T=  649.00 mk=  132.00 nd=   10 yl=  5 Ehet=   33.203 wmax=   0.00 t=  1.90
+seed=139  H2b  mid   N=8  dpcr   ok=1 S=[0 1 0 1 0 1 0 1] E=   22.998 T=  649.00 mk=  132.00 nd=   10 yl=  4 Ehet=   22.998 wmax=   0.00 t=  1.89
+seed=139  H2b  mid   N=8  fixed  ok=1 S=[0 1 0 1 0 1 0 1] E=   22.574 T=  665.30 mk=  132.00 nd=    8 yl=  3 Ehet=   22.574 wmax=  32.30 t=  1.49
+seed=139  H2b  mid   N=8  random ok=1 S=[0 1 0 1 0 1 0 1] E=   22.994 T=  649.00 mk=  132.00 nd=   10 yl=  5 Ehet=   22.994 wmax=   0.00 t=  1.90
+   [seed 139 done, elapsed 467 s]

@@ -1,0 +1,15 @@
+﻿# 交叉核对参照：既有 dir 批次的成功位（runs/dir_*.log 解析）
+# 生成 2026-11-17 06:28:14
+# 用途：消融臂 A(mode=cbs) / D(mode=escbs) 与 run_multiseed30_dir 的 cbs / escbs 走同一代码路径，
+#       成功位应可复现；差异即 120 s 时间预算在并行负载下的不稳定度。
+
+方法     合计     low4    mid8    low12
+cbs      15/90    8/30    7/30    0/30
+icbs     15/90    8/30    7/30    0/30
+pbs      45/90   30/30   15/30    0/30
+escbs    90/90   30/30   30/30   30/30
+
+去重记录数 = 360   (应为 30 x 3 x 4 = 360)
+
+逐记录明细见 runs/dir_ref.csv（列：seed,cell,N,mode,ok）
+解析正则：seed=(\d+)\s+(low|mid)\s+N=(\d+)\s+(cbs|icbs|pbs|escbs)\s+ok=(\d)，按 (seed,cell,N,mode) 去重

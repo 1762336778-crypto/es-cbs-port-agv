@@ -1,0 +1,84 @@
+=== main_result.REC (38)
+modes: cbs, escbs, escbs_lowside, escbs_nobias, escbs_noyield, greedy, icbs, indep, pbs
+levels: high
+Ns: [2 4 6 8 10]
+  high N=2 indep ok=0 E_phys=1841.1 mk=34.5
+  high N=2 greedy ok=0 E_phys=1844.1 mk=34.5
+  high N=2 pbs ok=1 E_phys=1850.6 mk=34.5
+  high N=2 cbs ok=1 E_phys=1850.6 mk=34.5
+  high N=2 icbs ok=1 E_phys=1850.6 mk=34.5
+  high N=2 escbs ok=1 E_phys=1850.6 mk=34.5
+  high N=4 indep ok=0 E_phys=5448.7 mk=44.5
+  high N=4 greedy ok=0 E_phys=5454.9 mk=44.5
+  high N=4 pbs ok=1 E_phys=5458.1 mk=44.5
+  high N=4 cbs ok=1 E_phys=5458.1 mk=44.5
+  high N=4 icbs ok=1 E_phys=5458.1 mk=44.5
+  high N=4 escbs ok=1 E_phys=5458.1 mk=44.5
+  high N=6 indep ok=0 E_phys=12878.4 mk=55.0
+  high N=6 greedy ok=0 E_phys=12884.6 mk=55.0
+  high N=6 pbs ok=1 E_phys=12887.8 mk=55.0
+  high N=6 cbs ok=1 E_phys=12901.1 mk=55.0
+  high N=6 icbs ok=1 E_phys=12901.1 mk=55.0
+  high N=6 escbs ok=1 E_phys=12884.6 mk=55.0
+  high N=8 indep ok=0 E_phys=16300.1 mk=66.5
+  high N=8 greedy ok=0 E_phys=16319.4 mk=66.5
+  high N=8 pbs ok=0 E_phys=Inf mk=Inf
+  high N=8 cbs ok=1 E_phys=16322.9 mk=66.5
+  high N=8 icbs ok=1 E_phys=16322.9 mk=66.5
+  high N=8 escbs ok=1 E_phys=16306.3 mk=66.5
+  high N=10 indep ok=0 E_phys=22159.1 mk=69.5
+  high N=10 greedy ok=0 E_phys=22182.9 mk=69.5
+  high N=10 pbs ok=0 E_phys=Inf mk=Inf
+  high N=10 cbs ok=0 E_phys=Inf mk=Inf
+  high N=10 icbs ok=0 E_phys=Inf mk=Inf
+  high N=10 escbs ok=1 E_phys=22191.6 mk=73.0
+  high N=6 escbs ok=1 E_phys=12862.8 mk=75.0
+  high N=6 escbs_noyield ok=1 E_phys=12862.8 mk=75.0
+  high N=6 escbs_nobias ok=1 E_phys=12862.8 mk=75.0
+  high N=6 escbs_lowside ok=1 E_phys=12862.8 mk=75.0
+  high N=8 escbs ok=1 E_phys=16284.5 mk=94.5
+  high N=8 escbs_noyield ok=1 E_phys=16284.5 mk=94.5
+  high N=8 escbs_nobias ok=1 E_phys=16284.5 mk=94.5
+  high N=8 escbs_lowside ok=1 E_phys=16284.5 mk=94.5
+
+=== tari.T (72)
+modes: cbs, escbs, icbs, indep
+levels: high, low, mid
+Ns: [2 4 6 8 10 12]
+  low N=2 indep ok=0 eta=NaN nTari=NaN margin=NaN E=NaN
+  low N=2 cbs ok=1 eta=0.2026 nTari=0 margin=47714.695 E=1849.8
+  low N=2 icbs ok=1 eta=0.2026 nTari=0 margin=47714.695 E=1849.8
+  low N=2 escbs ok=1 eta=0.2026 nTari=0 margin=47714.695 E=1849.8
+  low N=4 indep ok=0 eta=NaN nTari=NaN margin=NaN E=NaN
+  low N=4 cbs ok=0 eta=NaN nTari=NaN margin=NaN E=NaN
+  low N=4 icbs ok=0 eta=NaN nTari=NaN margin=NaN E=NaN
+  low N=4 escbs ok=1 eta=0.3200 nTari=0 margin=47714.695 E=6283.6
+  low N=6 indep ok=1 eta=0.2266 nTari=0 margin=47714.695 E=13109.8
+  low N=6 cbs ok=1 eta=0.2266 nTari=0 margin=47714.695 E=13109.8
+  low N=6 icbs ok=1 eta=0.2266 nTari=0 margin=47714.695 E=13109.8
+  low N=6 escbs ok=1 eta=0.2266 nTari=0 margin=47714.695 E=13109.8
+  low N=8 indep ok=0 eta=NaN nTari=NaN margin=NaN E=NaN
+  low N=8 cbs ok=1 eta=0.2681 nTari=0 margin=47714.695 E=17144.7
+  low N=8 icbs ok=1 eta=0.2681 nTari=0 margin=47714.695 E=17144.7
+  low N=8 escbs ok=1 eta=0.2681 nTari=0 margin=47714.695 E=17144.7
+  low N=10 indep ok=1 eta=0.2266 nTari=0 margin=47714.695 E=23285.2
+  low N=10 cbs ok=1 eta=0.2266 nTari=0 margin=47714.695 E=23285.2
+  low N=10 icbs ok=1 eta=0.2266 nTari=0 margin=47714.695 E=23285.2
+  low N=10 escbs ok=1 eta=0.2266 nTari=0 margin=47714.695 E=23285.2
+
+=== cov50
+FS: [0 0.1 0.2 0.3 0.5]
+MODES: A, D
+E size: [50 5 3]
+HIT size: [50 5 3]
+
+=== case6
+SW fields: level, spread, gap, ok, nodes, nc, ny, nWait, nDetour, E, mk, time, nOv, minSep, waitCar, waitSec, waitPrio
+SW level: low, low, mid, mid, high
+  low: ok=1 E=26448.7 mk=180.7 nWait=1 nDetour=0 nOv=0 minSep=9.192 spread=0.00
+  low: ok=1 E=19118.6 mk=125.0 nWait=0 nDetour=0 nOv=0 minSep=78.237 spread=1.00
+  mid: ok=1 E=26696.9 mk=109.0 nWait=0 nDetour=1 nOv=0 minSep=4.953 spread=0.00
+  mid: ok=1 E=19791.1 mk=85.0 nWait=0 nDetour=2 nOv=0 minSep=9.192 spread=1.00
+  high: ok=1 E=19494.0 mk=75.0 nWait=0 nDetour=1 nOv=0 minSep=4.950 spread=1.00
+
+DONE

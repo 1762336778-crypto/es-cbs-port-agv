@@ -1,0 +1,5 @@
+tier A : ok=1 L=639.0 E=15773.60 kJ
+tier B : ok=1 L=639.0 E=15773.60 kJ
+tier C : ok=1 L=639.0 E=14446.34 kJ
+tier D : ok=1 L=639.0 E=14445.98 kJ
+DONE

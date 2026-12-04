@@ -1,0 +1,46 @@
+# run_dynamics_check.m   2026-11-16 09:30:22
+# MATLAB 24.1.0.2537033 (R2024a)
+grade=4  map 132x120 d=3.0 m  seed=7
+S1=(5,16)  D6=(124,110)  S=2  m=68000 kg  h_cg=1.50 m
+plan ok: N=8818 pts  L=541.2 m  T=174.2 s  E_phys=13070.6 kJ  eta_max=0.7880  expanded=73138  degraded=11448  t=95.7 s
+
+--- 对拍：TARI 参考曲线 vs modules/th_path_audit.m（既有复核器）---
+  eta_max : ref=0.7880258480  audit=0.7880258480  |d|=0.000e+00
+  超限点数: ref=0  audit=0
+  结论    : 逐位一致 —— 参考曲线即既有 TARI 模型本身
+
+--- 新模型参数 ---
+  chi_u=0.15  m_u=10200 kg  m_s=57800 kg
+  h_cg=1.500 m  h_u=0.400 m  h_s=1.694 m  h_rc=0.550 m  (h_s-h_rc=1.144 m)
+  K_phi=5.500e+06 N*m/rad  -> 侧倾梯度 6.76 deg/g
+  自检 max|(dFz_u+dFz_g+dFz_e) - 2*m*h_cg*a_y/T| = 2.220e-16
+
+--- 退化条件等价性验证（theta_lat = theta_lon = 0，刚体）---
+  a_lat  = [0 3 6] m/s^2
+  TARI   = [0.000000000000 0.366972477064 0.733944954128]
+  LTR_n1 = [0.000000000000 0.366972477064 0.733944954128]
+  max|TARI - LTR_n1| = 1.110e-16  -> 逐点偏差 < 1e-6，一阶核心项解析等价（成立）
+
+--- 可跟踪性（密采样 8818 点）---
+  a_lat > mu*g         : 0 点 (0.000%)  max 超出 -2.250 m/s^2 @ s=138.8 m (a_lat=6.000, mu*g=8.250)
+    其中位于曲率不连续点 0 点；弧段内部 0 点
+  a_lon > a_max (0.80) : 0 点   max +0.0 m/s^2
+  a_lon < -a_brake(1.50): 1 点  min -31.4 m/s^2
+  LTR_n >= 1（离地）    : 0 点   max LTR_n=0.8480   max LTR=0.8465
+  零速档（原地转向）    : 14 处   mean a_lat=0.567  max=6.000
+  投影到可执行域        : 全点可行=是  峰值 acc=+0.80  peak dec=-1.50  T: 174.2 -> 256.8 s (+47.4%)
+  曲率独立校验          : max|v^2*kappa - v*omega| = 6.000, 中位 0.0000, 99 分位 6.000 m/s^2
+
+--- 能量 A 曲线重构对拍 ---
+  sum(EsegA)=13053.986781 kJ  th_path_energy=13053.986781 kJ  相对偏差=1.427e-16  -> 逐位一致
+  A=13053.987 kJ  B(strict)=13291.213 kJ (+1.82%)  B(aligned)=13038.594 kJ (-0.12%)  B(dyn)=21686.995 kJ
+  累计曲线相对偏差: max=1.8362%  RMS=0.9621%  |  逐段(>1kJ, n=4422): max=161.34%  99pct=10.5740%  RMS=5.5525%
+  Pearson r(累计 A,B) = 0.99999789
+  坡度项: Σ+=3696  Σ-(mech)=-3463  net=233  ->  记入模型的坡度项=2657 kJ（91% 是反复上下坡损失）
+  加速度功: W+ = +13621 kJ   W- = -13621 kJ   净 +0.0 kJ   B(dyn)-B(strict) = +8396 kJ
+  坡度项两种取法: 单元高差 = +233.1 kJ ; slope_lon*ds = -246.8 kJ （差 -206%）
+  A 未计起步动能 0.5*m*v_max^2 = 1224.0 kJ
+  曲率偏离>1: 167 点, 其中"规划器有 a_lat 而几何曲率为 0"(comb 直线段): 89 点
+
+
+DYNAMICS_CHECK_DONE -> runs\dynamics_check.md, .log, .mat, _points.csv  (96.9 s)

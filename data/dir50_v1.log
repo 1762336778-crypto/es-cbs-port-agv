@@ -1,0 +1,1038 @@
+=== dir50 tag=v1  seed idx 1..50 (共 19 个)  [d_cross=9.0 m, th_conflict_dir] ===
+=== 预算：max_time=120 s, max_nodes=2000；种子 = [7 19 23 41 53 79 83 97 107 127 131 137 139 179 193 211 229 241 263] ===
+[resume] 另从 5 个其它 dir50_*.mat 继承了已完成键
+seed=7    mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  714 nc= 713 yl=  0 to=1 t= 120.83 np=0
+seed=7    mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  767 nc= 766 yl=  0 to=1 t= 120.64 np=0
+seed=7    mid   N=8   pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  176 nc= 175 yl=  0 to=1 t= 120.07 np=0
+seed=7    mid   N=8   escbs  ok=1 E=    17.277 T=  651.50 mk=  132.00 nd=   11 nc=  10 yl=  8 to=0 t=   2.35 np=8
+seed=7    low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  248 nc= 247 yl=  0 to=0 t=  46.99 np=0
+seed=7    low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  248 nc= 247 yl=  0 to=0 t=  47.10 np=0
+seed=7    low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.56 np=0
+seed=7    low   N=12  escbs  ok=1 E=    39.427 T= 1980.30 mk=  476.80 nd=   81 nc=  80 yl=  7 to=0 t=  17.69 np=12
+   [seed 7 done, elapsed 477 s]
+seed=19   low   N=4   cbs    ok=1 E=     6.188 T=  270.00 mk=   98.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.67 np=4
+seed=19   low   N=4   icbs   ok=1 E=     6.188 T=  270.00 mk=   98.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.66 np=4
+seed=19   low   N=4   pbs    ok=1 E=     6.188 T=  270.00 mk=   98.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.32 np=4
+seed=19   low   N=4   escbs  ok=1 E=     6.188 T=  270.00 mk=   98.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.52 np=4
+seed=19   mid   N=8   cbs    ok=1 E=    17.430 T=  655.00 mk=  132.00 nd=   42 nc=  41 yl=  0 to=0 t=   5.86 np=8
+seed=19   mid   N=8   icbs   ok=1 E=    17.430 T=  655.00 mk=  132.00 nd=   42 nc=  41 yl=  0 to=0 t=   5.01 np=8
+seed=19   mid   N=8   pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  332 nc= 331 yl=  0 to=1 t= 120.13 np=0
+seed=19   mid   N=8   escbs  ok=1 E=    18.070 T=  655.00 mk=  132.00 nd=    8 nc=   7 yl=  4 to=0 t=   0.97 np=8
+seed=19   low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.47 np=0
+seed=19   low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.46 np=0
+seed=19   low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.30 np=0
+seed=19   low   N=12  escbs  ok=1 E=    39.845 T= 1984.30 mk=  476.80 nd=    4 nc=   3 yl=  3 to=0 t=   0.84 np=12
+   [seed 19 done, elapsed 614 s]
+seed=23   low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd= 1317 nc=1316 yl=  0 to=1 t= 120.16 np=0
+seed=23   low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd= 1055 nc=1054 yl=  0 to=1 t= 120.18 np=0
+seed=23   low   N=4   pbs    ok=1 E=     6.321 T=  266.00 mk=   96.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.26 np=4
+seed=23   low   N=4   escbs  ok=1 E=     6.321 T=  266.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.47 np=4
+seed=23   mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  630 nc= 629 yl=  0 to=1 t= 120.52 np=0
+seed=23   mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  674 nc= 673 yl=  0 to=1 t= 120.64 np=0
+seed=23   mid   N=8   pbs    ok=1 E=    17.363 T=  651.00 mk=  132.00 nd=    2 nc=   1 yl=  0 to=0 t=   1.45 np=8
+seed=23   mid   N=8   escbs  ok=1 E=    17.363 T=  651.00 mk=  132.00 nd=    5 nc=   4 yl=  4 to=0 t=   1.41 np=8
+seed=23   low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.88 np=0
+seed=23   low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.91 np=0
+seed=23   low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.67 np=0
+seed=23   low   N=12  escbs  ok=1 E=    39.219 T= 1980.30 mk=  476.80 nd=    4 nc=   3 yl=  3 to=0 t=   1.71 np=12
+   [seed 23 done, elapsed 1104 s]
+seed=41   low   N=4   cbs    ok=1 E=     6.279 T=  265.00 mk=   96.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.60 np=4
+seed=41   low   N=4   icbs   ok=1 E=     6.279 T=  265.00 mk=   96.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.58 np=4
+seed=41   low   N=4   pbs    ok=1 E=     6.279 T=  265.00 mk=   96.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.24 np=4
+seed=41   low   N=4   escbs  ok=1 E=     6.279 T=  265.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.49 np=4
+seed=41   mid   N=8   cbs    ok=1 E=    17.586 T=  650.00 mk=  132.00 nd=   10 nc=   9 yl=  0 to=0 t=   2.32 np=8
+seed=41   mid   N=8   icbs   ok=1 E=    17.586 T=  650.00 mk=  132.00 nd=   10 nc=   9 yl=  0 to=0 t=   2.25 np=8
+seed=41   mid   N=8   pbs    ok=1 E=    17.586 T=  650.00 mk=  132.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.79 np=8
+seed=41   mid   N=8   escbs  ok=1 E=    18.024 T=  650.00 mk=  132.00 nd=    5 nc=   4 yl=  4 to=0 t=   1.47 np=8
+seed=41   low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    8 nc=   7 yl=  0 to=0 t=   2.46 np=0
+seed=41   low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    8 nc=   7 yl=  0 to=0 t=   2.47 np=0
+seed=41   low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.63 np=0
+seed=41   low   N=12  escbs  ok=1 E=    40.391 T= 1989.20 mk=  476.80 nd=   11 nc=  10 yl=  4 to=0 t=   3.15 np=12
+   [seed 41 done, elapsed 1122 s]
+seed=53   low   N=4   cbs    ok=1 E=     6.516 T=  268.00 mk=   98.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.57 np=4
+seed=53   low   N=4   icbs   ok=1 E=     6.516 T=  268.00 mk=   98.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.72 np=4
+seed=53   low   N=4   pbs    ok=1 E=     6.516 T=  268.00 mk=   98.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.29 np=4
+seed=53   low   N=4   escbs  ok=1 E=     6.516 T=  268.00 mk=   98.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.42 np=4
+seed=53   mid   N=8   cbs    ok=1 E=    17.844 T=  654.00 mk=  133.00 nd=   22 nc=  21 yl=  0 to=0 t=   4.68 np=8
+seed=53   mid   N=8   icbs   ok=1 E=    17.844 T=  654.00 mk=  133.00 nd=   22 nc=  21 yl=  0 to=0 t=   4.67 np=8
+seed=53   mid   N=8   pbs    ok=1 E=    17.848 T=  654.00 mk=  132.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.70 np=8
+seed=53   mid   N=8   escbs  ok=1 E=    18.375 T=  654.00 mk=  132.00 nd=    5 nc=   4 yl=  4 to=0 t=   1.37 np=8
+seed=53   low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   1.01 np=0
+seed=53   low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   1.21 np=0
+seed=53   low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.70 np=0
+seed=53   low   N=12  escbs  ok=1 E=    40.625 T= 1986.30 mk=  476.80 nd=    4 nc=   3 yl=  3 to=0 t=   1.85 np=12
+   [seed 53 done, elapsed 1141 s]
+seed=79   low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  760 nc= 759 yl=  0 to=1 t= 120.28 np=0
+seed=79   low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  828 nc= 827 yl=  0 to=1 t= 120.32 np=0
+seed=79   low   N=4   pbs    ok=1 E=     6.576 T=  263.00 mk=   96.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.25 np=4
+seed=79   low   N=4   escbs  ok=1 E=     6.576 T=  263.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.43 np=4
+seed=79   mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  677 nc= 676 yl=  0 to=1 t= 120.55 np=0
+seed=79   mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  728 nc= 727 yl=  0 to=1 t= 120.63 np=0
+seed=79   mid   N=8   pbs    ok=1 E=    18.011 T=  648.00 mk=  132.00 nd=    2 nc=   1 yl=  0 to=0 t=   1.43 np=8
+seed=79   mid   N=8   escbs  ok=1 E=    18.011 T=  648.00 mk=  132.00 nd=    5 nc=   4 yl=  4 to=0 t=   1.25 np=8
+seed=79   low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=   30 nc=  29 yl=  0 to=0 t=   6.43 np=0
+seed=79   low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=   30 nc=  29 yl=  0 to=0 t=   6.42 np=0
+seed=79   low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.56 np=0
+seed=79   low   N=12  escbs  ok=1 E=    40.433 T= 1980.30 mk=  476.80 nd=   29 nc=  28 yl=  4 to=0 t=   6.42 np=12
+   [seed 79 done, elapsed 1646 s]
+seed=83   low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  811 nc= 810 yl=  0 to=1 t= 120.21 np=0
+seed=83   low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  818 nc= 817 yl=  0 to=1 t= 120.31 np=0
+seed=83   low   N=4   pbs    ok=1 E=     6.424 T=  262.00 mk=   96.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.25 np=4
+seed=83   low   N=4   escbs  ok=1 E=     6.424 T=  262.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.43 np=4
+seed=83   mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  693 nc= 692 yl=  0 to=1 t= 120.49 np=0
+seed=83   mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  736 nc= 735 yl=  0 to=1 t= 120.44 np=0
+seed=83   mid   N=8   pbs    ok=1 E=    17.912 T=  647.00 mk=  132.00 nd=    2 nc=   1 yl=  0 to=0 t=   1.42 np=8
+seed=83   mid   N=8   escbs  ok=1 E=    17.912 T=  647.00 mk=  132.00 nd=    5 nc=   4 yl=  4 to=0 t=   1.20 np=8
+seed=83   low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    6 nc=   5 yl=  0 to=0 t=   1.63 np=0
+seed=83   low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    6 nc=   5 yl=  0 to=0 t=   1.70 np=0
+seed=83   low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.56 np=0
+seed=83   low   N=12  escbs  ok=1 E=    40.769 T= 1989.30 mk=  476.80 nd=    5 nc=   4 yl=  3 to=0 t=   1.74 np=12
+   [seed 83 done, elapsed 2137 s]
+seed=97   low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  790 nc= 789 yl=  0 to=1 t= 120.35 np=0
+seed=97   low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  796 nc= 795 yl=  0 to=1 t= 120.32 np=0
+seed=97   low   N=4   pbs    ok=1 E=     6.139 T=  266.00 mk=   96.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.24 np=4
+seed=97   low   N=4   escbs  ok=1 E=     6.139 T=  266.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.45 np=4
+seed=97   mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  652 nc= 651 yl=  0 to=1 t= 120.51 np=0
+seed=97   mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  709 nc= 708 yl=  0 to=1 t= 120.60 np=0
+seed=97   mid   N=8   pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  167 nc= 166 yl=  0 to=1 t= 120.29 np=0
+seed=97   mid   N=8   escbs  ok=1 E=    16.820 T=  690.60 mk=  132.00 nd=    9 nc=   8 yl=  5 to=0 t=   2.00 np=8
+seed=97   low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.84 np=0
+seed=97   low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.96 np=0
+seed=97   low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.59 np=0
+seed=97   low   N=12  escbs  ok=1 E=    38.737 T= 1980.30 mk=  476.80 nd=    4 nc=   3 yl=  3 to=0 t=   1.55 np=12
+   [seed 97 done, elapsed 2747 s]
+seed=107  low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  821 nc= 820 yl=  0 to=1 t= 120.17 np=0
+seed=107  low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  832 nc= 831 yl=  0 to=1 t= 120.16 np=0
+seed=107  low   N=4   pbs    ok=1 E=     6.296 T=  262.00 mk=   96.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.28 np=4
+seed=107  low   N=4   escbs  ok=1 E=     6.296 T=  262.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.46 np=4
+seed=107  mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  717 nc= 716 yl=  0 to=1 t= 120.55 np=0
+seed=107  mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  745 nc= 744 yl=  0 to=1 t= 120.46 np=0
+seed=107  mid   N=8   pbs    ok=1 E=    17.694 T=  647.00 mk=  132.00 nd=    2 nc=   1 yl=  0 to=0 t=   1.39 np=8
+seed=107  mid   N=8   escbs  ok=1 E=    17.694 T=  647.00 mk=  132.00 nd=    5 nc=   4 yl=  4 to=0 t=   1.22 np=8
+seed=107  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=   10 nc=   9 yl=  0 to=0 t=   2.52 np=0
+seed=107  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=   10 nc=   9 yl=  0 to=0 t=   2.49 np=0
+seed=107  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.56 np=0
+seed=107  low   N=12  escbs  ok=1 E=    40.176 T= 1980.30 mk=  476.80 nd=   12 nc=  11 yl=  3 to=0 t=   3.07 np=12
+   [seed 107 done, elapsed 3241 s]
+seed=127  mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  714 nc= 713 yl=  0 to=1 t= 120.66 np=0
+seed=127  mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  764 nc= 763 yl=  0 to=1 t= 120.59 np=0
+seed=127  mid   N=8   pbs    ok=1 E=    17.252 T=  649.00 mk=  132.00 nd=    2 nc=   1 yl=  0 to=0 t=   1.42 np=8
+seed=127  mid   N=8   escbs  ok=1 E=    17.252 T=  649.00 mk=  132.00 nd=    5 nc=   4 yl=  4 to=0 t=   1.19 np=8
+seed=127  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.89 np=0
+seed=127  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.89 np=0
+seed=127  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.57 np=0
+seed=127  low   N=12  escbs  ok=1 E=    39.469 T= 1980.30 mk=  476.80 nd=    4 nc=   3 yl=  3 to=0 t=   1.46 np=12
+   [seed 127 done, elapsed 3489 s]
+seed=131  low   N=4   cbs    ok=1 E=     6.475 T=  267.00 mk=   97.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.57 np=4
+seed=131  low   N=4   icbs   ok=1 E=     6.475 T=  267.00 mk=   97.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.56 np=4
+seed=131  low   N=4   pbs    ok=1 E=     6.475 T=  267.00 mk=   97.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.24 np=4
+seed=131  low   N=4   escbs  ok=1 E=     6.475 T=  267.00 mk=   97.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.45 np=4
+seed=131  mid   N=8   cbs    ok=1 E=    17.734 T=  652.00 mk=  132.00 nd=   14 nc=  13 yl=  0 to=0 t=   2.69 np=8
+seed=131  mid   N=8   icbs   ok=1 E=    17.734 T=  652.00 mk=  132.00 nd=   14 nc=  13 yl=  0 to=0 t=   2.72 np=8
+seed=131  mid   N=8   pbs    ok=1 E=    17.752 T=  652.00 mk=  132.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.73 np=8
+seed=131  mid   N=8   escbs  ok=1 E=    17.734 T=  652.00 mk=  132.00 nd=    6 nc=   5 yl=  4 to=0 t=   1.44 np=8
+seed=131  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.92 np=0
+seed=131  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.89 np=0
+seed=131  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.60 np=0
+seed=131  low   N=12  escbs  ok=1 E=    40.319 T= 1986.30 mk=  476.80 nd=    4 nc=   3 yl=  3 to=0 t=   1.53 np=12
+   [seed 131 done, elapsed 3503 s]
+   [seed 137 done, elapsed 3503 s]
+seed=139  mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  734 nc= 733 yl=  0 to=1 t= 120.61 np=0
+seed=139  mid   N=8   pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  169 nc= 168 yl=  0 to=1 t= 120.44 np=0
+seed=139  mid   N=8   escbs  ok=1 E=    17.929 T=  650.00 mk=  132.00 nd=   10 nc=   9 yl=  4 to=0 t=   2.19 np=8
+seed=139  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.86 np=0
+seed=139  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.86 np=0
+seed=139  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.55 np=0
+seed=139  low   N=12  escbs  ok=1 E=    40.333 T= 1980.30 mk=  476.80 nd=    4 nc=   3 yl=  3 to=0 t=   1.45 np=12
+   [seed 139 done, elapsed 3750 s]
+seed=179  low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  820 nc= 819 yl=  0 to=1 t= 120.32 np=0
+seed=179  low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  833 nc= 832 yl=  0 to=1 t= 120.31 np=0
+seed=179  low   N=4   pbs    ok=1 E=     6.359 T=  267.00 mk=   98.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.24 np=4
+seed=179  low   N=4   escbs  ok=1 E=     6.359 T=  267.00 mk=   98.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.42 np=4
+seed=179  mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  696 nc= 695 yl=  0 to=1 t= 120.67 np=0
+seed=179  mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  746 nc= 745 yl=  0 to=1 t= 120.54 np=0
+seed=179  mid   N=8   pbs    ok=1 E=    17.691 T=  652.00 mk=  132.00 nd=    2 nc=   1 yl=  0 to=0 t=   1.40 np=8
+seed=179  mid   N=8   escbs  ok=1 E=    18.130 T=  650.00 mk=  132.00 nd=    7 nc=   6 yl=  4 to=0 t=   1.55 np=8
+seed=179  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=   14 nc=  13 yl=  0 to=0 t=   3.15 np=0
+seed=179  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=   14 nc=  13 yl=  0 to=0 t=   3.16 np=0
+seed=179  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.55 np=0
+seed=179  low   N=12  escbs  ok=1 E=    40.115 T= 1980.30 mk=  476.80 nd=   16 nc=  15 yl=  4 to=0 t=   3.79 np=12
+   [seed 179 done, elapsed 4247 s]
+seed=193  mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  768 nc= 767 yl=  0 to=1 t= 120.44 np=0
+seed=193  mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  831 nc= 830 yl=  0 to=1 t= 120.51 np=0
+seed=193  mid   N=8   pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  174 nc= 173 yl=  0 to=1 t= 120.35 np=0
+seed=193  mid   N=8   escbs  ok=1 E=    17.803 T=  651.00 mk=  132.00 nd=    7 nc=   6 yl=  4 to=0 t=   1.62 np=8
+seed=193  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.85 np=0
+seed=193  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   0.82 np=0
+seed=193  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.56 np=0
+seed=193  low   N=12  escbs  ok=1 E=    40.539 T= 1982.30 mk=  476.80 nd=    4 nc=   3 yl=  3 to=0 t=   1.38 np=12
+   [seed 193 done, elapsed 4614 s]
+seed=211  low   N=4   cbs    ok=1 E=     6.333 T=  265.00 mk=   97.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.55 np=4
+seed=211  low   N=4   icbs   ok=1 E=     6.333 T=  265.00 mk=   97.00 nd=    4 nc=   3 yl=  0 to=0 t=   0.52 np=4
+seed=211  low   N=4   pbs    ok=1 E=     6.333 T=  265.00 mk=   97.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.25 np=4
+seed=211  low   N=4   escbs  ok=1 E=     6.333 T=  265.00 mk=   97.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.45 np=4
+seed=211  mid   N=8   cbs    ok=1 E=    17.628 T=  650.00 mk=  132.00 nd=   10 nc=   9 yl=  0 to=0 t=   2.06 np=8
+seed=211  mid   N=8   icbs   ok=1 E=    17.628 T=  650.00 mk=  132.00 nd=   10 nc=   9 yl=  0 to=0 t=   1.90 np=8
+seed=211  mid   N=8   pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  178 nc= 177 yl=  0 to=1 t= 120.37 np=0
+seed=211  mid   N=8   escbs  ok=1 E=    17.628 T=  650.00 mk=  132.00 nd=    6 nc=   5 yl=  3 to=0 t=   1.27 np=8
+seed=211  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=   28 nc=  27 yl=  0 to=0 t=   5.86 np=0
+seed=211  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=   28 nc=  27 yl=  0 to=0 t=   5.91 np=0
+seed=211  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.55 np=0
+seed=211  low   N=12  escbs  ok=1 E=    40.101 T= 1984.30 mk=  476.80 nd=   42 nc=  41 yl=  6 to=0 t=   9.11 np=12
+   [seed 211 done, elapsed 4764 s]
+seed=229  low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  838 nc= 837 yl=  0 to=1 t= 120.35 np=0
+seed=229  low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  857 nc= 856 yl=  0 to=1 t= 120.32 np=0
+seed=229  low   N=4   pbs    ok=1 E=     6.358 T=  262.00 mk=   96.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.24 np=4
+seed=229  low   N=4   escbs  ok=1 E=     6.358 T=  262.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.38 np=4
+seed=229  mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  714 nc= 713 yl=  0 to=1 t= 120.46 np=0
+seed=229  mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  643 nc= 642 yl=  0 to=1 t= 120.80 np=0
+seed=229  mid   N=8   pbs    ok=1 E=    17.719 T=  647.00 mk=  132.00 nd=    3 nc=   2 yl=  0 to=0 t=   2.69 np=8
+seed=229  mid   N=8   escbs  ok=1 E=    18.246 T=  647.00 mk=  132.00 nd=    6 nc=   5 yl=  4 to=0 t=   1.70 np=8
+seed=229  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   1.11 np=0
+seed=229  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=    2 nc=   1 yl=  0 to=0 t=   1.06 np=0
+seed=229  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.69 np=0
+seed=229  low   N=12  escbs  ok=1 E=    40.181 T= 1980.30 mk=  476.80 nd=    4 nc=   3 yl=  3 to=0 t=   1.79 np=12
+   [seed 229 done, elapsed 5257 s]
+seed=241  low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  750 nc= 749 yl=  0 to=1 t= 120.42 np=0
+seed=241  low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  767 nc= 766 yl=  0 to=1 t= 120.28 np=0
+seed=241  low   N=4   pbs    ok=1 E=     6.252 T=  263.00 mk=   97.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.30 np=4
+seed=241  low   N=4   escbs  ok=1 E=     6.252 T=  263.00 mk=   97.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.51 np=4
+[resume] 已有 179 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 1 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 2 s]
+   [seed 229 done, elapsed 2 s]
+seed=241  mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  650 nc= 649 yl=  0 to=1 t= 121.55 np=0
+seed=241  mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  693 nc= 692 yl=  0 to=1 t= 120.69 np=0
+seed=241  mid   N=8   pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  144 nc= 143 yl=  0 to=1 t= 120.72 np=0
+seed=241  mid   N=8   escbs  ok=1 E=    18.214 T=  647.00 mk=  132.00 nd=   11 nc=  10 yl=  5 to=0 t=   3.03 np=8
+seed=241  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=   24 nc=  23 yl=  0 to=0 t=   6.24 np=0
+seed=241  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=   24 nc=  23 yl=  0 to=0 t=   6.18 np=0
+seed=241  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.69 np=0
+seed=241  low   N=12  escbs  ok=1 E=    39.819 T= 1980.30 mk=  476.80 nd=    5 nc=   4 yl=  4 to=0 t=   2.17 np=12
+   [seed 241 done, elapsed 384 s]
+seed=263  low   N=4   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  853 nc= 852 yl=  0 to=1 t= 120.31 np=0
+seed=263  low   N=4   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  903 nc= 902 yl=  0 to=1 t= 120.25 np=0
+seed=263  low   N=4   pbs    ok=1 E=     5.972 T=  262.00 mk=   96.00 nd=    1 nc=   0 yl=  0 to=0 t=   0.30 np=4
+seed=263  low   N=4   escbs  ok=1 E=     5.972 T=  262.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 t=   0.41 np=4
+seed=263  mid   N=8   cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=  743 nc= 742 yl=  0 to=1 t= 120.59 np=0
+seed=263  mid   N=8   icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=  798 nc= 797 yl=  0 to=1 t= 120.60 np=0
+seed=263  mid   N=8   pbs    ok=1 E=    18.489 T=  647.00 mk=  132.00 nd=    3 nc=   2 yl=  0 to=0 t=   2.07 np=8
+seed=263  mid   N=8   escbs  ok=1 E=    16.798 T=  650.90 mk=  132.00 nd=    6 nc=   5 yl=  5 to=0 t=   1.39 np=8
+seed=263  low   N=12  cbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=   12 nc=  11 yl=  0 to=0 t=   2.79 np=0
+seed=263  low   N=12  icbs   ok=0 E=       Inf T=     Inf mk=     Inf nd=   12 nc=  11 yl=  0 to=0 t=   2.84 np=0
+seed=263  low   N=12  pbs    ok=0 E=       Inf T=     Inf mk=     Inf nd=    1 nc=   0 yl=  0 to=0 t=   0.57 np=0
+seed=263  low   N=12  escbs  ok=1 E=    38.549 T= 1980.30 mk=  476.80 nd=   11 nc=  10 yl=  4 to=0 t=   2.92 np=12
+   [seed 263 done, elapsed 880 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 1 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 1 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 1 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 1 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 1 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 6 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 1 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 1 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 0 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 0 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 0 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 0 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]
+[resume] 已有 199 条记录，续跑
+[resume] 另从 7 个其它 dir50_*.mat 继承了已完成键
+   [seed 7 done, elapsed 0 s]
+   [seed 19 done, elapsed 1 s]
+   [seed 23 done, elapsed 1 s]
+   [seed 41 done, elapsed 1 s]
+   [seed 53 done, elapsed 1 s]
+   [seed 79 done, elapsed 1 s]
+   [seed 83 done, elapsed 1 s]
+   [seed 97 done, elapsed 1 s]
+   [seed 107 done, elapsed 1 s]
+   [seed 127 done, elapsed 1 s]
+   [seed 131 done, elapsed 1 s]
+   [seed 137 done, elapsed 1 s]
+   [seed 139 done, elapsed 1 s]
+   [seed 179 done, elapsed 1 s]
+   [seed 193 done, elapsed 1 s]
+   [seed 211 done, elapsed 1 s]
+   [seed 229 done, elapsed 1 s]
+   [seed 241 done, elapsed 1 s]
+   [seed 263 done, elapsed 1 s]

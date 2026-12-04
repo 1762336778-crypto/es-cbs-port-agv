@@ -1,0 +1,17 @@
+﻿[
+    {
+        "worker":  1,
+        "pid":  null,
+        "out":  "D:\\迅雷下载\\小论文 大修\\10_代码_小论文版\\runs\\band_w1.out.txt"
+    },
+    {
+        "worker":  2,
+        "pid":  null,
+        "out":  "D:\\迅雷下载\\小论文 大修\\10_代码_小论文版\\runs\\band_w2.out.txt"
+    },
+    {
+        "worker":  3,
+        "pid":  null,
+        "out":  "D:\\迅雷下载\\小论文 大修\\10_代码_小论文版\\runs\\band_w3.out.txt"
+    }
+]

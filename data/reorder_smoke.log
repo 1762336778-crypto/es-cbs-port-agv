@@ -1,0 +1,22 @@
+=== reorder tag=smoke  seed idx 1..1（1 个种子）===
+=== planner=th_cbs_st_prio / solver=escbs_solve_prio；d_cross=9.0；max_time=120 s；max_nodes=2000；beta0=1.0；w_T=0.0
+=== R 网格 = [1 2 3 4 6 8]；种子 = 7
+seed=7    low   N=4   R=1  ok=1 E=     6.127 T=  263.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 wall=   0.75 re=0 ord=0 sol=0 nE=1 src=opt.prio
+seed=7    low   N=4   R=2  ok=1 E=     6.127 T=  263.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 wall=   0.54 re=1 ord=0 sol=0 nE=1 src=opt.prio
+seed=7    low   N=4   R=3  ok=1 E=     6.127 T=  263.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 wall=   0.74 re=2 ord=0 sol=0 nE=1 src=opt.prio
+seed=7    low   N=4   R=4  ok=1 E=     6.127 T=  263.00 mk=   96.00 nd=    3 nc=   2 yl=  2 to=0 wall=   0.91 re=3 ord=1 sol=0 nE=1 src=opt.prio
+seed=7    low   N=4   R=6  ok=1 E=     5.801 T=  280.30 mk=   96.80 nd=    3 nc=   2 yl=  2 to=0 wall=   1.42 re=5 ord=3 sol=2 nE=2 src=opt.prio
+seed=7    low   N=4   R=8  ok=1 E=     5.801 T=  280.30 mk=   96.80 nd=    3 nc=   2 yl=  2 to=0 wall=   1.88 re=7 ord=5 sol=4 nE=2 src=opt.prio
+seed=7    mid   N=8   R=1  ok=1 E=    17.277 T=  651.50 mk=  132.00 nd=   11 nc=  10 yl=  8 to=0 wall=   1.37 re=0 ord=0 sol=0 nE=1 src=opt.prio
+seed=7    mid   N=8   R=2  ok=1 E=    16.951 T=  668.80 mk=  132.00 nd=   11 nc=  10 yl=  8 to=0 wall=   2.67 re=1 ord=0 sol=1 nE=2 src=opt.prio
+seed=7    mid   N=8   R=3  ok=1 E=    16.951 T=  668.80 mk=  132.00 nd=   11 nc=  10 yl=  8 to=0 wall=   3.95 re=2 ord=1 sol=2 nE=2 src=opt.prio
+seed=7    mid   N=8   R=4  ok=1 E=    16.943 T=  668.80 mk=  132.00 nd=   10 nc=   9 yl=  5 to=0 wall=   5.15 re=3 ord=2 sol=3 nE=3 src=opt.prio
+seed=7    mid   N=8   R=6  ok=1 E=    16.943 T=  668.80 mk=  132.00 nd=   10 nc=   9 yl=  5 to=0 wall=   7.49 re=5 ord=4 sol=5 nE=3 src=opt.prio
+seed=7    mid   N=8   R=8  ok=1 E=    16.943 T=  668.80 mk=  132.00 nd=   10 nc=   9 yl=  5 to=0 wall=   9.85 re=7 ord=6 sol=7 nE=3 src=opt.prio
+seed=7    low   N=12  R=1  ok=1 E=    39.427 T= 1980.30 mk=  476.80 nd=   81 nc=  80 yl=  7 to=0 wall=  10.57 re=0 ord=0 sol=0 nE=1 src=opt.prio
+seed=7    low   N=12  R=2  ok=1 E=    39.427 T= 1980.30 mk=  476.80 nd=   81 nc=  80 yl=  7 to=0 wall=  21.13 re=1 ord=1 sol=0 nE=1 src=opt.prio
+seed=7    low   N=12  R=3  ok=1 E=    39.427 T= 1980.30 mk=  476.80 nd=   81 nc=  80 yl=  7 to=0 wall=  31.57 re=2 ord=2 sol=0 nE=1 src=opt.prio
+seed=7    low   N=12  R=4  ok=1 E=    39.427 T= 1980.30 mk=  476.80 nd=   81 nc=  80 yl=  7 to=0 wall=  41.97 re=3 ord=3 sol=0 nE=1 src=opt.prio
+seed=7    low   N=12  R=6  ok=1 E=    39.427 T= 1980.30 mk=  476.80 nd=   81 nc=  80 yl=  7 to=0 wall=  63.38 re=5 ord=5 sol=0 nE=1 src=opt.prio
+seed=7    low   N=12  R=8  ok=1 E=    39.427 T= 1980.30 mk=  476.80 nd=   81 nc=  80 yl=  7 to=0 wall=  84.56 re=7 ord=7 sol=0 nE=1 src=opt.prio
+   [seed 7 done, elapsed 291 s]

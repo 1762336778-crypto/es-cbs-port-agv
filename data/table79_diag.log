@@ -1,0 +1,55 @@
+# table79 diagnostic — run by probe_tbl79_diag.m
+# map th_port_map seed=7, 132x120, d=3.0 m
+
+## Grade 1  (ny=2, mu=[0.55 0.85], H=[0.70 1.00], slope=[2 4])
+   free cells=9680 | score: min=0.2490 mean=0.4063 max=0.6137  (max/K factor=1.050..1.123)
+   score>0.8 cells=0 (0.00% of free) | score>1.2 cells=0
+   patch cores (cells>0.5 shape)=106 cells, patches=2, radius mean=3.30, elev range=[-0.594 0.396]
+   mu range on free=[0.685 0.953], H range=[0.771 0.940], Cb=[0.333 0.500]
+
+## Grade 2  (ny=4, mu=[0.50 0.78], H=[0.62 0.90], slope=[4 6])
+   free cells=9680 | score: min=0.2490 mean=0.4086 max=0.7959  (max/K factor=1.050..1.159)
+   score>0.8 cells=0 (0.00% of free) | score>1.2 cells=0
+   patch cores (cells>0.5 shape)=160 cells, patches=4, radius mean=2.78, elev range=[-0.773 0.396]
+   mu range on free=[0.624 0.953], H range=[0.764 0.940], Cb=[0.333 0.500]
+
+## Grade 3  (ny=6, mu=[0.45 0.70], H=[0.52 0.77], slope=[6 9])
+   free cells=9680 | score: min=0.2490 mean=0.4159 max=1.1103  (max/K factor=1.050..1.222)
+   score>0.8 cells=136 (1.40% of free) | score>1.2 cells=0
+   patch cores (cells>0.5 shape)=234 cells, patches=6, radius mean=2.73, elev range=[-1.051 0.396]
+   mu range on free=[0.510 0.953], H range=[0.636 0.940], Cb=[0.333 0.500]
+
+## Grade 4  (ny=6, mu=[0.40 0.62], H=[0.44 0.66], slope=[8 12])
+   free cells=9680 | score: min=0.2490 mean=0.4201 max=1.2912  (max/K factor=1.050..1.258)
+   score>0.8 cells=202 (2.09% of free) | score>1.2 cells=63
+   patch cores (cells>0.5 shape)=234 cells, patches=6, radius mean=2.73, elev range=[-1.312 0.396]
+   mu range on free=[0.453 0.953], H range=[0.542 0.940], Cb=[0.333 0.500]
+
+## Terrain fusion paths (S=2, tier D), per grade
+grade  fusion             L/m      E/kJ  E_terr/kJ   E_slope/kJ    meanScore     maxScore   diffVsNT
+1      No-Terrain       639.0   14997.0    12243.2       2753.7        0.387        0.497        NaN
+1      Single-Factor    639.0   14905.2    12244.8       2660.3        0.388        0.498         61
+1      AHP              639.0   14955.9    12231.2       2724.7        0.382        0.503         87
+   step-counts: NT=213 SF=213 AHP=213 (each step = 3.0 m)
+
+2      No-Terrain       639.0   14997.0    12243.2       2753.7        0.387        0.497        NaN
+2      Single-Factor    639.0   14905.2    12244.8       2660.3        0.388        0.498         61
+2      AHP              639.0   14955.9    12231.2       2724.7        0.382        0.503         87
+   step-counts: NT=213 SF=213 AHP=213 (each step = 3.0 m)
+
+3      No-Terrain       639.0   14997.0    12243.2       2753.7        0.387        0.497        NaN
+3      Single-Factor    639.0   14905.2    12244.8       2660.3        0.388        0.498         61
+3      AHP              639.0   14968.7    12232.9       2735.8        0.383        0.503         87
+   step-counts: NT=213 SF=213 AHP=213 (each step = 3.0 m)
+
+4      No-Terrain       639.0   14896.7    12235.4       2661.3        0.385        0.497        NaN
+4      Single-Factor    639.0   14905.2    12244.8       2660.3        0.388        0.498         89
+4      AHP              639.0   14968.6    12232.2       2736.4        0.383        0.503         39
+   step-counts: NT=213 SF=213 AHP=213 (each step = 3.0 m)
+
+## Cost tiers (grade 1, S=2)
+tier       L/m      E/kJ      steps    E_terr/kJ   E_slope/kJ  E_accel/J
+A        639.0   15574.2        213      12290.8       3283.4      0.000
+B        639.0   15574.2        213      12290.8       3283.4      0.000
+C        639.0   14997.0        213      12243.2       2753.7      0.000
+D        639.0   14955.9        213      12231.2       2724.7      0.000

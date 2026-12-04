@@ -1,0 +1,159 @@
+﻿[02:02:00] sens driver started
+[04:26:01] 1b finished (no matlab running)
+[04:26:09] seed 7 (1/50) starting
+[04:40:40] seed 7 done (36)
+[04:40:46] seed 11 (2/50) starting
+[04:55:16] seed 11 done (36)
+[04:55:22] seed 19 (3/50) starting
+[05:08:53] seed 19 done (36)
+[05:08:59] seed 23 (4/50) starting
+[05:22:29] seed 23 done (36)
+[05:22:35] seed 31 (5/50) starting
+[05:37:05] seed 31 done (36)
+[05:37:11] seed 37 (6/50) starting
+[05:51:41] seed 37 done (36)
+[05:51:47] seed 41 (7/50) starting
+[06:06:18] seed 41 done (36)
+[06:06:24] seed 43 (8/50) starting
+[06:19:54] seed 43 done (36)
+[06:20:00] seed 47 (9/50) starting
+[06:33:30] seed 47 done (36)
+[06:33:36] seed 53 (10/50) starting
+[06:47:07] seed 53 done (36)
+[06:47:13] seed 59 (11/50) starting
+[07:01:43] seed 59 done (36)
+[07:01:49] seed 61 (12/50) starting
+[07:16:19] seed 61 done (36)
+[07:16:25] seed 67 (13/50) starting
+[07:30:55] seed 67 done (36)
+[07:31:01] seed 71 (14/50) starting
+[07:44:32] seed 71 done (36)
+[07:44:38] seed 73 (15/50) starting
+[07:59:08] seed 73 done (36)
+[07:59:14] seed 79 (16/50) starting
+[08:12:44] seed 79 done (36)
+[08:12:50] seed 83 (17/50) starting
+[08:26:21] seed 83 done (36)
+[08:26:27] seed 89 (18/50) starting
+[08:39:57] seed 89 done (36)
+[08:40:03] seed 97 (19/50) starting
+[08:52:33] seed 97 done (36)
+[08:52:39] seed 101 (20/50) starting
+[09:05:10] seed 101 done (36)
+[09:05:16] seed 103 (21/50) starting
+[09:18:46] seed 103 done (36)
+[09:18:52] seed 107 (22/50) starting
+[09:37:16] sens driver started
+[09:37:16] 1b finished (no matlab running)
+[09:37:24] seed 7 already complete (36) -> skip
+[09:37:24] seed 11 already complete (36) -> skip
+[09:37:24] seed 19 already complete (36) -> skip
+[09:37:24] seed 23 already complete (36) -> skip
+[09:37:24] seed 31 already complete (36) -> skip
+[09:37:24] seed 37 already complete (36) -> skip
+[09:37:24] seed 41 already complete (36) -> skip
+[09:37:24] seed 43 already complete (36) -> skip
+[09:37:24] seed 47 already complete (36) -> skip
+[09:37:24] seed 53 already complete (36) -> skip
+[09:37:24] seed 59 already complete (36) -> skip
+[09:37:24] seed 61 already complete (36) -> skip
+[09:37:24] seed 67 already complete (36) -> skip
+[09:37:24] seed 71 already complete (36) -> skip
+[09:37:24] seed 73 already complete (36) -> skip
+[09:37:24] seed 79 already complete (36) -> skip
+[09:37:24] seed 83 already complete (36) -> skip
+[09:37:24] seed 89 already complete (36) -> skip
+[09:37:24] seed 97 already complete (36) -> skip
+[09:37:24] seed 101 already complete (36) -> skip
+[09:37:24] seed 103 already complete (36) -> skip
+[09:37:24] seed 107 (22/50) starting
+[10:02:55] seed 107 done (36)
+[10:03:01] seed 109 (23/50) starting
+[10:22:32] seed 109 done (36)
+[10:22:38] seed 113 (24/50) starting
+[10:51:08] seed 113 done (36)
+[10:51:14] seed 127 (25/50) starting
+[11:15:45] seed 127 done (36)
+[11:15:51] seed 131 (26/50) starting
+[11:50:22] seed 131 WARN matlab gone at 18
+[11:50:28] seed 137 (27/50) starting
+[12:26:58] seed 137 done (36)
+[12:27:04] seed 139 (28/50) starting
+[13:05:35] seed 139 done (36)
+[13:05:41] seed 149 (29/50) starting
+[13:42:00] sens driver started
+[13:42:00] 1b finished (no matlab running)
+[13:42:08] seed 7 already complete (36) -> skip
+[13:42:09] seed 11 already complete (36) -> skip
+[13:42:09] seed 19 already complete (36) -> skip
+[13:42:09] seed 23 already complete (36) -> skip
+[13:42:09] seed 31 already complete (36) -> skip
+[13:42:09] seed 37 already complete (36) -> skip
+[13:42:09] seed 41 already complete (36) -> skip
+[13:42:09] seed 43 already complete (36) -> skip
+[13:42:09] seed 47 already complete (36) -> skip
+[13:42:09] seed 53 already complete (36) -> skip
+[13:42:09] seed 59 already complete (36) -> skip
+[13:42:09] seed 61 already complete (36) -> skip
+[13:42:09] seed 67 already complete (36) -> skip
+[13:42:09] seed 71 already complete (36) -> skip
+[13:42:09] seed 73 already complete (36) -> skip
+[13:42:09] seed 79 already complete (36) -> skip
+[13:42:09] seed 83 already complete (36) -> skip
+[13:42:09] seed 89 already complete (36) -> skip
+[13:42:09] seed 97 already complete (36) -> skip
+[13:42:09] seed 101 already complete (36) -> skip
+[13:42:09] seed 103 already complete (36) -> skip
+[13:42:09] seed 107 already complete (36) -> skip
+[13:42:09] seed 109 already complete (36) -> skip
+[13:42:09] seed 113 already complete (36) -> skip
+[13:42:09] seed 127 already complete (36) -> skip
+[13:42:09] seed 131 (26/50) starting
+[13:56:39] seed 131 done (36)
+[13:56:45] seed 137 already complete (36) -> skip
+[13:56:45] seed 139 already complete (36) -> skip
+[13:56:45] seed 149 (29/50) starting
+[14:03:15] seed 149 done (36)
+[14:03:21] seed 151 (30/50) starting
+[14:16:51] seed 151 done (36)
+[14:16:57] seed 157 (31/50) starting
+[14:30:28] seed 157 done (36)
+[14:30:34] seed 163 (32/50) starting
+[14:43:04] seed 163 done (36)
+[14:43:10] seed 167 (33/50) starting
+[14:55:40] seed 167 done (36)
+[14:55:46] seed 173 (34/50) starting
+[15:08:16] seed 173 done (36)
+[15:08:22] seed 179 (35/50) starting
+[15:20:53] seed 179 done (36)
+[15:20:59] seed 181 (36/50) starting
+[15:33:29] seed 181 done (36)
+[15:33:35] seed 191 (37/50) starting
+[15:46:05] seed 191 done (36)
+[15:46:11] seed 193 (38/50) starting
+[15:58:41] seed 193 done (36)
+[15:58:47] seed 197 (39/50) starting
+[16:11:18] seed 197 done (36)
+[16:11:24] seed 199 (40/50) starting
+[16:23:54] seed 199 done (36)
+[16:24:00] seed 211 (41/50) starting
+[16:36:30] seed 211 done (36)
+[16:36:36] seed 223 (42/50) starting
+[16:49:06] seed 223 done (36)
+[16:49:12] seed 227 (43/50) starting
+[17:01:43] seed 227 done (36)
+[17:01:49] seed 229 (44/50) starting
+[17:15:19] seed 229 done (36)
+[17:15:25] seed 233 (45/50) starting
+[17:27:55] seed 233 done (36)
+[17:28:01] seed 239 (46/50) starting
+[17:40:31] seed 239 done (36)
+[17:40:37] seed 241 (47/50) starting
+[17:53:08] seed 241 done (36)
+[17:53:14] seed 251 (48/50) starting
+[18:05:44] seed 251 done (36)
+[18:05:50] seed 257 (49/50) starting
+[18:18:20] seed 257 done (36)
+[18:18:26] seed 263 (50/50) starting
+[18:30:56] seed 263 done (36)
+[18:31:02] sens driver finished
